@@ -1,0 +1,602 @@
+[
+{
+"text": "Please add one extra day to my existing Jaipur itinerary.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Kindly replace the Goa beach visit with a spice plantation tour in my travel plan.",
+"intent": "modify_itinerary"
+},
+{
+"text": "I would like to reduce my Kerala trip from seven days to five days.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Please change my hotel in Udaipur to a luxury property while keeping the rest of the itinerary unchanged.",
+"intent": "modify_itinerary"
+},
+{
+"text": "I need my Ladakh itinerary updated to include Nubra Valley.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Please remove the rafting activity from my Rishikesh schedule and add a yoga session instead.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Kindly revise my Paris itinerary to fit within a budget of ₹1 lakh.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Please replace the flight with train travel in my Delhi to Goa itinerary.",
+"intent": "modify_itinerary"
+},
+{
+"text": "I would like to extend my Switzerland vacation by two days.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Please modify my Singapore itinerary so it is wheelchair accessible.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can you add another day to my Bali trip?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Swap the museum visit with a food tour in my Tokyo itinerary.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Drop one beach from my Goa plan and add a cafe crawl instead.",
+"intent": "modify_itinerary"
+},
+{
+"text": "I wanna make my Manali trip one day shorter.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can we change my Dubai hotel to something cheaper?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Move all outdoor stuff in my Kerala itinerary to the first two days.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Replace the bus ride with a road trip in my Coorg plan.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can you squeeze Agra into my Jaipur weekend plan?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Take out the shopping day from my Paris itinerary.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Shift my Singapore sightseeing to the weekend.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can you shorten my Ladakh itinerary by three days?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Could you replace the train with a flight in my current travel plan?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Is it possible to add Udaipur to my Rajasthan itinerary?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can you make my honeymoon itinerary more luxurious?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Could you remove one destination from my Europe itinerary?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can we reduce the overall budget of my Bali trip to ₹25000?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Would you change my family itinerary to include more child-friendly attractions?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can you rearrange my Tokyo itinerary to avoid long travel between attractions?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Could you update my Rishikesh itinerary for senior citizens?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can I replace one hotel night with a homestay in Kerala?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Add one more day in Goa",
+"intent": "modify_itinerary"
+},
+{
+"text": "Remove Jaipur fort visit",
+"intent": "modify_itinerary"
+},
+{
+"text": "Luxury hotel instead",
+"intent": "modify_itinerary"
+},
+{
+"text": "Shorter Manali trip",
+"intent": "modify_itinerary"
+},
+{
+"text": "Budget under ₹10000",
+"intent": "modify_itinerary"
+},
+{
+"text": "Swap flight with train",
+"intent": "modify_itinerary"
+},
+{
+"text": "Extra day in Paris",
+"intent": "modify_itinerary"
+},
+{
+"text": "Skip beach day",
+"intent": "modify_itinerary"
+},
+{
+"text": "Include Tokyo Disney",
+"intent": "modify_itinerary"
+},
+{
+"text": "Pet-friendly stay only",
+"intent": "modify_itinerary"
+},
+{
+"text": "plz add 1 more day in goa plan",
+"intent": "modify_itinerary"
+},
+{
+"text": "chnge my hotel in bali to cheap one",
+"intent": "modify_itinerary"
+},
+{
+"text": "rmve rafting frm rishikesh trip",
+"intent": "modify_itinerary"
+},
+{
+"text": "make it 5 dys not 7",
+"intent": "modify_itinerary"
+},
+{
+"text": "swich flight to train pls",
+"intent": "modify_itinerary"
+},
+{
+"text": "pls add udaipur in my rajsthan plan",
+"intent": "modify_itinerary"
+},
+{
+"text": "need less expnsive hotel in dubai",
+"intent": "modify_itinerary"
+},
+{
+"text": "chnge beach day to shopping day",
+"intent": "modify_itinerary"
+},
+{
+"text": "add one mor day in paris",
+"intent": "modify_itinerary"
+},
+{
+"text": "rmv one destination frm my europe trip",
+"intent": "modify_itinerary"
+},
+{
+"text": "Meri Goa trip me North Goa ki jagah South Goa rakh do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Jaipur itinerary me shopping ka time kam karke monuments ke liye zyada time de do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Manali trip me Solang Valley ko pehle din shift kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Kerala wale plan me houseboat stay ek raat aur badha do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Ladakh itinerary me Pangong Lake ke liye extra stop add kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Paris trip ka pura schedule thoda relaxed bana do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Tokyo itinerary me anime shopping ke liye extra time add kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Dubai trip se desert safari hata ke city tour add kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Singapore itinerary ko senior citizens ke liye comfortable bana do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Switzerland plan me ek scenic village aur include kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can you replace my hostel in Bali with a mid-range hotel?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Would you move my hiking activity to the last day of the trip?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can you update my itinerary to avoid traveling during the monsoon?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Could you make my Europe itinerary work with only train travel?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can you replace one sightseeing day with a leisure day?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Would it be possible to reduce my itinerary to a weekend trip?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can you add a few adventure activities without increasing the budget?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Could you switch my accommodation to a family-friendly resort?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can you rearrange the itinerary so I spend less time commuting?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Would you update my honeymoon itinerary with a candlelight dinner?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Remove one sightseeing stop",
+"intent": "modify_itinerary"
+},
+{
+"text": "Add another night in Bali",
+"intent": "modify_itinerary"
+},
+{
+"text": "Switch to a flight",
+"intent": "modify_itinerary"
+},
+{
+"text": "Replace luxury hotel",
+"intent": "modify_itinerary"
+},
+{
+"text": "More free time",
+"intent": "modify_itinerary"
+},
+{
+"text": "Skip the museum",
+"intent": "modify_itinerary"
+},
+{
+"text": "Include a food tour",
+"intent": "modify_itinerary"
+},
+{
+"text": "Budget below ₹25000",
+"intent": "modify_itinerary"
+},
+{
+"text": "Pet-friendly hotel only",
+"intent": "modify_itinerary"
+},
+{
+"text": "Shorten the road trip",
+"intent": "modify_itinerary"
+},
+{
+"text": "pls add one more stop in kerala",
+"intent": "modify_itinerary"
+},
+{
+"text": "chnge my hotel to budget one",
+"intent": "modify_itinerary"
+},
+{
+"text": "rmve shopping day frm itinerary",
+"intent": "modify_itinerary"
+},
+{
+"text": "swich bus to flight plz",
+"intent": "modify_itinerary"
+},
+{
+"text": "mak it 3 days only",
+"intent": "modify_itinerary"
+},
+{
+"text": "paris trip ka budget km kro",
+"intent": "modify_itinerary"
+},
+{
+"text": "tokyo plan me disney add kro",
+"intent": "modify_itinerary"
+},
+{
+"text": "goa trip me north hata do",
+"intent": "modify_itinerary"
+},
+{
+"text": "less walkng more cab pls",
+"intent": "modify_itinerary"
+},
+{
+"text": "add homestay insted of hotel",
+"intent": "modify_itinerary"
+},
+{
+"text": "Goa wale plan me ek din aur add kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Meri Bali itinerary me beach hopping kam karke cafes add kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Manali trip ka return train se kar do flight ki jagah.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Rishikesh itinerary me camping ko pehle din shift kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Dubai wale itinerary me luxury hotel ki jagah serviced apartment kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Udaipur trip me boat ride evening me reschedule kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Jaipur itinerary ko festival dates ke hisaab se update kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Singapore trip me Universal Studios ke liye full day reserve kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Switzerland itinerary ka total budget ₹1 lakh ke andar le aao.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Mere existing itinerary me wheelchair accessible transport arrange kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Meri Goa itinerary me ek aur beach add kar do aur shopping ka time kam kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Jaipur trip me hotel change karke heritage stay kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Kerala itinerary se Munnar hata kar Alleppey add kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Ladakh trip ko 10 din se 7 din ka kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Meri Paris itinerary me Louvre ki jagah Eiffel Tower sunset visit rakh do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Singapore plan me Sentosa ke liye ek extra din add kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Dubai itinerary ka budget ₹50000 ke andar adjust kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Rishikesh trip me rafting hata ke camping add kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Tokyo itinerary me train ki jagah flight connections use karna hai.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Udaipur trip ko weekend ke hisaab se adjust kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Goa wale plan me nightlife thodi kam kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Bali itinerary me ek spa session add karna hai.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Manali trip ka last day free rakh do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Switzerland itinerary me scenic train ride include kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Mere family trip me bachchon ke liye aur activities add kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Backpacking itinerary ko thoda aur budget-friendly bana do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Business trip me evening meetings hata do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Road trip ka route thoda chhota kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Honeymoon plan me private dinner add kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Pilgrimage itinerary me ek aur temple include kar do.",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can you move my Goa sightseeing to the second day?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Could you replace the resort in Bali with a private villa?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can we remove one city from my Switzerland itinerary?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Would you update my Kerala itinerary for the monsoon season?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can you fit a road trip into my existing Rajasthan plan?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Is it possible to lower my travel budget to ₹25000 without changing the duration?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Could you change my hotel to something pet-friendly?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can you add a rest day in the middle of my Ladakh itinerary?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Would you switch my return journey from bus to train?",
+"intent": "modify_itinerary"
+},
+{
+"text": "Can you make my Tokyo itinerary less hectic?",
+"intent": "modify_itinerary"
+},
+{
+"text": "One more day in Kerala",
+"intent": "modify_itinerary"
+},
+{
+"text": "Skip shopping in Dubai",
+"intent": "modify_itinerary"
+},
+{
+"text": "Budget hotel instead",
+"intent": "modify_itinerary"
+},
+{
+"text": "Add Munnar stop",
+"intent": "modify_itinerary"
+},
+{
+"text": "Train return only",
+"intent": "modify_itinerary"
+},
+{
+"text": "Less walking please",
+"intent": "modify_itinerary"
+},
+{
+"text": "Remove one activity",
+"intent": "modify_itinerary"
+},
+{
+"text": "Luxury stay upgrade",
+"intent": "modify_itinerary"
+},
+{
+"text": "Shorten final day",
+"intent": "modify_itinerary"
+},
+{
+"text": "Include local market",
+"intent": "modify_itinerary"
+},
+{
+"text": "plz hotel ko change krdo",
+"intent": "modify_itinerary"
+},
+{
+"text": "rmve one day frm my goa trip",
+"intent": "modify_itinerary"
+},
+{
+"text": "bali itenary me spa add kro",
+"intent": "modify_itinerary"
+},
+{
+"text": "chnge train to bus pls",
+"intent": "modify_itinerary"
+},
+{
+"text": "kerla plan ko budget me lao",
+"intent": "modify_itinerary"
+},
+{
+"text": "tokyo ka last day free krdo",
+"intent": "modify_itinerary"
+},
+{
+"text": "paris me aur ek din add krna h",
+"intent": "modify_itinerary"
+},
+{
+"text": "rmv museum add food tour",
+"intent": "modify_itinerary"
+},
+{
+"text": "less activites more relax pls",
+"intent": "modify_itinerary"
+},
+{
+"text": "chnge my stay to homestay",
+"intent": "modify_itinerary"
+}
+]

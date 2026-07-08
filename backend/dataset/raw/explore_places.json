@@ -1,0 +1,602 @@
+[
+{
+"text": "I would like to know the most significant historical attractions in Jaipur.",
+"intent": "explore_places"
+},
+{
+"text": "Please suggest the top natural landmarks to explore in Kerala.",
+"intent": "explore_places"
+},
+{
+"text": "I am interested in discovering cultural attractions in Kyoto.",
+"intent": "explore_places"
+},
+{
+"text": "Kindly recommend family-friendly places to visit in Singapore.",
+"intent": "explore_places"
+},
+{
+"text": "I would like information about hidden gems in Udaipur.",
+"intent": "explore_places"
+},
+{
+"text": "Please tell me about famous spiritual sites in Varanasi.",
+"intent": "explore_places"
+},
+{
+"text": "I want to explore scenic viewpoints around Ladakh.",
+"intent": "explore_places"
+},
+{
+"text": "Please recommend notable museums and galleries in Paris.",
+"intent": "explore_places"
+},
+{
+"text": "I would like to discover interesting shopping districts in Tokyo.",
+"intent": "explore_places"
+},
+{
+"text": "Kindly suggest iconic landmarks worth seeing in London.",
+"intent": "explore_places"
+},
+{
+"text": "What are the coolest places to check out in Goa?",
+"intent": "explore_places"
+},
+{
+"text": "Show me some underrated spots around Manali.",
+"intent": "explore_places"
+},
+{
+"text": "I wanna see the best beaches in Bali.",
+"intent": "explore_places"
+},
+{
+"text": "Tell me where the nightlife is happening in Bangkok.",
+"intent": "explore_places"
+},
+{
+"text": "Need some awesome places to explore in Mysore.",
+"intent": "explore_places"
+},
+{
+"text": "I'm looking for peaceful places around Rishikesh.",
+"intent": "explore_places"
+},
+{
+"text": "What should I explore first in New York?",
+"intent": "explore_places"
+},
+{
+"text": "Recommend some fun attractions in Dubai.",
+"intent": "explore_places"
+},
+{
+"text": "I want to find beautiful waterfalls near Hampi.",
+"intent": "explore_places"
+},
+{
+"text": "Show me the must-see places in Switzerland.",
+"intent": "explore_places"
+},
+{
+"text": "What are the most famous attractions in Jaipur?",
+"intent": "explore_places"
+},
+{
+"text": "Can you suggest hidden places to explore in Goa?",
+"intent": "explore_places"
+},
+{
+"text": "Which temples are worth visiting in Madurai?",
+"intent": "explore_places"
+},
+{
+"text": "Are there any offbeat places in Kerala?",
+"intent": "explore_places"
+},
+{
+"text": "What can I explore around Mount Fuji?",
+"intent": "explore_places"
+},
+{
+"text": "Can you recommend scenic places in Kashmir?",
+"intent": "explore_places"
+},
+{
+"text": "Where can I experience local art in Paris?",
+"intent": "explore_places"
+},
+{
+"text": "What are some good waterfront attractions in Singapore?",
+"intent": "explore_places"
+},
+{
+"text": "Which places in Udaipur are less crowded?",
+"intent": "explore_places"
+},
+{
+"text": "Can you suggest adventure spots near Manali?",
+"intent": "explore_places"
+},
+{
+"text": "Hidden gems in Goa",
+"intent": "explore_places"
+},
+{
+"text": "Historic places in Jaipur",
+"intent": "explore_places"
+},
+{
+"text": "Best viewpoints in Ladakh",
+"intent": "explore_places"
+},
+{
+"text": "Temples around Varanasi",
+"intent": "explore_places"
+},
+{
+"text": "Paris art museums",
+"intent": "explore_places"
+},
+{
+"text": "Tokyo shopping streets",
+"intent": "explore_places"
+},
+{
+"text": "Beaches in Bali",
+"intent": "explore_places"
+},
+{
+"text": "Nightlife in Bangkok",
+"intent": "explore_places"
+},
+{
+"text": "Nature spots in Kerala",
+"intent": "explore_places"
+},
+{
+"text": "Dubai landmarks",
+"intent": "explore_places"
+},
+{
+"text": "plz show best places in goa",
+"intent": "explore_places"
+},
+{
+"text": "wht to see in paris",
+"intent": "explore_places"
+},
+{
+"text": "hidden gemz in jaipur",
+"intent": "explore_places"
+},
+{
+"text": "tokyo me mst places konsa",
+"intent": "explore_places"
+},
+{
+"text": "gud viewpoints in ladakh plz",
+"intent": "explore_places"
+},
+{
+"text": "best beachs in bali",
+"intent": "explore_places"
+},
+{
+"text": "show me famus spots in kerla",
+"intent": "explore_places"
+},
+{
+"text": "dubai atrctions list",
+"intent": "explore_places"
+},
+{
+"text": "varanasi tempels to see",
+"intent": "explore_places"
+},
+{
+"text": "mysore palces worth visitng",
+"intent": "explore_places"
+},
+{
+"text": "Goa me kaun kaun si hidden places explore kar sakta hu?",
+"intent": "explore_places"
+},
+{
+"text": "Jaipur ke famous historical monuments dikhao.",
+"intent": "explore_places"
+},
+{
+"text": "Kerala me nature lovers ke liye best places batao.",
+"intent": "explore_places"
+},
+{
+"text": "Ladakh ke sabse scenic viewpoints kaun se hain?",
+"intent": "explore_places"
+},
+{
+"text": "Rishikesh me peaceful jagah recommend karo.",
+"intent": "explore_places"
+},
+{
+"text": "Udaipur ke hidden gems ke baare me batana.",
+"intent": "explore_places"
+},
+{
+"text": "Paris me art aur culture experience karne ke liye kya dekhna chahiye?",
+"intent": "explore_places"
+},
+{
+"text": "Tokyo ke shopping areas suggest karo.",
+"intent": "explore_places"
+},
+{
+"text": "Singapore me family-friendly attractions kaunsi hain?",
+"intent": "explore_places"
+},
+{
+"text": "Dubai me iconic landmarks explore karna chahta hu.",
+"intent": "explore_places"
+},
+{
+"text": "Bali me beaches ke alawa aur kya explore kar sakte hain?",
+"intent": "explore_places"
+},
+{
+"text": "Bangkok ke nightlife areas ke baare me batao.",
+"intent": "explore_places"
+},
+{
+"text": "Hampi me heritage sites kaunsi miss nahi karni chahiye?",
+"intent": "explore_places"
+},
+{
+"text": "Mysore ke cultural attractions suggest karo.",
+"intent": "explore_places"
+},
+{
+"text": "Varanasi ke spiritual places explore karna hai.",
+"intent": "explore_places"
+},
+{
+"text": "London me first-time visitors ke liye must-see places batao.",
+"intent": "explore_places"
+},
+{
+"text": "New York ke famous sightseeing spots kaun se hain?",
+"intent": "explore_places"
+},
+{
+"text": "Kyoto me traditional places dekhne layak kaun se hain?",
+"intent": "explore_places"
+},
+{
+"text": "Switzerland ke beautiful villages recommend karo.",
+"intent": "explore_places"
+},
+{
+"text": "Manali me adventure spots dikhana.",
+"intent": "explore_places"
+},
+{
+"text": "Can you suggest some quiet places in Goa besides the popular beaches?",
+"intent": "explore_places"
+},
+{
+"text": "Which attractions should I not miss in Singapore?",
+"intent": "explore_places"
+},
+{
+"text": "Are there any hidden temples around Jaipur?",
+"intent": "explore_places"
+},
+{
+"text": "What are some unique places to explore in Bali?",
+"intent": "explore_places"
+},
+{
+"text": "Can you recommend scenic lakes near Udaipur?",
+"intent": "explore_places"
+},
+{
+"text": "Where can I enjoy mountain views in Himachal?",
+"intent": "explore_places"
+},
+{
+"text": "What cultural attractions are worth exploring in Kyoto?",
+"intent": "explore_places"
+},
+{
+"text": "Which landmarks in Dubai are less crowded?",
+"intent": "explore_places"
+},
+{
+"text": "Can you show me famous places around Hampi?",
+"intent": "explore_places"
+},
+{
+"text": "What are the top spiritual attractions in Rishikesh?",
+"intent": "explore_places"
+},
+{
+"text": "Hidden spots in Kerala",
+"intent": "explore_places"
+},
+{
+"text": "Places near Mount Fuji",
+"intent": "explore_places"
+},
+{
+"text": "Art galleries in Paris",
+"intent": "explore_places"
+},
+{
+"text": "Waterfront places in Singapore",
+"intent": "explore_places"
+},
+{
+"text": "Adventure places in Ladakh",
+"intent": "explore_places"
+},
+{
+"text": "Temples in Madurai",
+"intent": "explore_places"
+},
+{
+"text": "Old streets of Kyoto",
+"intent": "explore_places"
+},
+{
+"text": "Night markets in Bangkok",
+"intent": "explore_places"
+},
+{
+"text": "Historic forts in Rajasthan",
+"intent": "explore_places"
+},
+{
+"text": "Nature trails in Manali",
+"intent": "explore_places"
+},
+{
+"text": "pls sugest hidden places in bali",
+"intent": "explore_places"
+},
+{
+"text": "goa me aur kya dekh skta hu",
+"intent": "explore_places"
+},
+{
+"text": "paris ke famus landmarks btao",
+"intent": "explore_places"
+},
+{
+"text": "tokyo shopping strts konsa",
+"intent": "explore_places"
+},
+{
+"text": "kerla me best nature spotz",
+"intent": "explore_places"
+},
+{
+"text": "dubai me hidden atrctions",
+"intent": "explore_places"
+},
+{
+"text": "ladakh ke view points dikhao",
+"intent": "explore_places"
+},
+{
+"text": "mysore me kya kya dekhu",
+"intent": "explore_places"
+},
+{
+"text": "singapor ke must see places",
+"intent": "explore_places"
+},
+{
+"text": "kyoto ke old tempels",
+"intent": "explore_places"
+},{
+"text": "Goa me less crowded beaches kaun si hain?",
+"intent": "explore_places"
+},
+{
+"text": "Jaipur ke royal palaces ke baare me aur batao.",
+"intent": "explore_places"
+},
+{
+"text": "Kerala me wildlife dekhne ke liye best places suggest karo.",
+"intent": "explore_places"
+},
+{
+"text": "Ladakh me photography ke liye top locations kaun si hain?",
+"intent": "explore_places"
+},
+{
+"text": "Rishikesh me riverside attractions explore karna chahta hu.",
+"intent": "explore_places"
+},
+{
+"text": "Udaipur ke lakes aur viewpoints recommend karo.",
+"intent": "explore_places"
+},
+{
+"text": "Paris ke famous gardens aur public spaces dikhana.",
+"intent": "explore_places"
+},
+{
+"text": "Tokyo me anime lovers ke liye kaun si jagah dekhni chahiye?",
+"intent": "explore_places"
+},
+{
+"text": "Singapore ke best nature parks kaun se hain?",
+"intent": "explore_places"
+},
+{
+"text": "Dubai ke modern architecture wale places batao.",
+"intent": "explore_places"
+},
+{
+"text": "What are some beautiful sunrise spots in Manali?",
+"intent": "explore_places"
+},
+{
+"text": "Can you recommend hidden alleys and neighborhoods to explore in Tokyo?",
+"intent": "explore_places"
+},
+{
+"text": "Which attractions in London are great for history lovers?",
+"intent": "explore_places"
+},
+{
+"text": "What are the best places to experience local culture in Bali?",
+"intent": "explore_places"
+},
+{
+"text": "Could you suggest scenic places around Interlaken?",
+"intent": "explore_places"
+},
+{
+"text": "Where can I enjoy peaceful gardens in Kyoto?",
+"intent": "explore_places"
+},
+{
+"text": "Can you recommend famous places to explore in New York at night?",
+"intent": "explore_places"
+},
+{
+"text": "What are some interesting places around Mysore Palace?",
+"intent": "explore_places"
+},
+{
+"text": "Which attractions are perfect for families in Dubai?",
+"intent": "explore_places"
+},
+{
+"text": "Can you suggest offbeat places around Hampi?",
+"intent": "explore_places"
+},
+{
+"text": "Hill viewpoints in Ooty",
+"intent": "explore_places"
+},
+{
+"text": "Hidden streets of Paris",
+"intent": "explore_places"
+},
+{
+"text": "Goa forts to explore",
+"intent": "explore_places"
+},
+{
+"text": "Waterfalls near Manali",
+"intent": "explore_places"
+},
+{
+"text": "Temples in Kyoto",
+"intent": "explore_places"
+},
+{
+"text": "Museums in London",
+"intent": "explore_places"
+},
+{
+"text": "Lakes around Udaipur",
+"intent": "explore_places"
+},
+{
+"text": "Night views in New York",
+"intent": "explore_places"
+},
+{
+"text": "Adventure zones in Rishikesh",
+"intent": "explore_places"
+},
+{
+"text": "Historical ruins in Hampi",
+"intent": "explore_places"
+},
+{
+"text": "goa me secret beaches btao",
+"intent": "explore_places"
+},
+{
+"text": "paris ke hidden spots dikhao",
+"intent": "explore_places"
+},
+{
+"text": "tokyo me anime places konsa",
+"intent": "explore_places"
+},
+{
+"text": "kerla ke waterfalls list kro",
+"intent": "explore_places"
+},
+{
+"text": "dubai ke cool atrctions kya h",
+"intent": "explore_places"
+},
+{
+"text": "ladakh me best photo spotz",
+"intent": "explore_places"
+},
+{
+"text": "rishikesh me kya kya dekhna",
+"intent": "explore_places"
+},
+{
+"text": "singapore ke parks dikhao pls",
+"intent": "explore_places"
+},
+{
+"text": "new york ke famus places",
+"intent": "explore_places"
+},
+{
+"text": "london ke old buildings batao",
+"intent": "explore_places"
+},
+{
+"text": "Mujhe Goa ke Portuguese architecture wale areas dekhne hain.",
+"intent": "explore_places"
+},
+{
+"text": "Jaipur me sunset dekhne ke liye best jagah kaunsi hai?",
+"intent": "explore_places"
+},
+{
+"text": "Kerala ke backwaters ke aas paas aur kya explore kar sakte hain?",
+"intent": "explore_places"
+},
+{
+"text": "Bali me famous temples ke alawa hidden attractions bhi batao.",
+"intent": "explore_places"
+},
+{
+"text": "Tokyo me unique neighborhoods explore karna chahta hu.",
+"intent": "explore_places"
+},
+{
+"text": "Singapore ke free public attractions suggest karo.",
+"intent": "explore_places"
+},
+{
+"text": "Varanasi ke ghats ke alawa aur kya dekhne layak hai?",
+"intent": "explore_places"
+},
+{
+"text": "Bangkok me local markets aur cultural places dikhana.",
+"intent": "explore_places"
+},
+{
+"text": "Switzerland ke lesser-known mountain villages recommend karo.",
+"intent": "explore_places"
+},
+{
+"text": "Mysore me heritage walks ke liye kaun se areas explore karne chahiye?",
+"intent": "explore_places"
+}
+]
+

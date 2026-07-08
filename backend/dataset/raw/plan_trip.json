@@ -1,0 +1,802 @@
+[
+{
+"text": "I would like to plan a 5-day cultural trip to Jaipur with a mid-range budget.",
+"intent": "plan_trip"
+},
+{
+"text": "Please create a weekend itinerary for my family in Udaipur with child-friendly attractions.",
+"intent": "plan_trip"
+},
+{
+"text": "Kindly help me plan a 7-day honeymoon in Kerala with luxury accommodation.",
+"intent": "plan_trip"
+},
+{
+"text": "I need a detailed itinerary for a 10-day solo backpacking trip across Ladakh.",
+"intent": "plan_trip"
+},
+{
+"text": "Please prepare a 3-day business trip schedule for Mumbai including convenient transport.",
+"intent": "plan_trip"
+},
+{
+"text": "I want to organize a budget-friendly 2-day trip to Rishikesh with train travel.",
+"intent": "plan_trip"
+},
+{
+"text": "Could you create a 6-day family vacation plan for Goa with senior-friendly activities?",
+"intent": "plan_trip"
+},
+{
+"text": "I would appreciate a luxury itinerary for a week in Paris with flights included.",
+"intent": "plan_trip"
+},
+{
+"text": "Please plan a 12-day sightseeing holiday across Switzerland within a budget of ₹1 lakh.",
+"intent": "plan_trip"
+},
+{
+"text": "I need assistance creating a monsoon travel plan for Munnar lasting five days.",
+"intent": "plan_trip"
+},
+{
+"text": "Can you help me plan a weekend getaway to Goa with my friends?",
+"intent": "plan_trip"
+},
+{
+"text": "I wanna plan a cheap trip to Manali for three days.",
+"intent": "plan_trip"
+},
+{
+"text": "Help me make a fun Bali itinerary for a week with my cousins.",
+"intent": "plan_trip"
+},
+{
+"text": "Need a road trip plan from Delhi to Jaipur for the weekend.",
+"intent": "plan_trip"
+},
+{
+"text": "Planning a solo adventure in Ladakh for 10 days, can you map it out?",
+"intent": "plan_trip"
+},
+{
+"text": "Let's build a family vacation plan for Kerala this summer.",
+"intent": "plan_trip"
+},
+{
+"text": "I need a chilled itinerary for Singapore with good food spots.",
+"intent": "plan_trip"
+},
+{
+"text": "Make me a budget backpacking plan for Vietnam.",
+"intent": "plan_trip"
+},
+{
+"text": "I want a luxury Dubai vacation plan for five days.",
+"intent": "plan_trip"
+},
+{
+"text": "Can you sort out a quick weekend plan for Rishikesh?",
+"intent": "plan_trip"
+},
+{
+"text": "How should I plan a 7-day honeymoon in Bali?",
+"intent": "plan_trip"
+},
+{
+"text": "Can you create an itinerary for a budget trip to Goa under ₹25000?",
+"intent": "plan_trip"
+},
+{
+"text": "What's the best way to plan a winter vacation in Manali with friends?",
+"intent": "plan_trip"
+},
+{
+"text": "Could you help me plan a family trip to Tokyo for 10 days?",
+"intent": "plan_trip"
+},
+{
+"text": "How can I organize a pilgrimage to Varanasi for my parents?",
+"intent": "plan_trip"
+},
+{
+"text": "Can you make a 3-day Paris itinerary for a couple?",
+"intent": "plan_trip"
+},
+{
+"text": "What would a good road trip through Rajasthan look like?",
+"intent": "plan_trip"
+},
+{
+"text": "Can you plan a pet-friendly holiday in Coorg?",
+"intent": "plan_trip"
+},
+{
+"text": "How do I plan a wheelchair-accessible vacation in Singapore?",
+"intent": "plan_trip"
+},
+{
+"text": "Could you prepare a luxury Switzerland itinerary for two weeks?",
+"intent": "plan_trip"
+},
+{
+"text": "Weekend in Goa with friends",
+"intent": "plan_trip"
+},
+{
+"text": "Budget Ladakh itinerary",
+"intent": "plan_trip"
+},
+{
+"text": "Family vacation to Kerala for 5 days",
+"intent": "plan_trip"
+},
+{
+"text": "Paris honeymoon plan",
+"intent": "plan_trip"
+},
+{
+"text": "Tokyo trip next winter",
+"intent": "plan_trip"
+},
+{
+"text": "Road trip to Udaipur",
+"intent": "plan_trip"
+},
+{
+"text": "Dubai for a long weekend",
+"intent": "plan_trip"
+},
+{
+"text": "Backpacking through Himachal",
+"intent": "plan_trip"
+},
+{
+"text": "Pilgrimage to Kedarnath",
+"intent": "plan_trip"
+},
+{
+"text": "Singapore with kids",
+"intent": "plan_trip"
+},
+{
+"text": "plz plan my goa trip under 20k",
+"intent": "plan_trip"
+},
+{
+"text": "need itenary for manali 5 dys",
+"intent": "plan_trip"
+},
+{
+"text": "wanna plan dubai vacay nxt month",
+"intent": "plan_trip"
+},
+{
+"text": "mak a paris trip for me n my wife",
+"intent": "plan_trip"
+},
+{
+"text": "plan kerla family tour in monsoon",
+"intent": "plan_trip"
+},
+{
+"text": "trip for ladak by bike 7 days plss",
+"intent": "plan_trip"
+},
+{
+"text": "can u plan singapor holiday cheap",
+"intent": "plan_trip"
+},
+{
+"text": "need roadtrip plan delhi to rishikesh asap",
+"intent": "plan_trip"
+},
+{
+"text": "plan bali honeymoon wid luxry stay",
+"intent": "plan_trip"
+},
+{
+"text": "udaipur 2 day trip plan pls",
+"intent": "plan_trip"
+},
+{
+"text": "Mujhe Goa ke liye 4 din ka budget trip plan chahiye.",
+"intent": "plan_trip"
+},
+{
+"text": "Jaipur weekend getaway plan bana do friends ke saath.",
+"intent": "plan_trip"
+},
+{
+"text": "Kerala honeymoon ke liye luxury itinerary suggest karo.",
+"intent": "plan_trip"
+},
+{
+"text": "Manali solo trip ka 5 din ka plan bana do.",
+"intent": "plan_trip"
+},
+{
+"text": "Rishikesh adventure trip bus se plan karna hai.",
+"intent": "plan_trip"
+},
+{
+"text": "Family ke saath Udaipur jana hai, ek achha itinerary bana do.",
+"intent": "plan_trip"
+},
+{
+"text": "Ladakh bike trip ke liye 10 din ka route plan karo.",
+"intent": "plan_trip"
+},
+{
+"text": "Paris vacation plan chahiye couple ke liye next spring.",
+"intent": "plan_trip"
+},
+{
+"text": "Tokyo trip ko ₹1 lakh ke andar kaise plan karun?",
+"intent": "plan_trip"
+},
+{
+"text": "Dubai ke liye 3 din ka luxury travel plan bana do.",
+"intent": "plan_trip"
+},
+{
+"text": "Singapore family trip child-friendly attractions ke saath plan karo.",
+"intent": "plan_trip"
+},
+{
+"text": "Bali backpacking trip low budget me organize karna hai.",
+"intent": "plan_trip"
+},
+{
+"text": "Goa road trip ka complete plan bana do Delhi se.",
+"intent": "plan_trip"
+},
+{
+"text": "Shimla aur Manali cover karne wala 7 din ka itinerary chahiye.",
+"intent": "plan_trip"
+},
+{
+"text": "Mere parents ke liye senior-friendly Varanasi pilgrimage plan karo.",
+"intent": "plan_trip"
+},
+{
+"text": "Switzerland honeymoon trip train travel ke saath plan karna hai.",
+"intent": "plan_trip"
+},
+{
+"text": "Coorg monsoon vacation ke liye itinerary bana do.",
+"intent": "plan_trip"
+},
+{
+"text": "Amritsar weekend trip family ke liye plan kar do.",
+"intent": "plan_trip"
+},
+{
+"text": "Ooty summer vacation ka budget itinerary chahiye.",
+"intent": "plan_trip"
+},
+{
+"text": "Mysore aur Coorg dono cover karne wala trip plan bana do.",
+"intent": "plan_trip"
+},
+{
+"text": "Can we plan Goa trip under ₹15000?",
+"intent": "plan_trip"
+},
+{
+"text": "Mujhe Bali jana hai, itinerary banaoge?",
+"intent": "plan_trip"
+},
+{
+"text": "Friends ke saath Ladakh kab aur kaise plan karein?",
+"intent": "plan_trip"
+},
+{
+"text": "Kerala houseboat include karke trip plan kar do?",
+"intent": "plan_trip"
+},
+{
+"text": "Paris me 5 din ka best travel plan kya hoga?",
+"intent": "plan_trip"
+},
+{
+"text": "Tokyo solo travel ka itinerary bana sakte ho?",
+"intent": "plan_trip"
+},
+{
+"text": "Singapore trip wheelchair accessible kaise plan karun?",
+"intent": "plan_trip"
+},
+{
+"text": "Goa flight se jaun ya train, us hisaab se plan bana do.",
+"intent": "plan_trip"
+},
+{
+"text": "Family ke liye Dubai itinerary banaoge?",
+"intent": "plan_trip"
+},
+{
+"text": "Jaipur aur Udaipur dono cover karne wala trip possible hai?",
+"intent": "plan_trip"
+},
+{
+"text": "Goa with college gang",
+"intent": "plan_trip"
+},
+{
+"text": "Budget Bali plan",
+"intent": "plan_trip"
+},
+{
+"text": "Kerala 6 din family",
+"intent": "plan_trip"
+},
+{
+"text": "Ladakh bike ride itinerary",
+"intent": "plan_trip"
+},
+{
+"text": "Paris honeymoon next month",
+"intent": "plan_trip"
+},
+{
+"text": "Rishikesh rafting trip",
+"intent": "plan_trip"
+},
+{
+"text": "Tokyo in winter",
+"intent": "plan_trip"
+},
+{
+"text": "Dubai luxury vacation",
+"intent": "plan_trip"
+},
+{
+"text": "Coorg road trip",
+"intent": "plan_trip"
+},
+{
+"text": "Varanasi pilgrimage",
+"intent": "plan_trip"
+},
+{
+"text": "plz goa ka trip plan krdo",
+"intent": "plan_trip"
+},
+{
+"text": "ladakh bike trip ka route btao plz",
+"intent": "plan_trip"
+},
+{
+"text": "kerla trip 5 din me plan kro",
+"intent": "plan_trip"
+},
+{
+"text": "pariis honeymoon plan chahiye",
+"intent": "plan_trip"
+},
+{
+"text": "tokyo jane ka plan bnado",
+"intent": "plan_trip"
+},
+{
+"text": "goa under 10k me trip bn skta h?",
+"intent": "plan_trip"
+},
+{
+"text": "dubai vacay plan kro jaldi",
+"intent": "plan_trip"
+},
+{
+"text": "udaipur family tour ka itenary chahiye",
+"intent": "plan_trip"
+},
+{
+"text": "singapor trip cheap me plan krna h",
+"intent": "plan_trip"
+},
+{
+"text": "manali frnds ke sath 3 din ka plan",
+"intent": "plan_trip"
+},
+{
+"text": "I'd like to plan a 15-day Europe trip covering Paris, Switzerland, and Rome with a luxury budget.",
+"intent": "plan_trip"
+},
+{
+"text": "Please create a 7-day itinerary for a couple visiting Bali during the dry season.",
+"intent": "plan_trip"
+},
+{
+"text": "Help me organize a 3-day weekend escape to Pondicherry by road.",
+"intent": "plan_trip"
+},
+{
+"text": "I need a family-friendly itinerary for a week in Kashmir during summer vacation.",
+"intent": "plan_trip"
+},
+{
+"text": "Can you plan a budget solo trip to Hampi for four days?",
+"intent": "plan_trip"
+},
+{
+"text": "I want a train-based itinerary for exploring Darjeeling over five days.",
+"intent": "plan_trip"
+},
+{
+"text": "Please plan a luxury honeymoon to the Maldives for six nights.",
+"intent": "plan_trip"
+},
+{
+"text": "Create a pilgrimage itinerary covering Haridwar and Rishikesh over three days.",
+"intent": "plan_trip"
+},
+{
+"text": "I need a business trip plan for Bengaluru with free evenings for sightseeing.",
+"intent": "plan_trip"
+},
+{
+"text": "Plan a pet-friendly vacation to Mussoorie with a road trip itinerary.",
+"intent": "plan_trip"
+},
+{
+"text": "Can you make a fun itinerary for Phuket with my friends for six days?",
+"intent": "plan_trip"
+},
+{
+"text": "Help me plan a budget trip to Sri Lanka under ₹30000.",
+"intent": "plan_trip"
+},
+{
+"text": "I want a road trip plan through Spiti Valley with adventure activities.",
+"intent": "plan_trip"
+},
+{
+"text": "Let's plan a winter holiday in Auli with skiing included.",
+"intent": "plan_trip"
+},
+{
+"text": "Make me a family itinerary for Disneyland Paris and the city.",
+"intent": "plan_trip"
+},
+{
+"text": "Can you plan a monsoon escape to Meghalaya for a week?",
+"intent": "plan_trip"
+},
+{
+"text": "Need a luxury Singapore itinerary with Marina Bay and Sentosa.",
+"intent": "plan_trip"
+},
+{
+"text": "I want to plan a backpacking trip across Nepal for 10 days.",
+"intent": "plan_trip"
+},
+{
+"text": "Help me create a weekend itinerary for Agra and Fatehpur Sikri.",
+"intent": "plan_trip"
+},
+{
+"text": "I'd like a child-friendly itinerary for Chennai and Mahabalipuram.",
+"intent": "plan_trip"
+},
+{
+"text": "How should I plan a 5-day trip to Andaman Islands?",
+"intent": "plan_trip"
+},
+{
+"text": "Can you help me organize a luxury vacation in Santorini?",
+"intent": "plan_trip"
+},
+{
+"text": "What's a good itinerary for exploring Kyoto in one week?",
+"intent": "plan_trip"
+},
+{
+"text": "Could you plan a budget trip to Ooty under ₹10000?",
+"intent": "plan_trip"
+},
+{
+"text": "Can you build a road trip itinerary from Mumbai to Goa?",
+"intent": "plan_trip"
+},
+{
+"text": "How can I plan a wheelchair-friendly vacation in Dubai?",
+"intent": "plan_trip"
+},
+{
+"text": "Can you prepare a family trip to Hong Kong during the holidays?",
+"intent": "plan_trip"
+},
+{
+"text": "What's the best way to plan a 10-day Australia vacation?",
+"intent": "plan_trip"
+},
+{
+"text": "Can you create a honeymoon itinerary for Mauritius?",
+"intent": "plan_trip"
+},
+{
+"text": "How do I plan a festival trip to Jaipur during Diwali?",
+"intent": "plan_trip"
+},
+{
+"text": "Meghalaya backpacking plan",
+"intent": "plan_trip"
+},
+{
+"text": "Andaman family vacation",
+"intent": "plan_trip"
+},
+{
+"text": "Phuket with friends",
+"intent": "plan_trip"
+},
+{
+"text": "Nepal road adventure",
+"intent": "plan_trip"
+},
+{
+"text": "Maldives honeymoon itinerary",
+"intent": "plan_trip"
+},
+{
+"text": "Kyoto in spring",
+"intent": "plan_trip"
+},
+{
+"text": "Auli skiing weekend",
+"intent": "plan_trip"
+},
+{
+"text": "Hampi budget getaway",
+"intent": "plan_trip"
+},
+{
+"text": "Sri Lanka under ₹30000",
+"intent": "plan_trip"
+},
+{
+"text": "Mussoorie road trip",
+"intent": "plan_trip"
+},
+{
+"text": "Goa ka 5 din ka trip family ke liye plan kar do.",
+"intent": "plan_trip"
+},
+{
+"text": "Bali honeymoon ka mast itinerary bana do.",
+"intent": "plan_trip"
+},
+{
+"text": "Shimla aur Kufri dono cover karna hai, plan bana do.",
+"intent": "plan_trip"
+},
+{
+"text": "Friends ke saath Phuket jana hai, pura trip set kar do.",
+"intent": "plan_trip"
+},
+{
+"text": "Mujhe Kedarnath yatra ka complete travel plan chahiye.",
+"intent": "plan_trip"
+},
+{
+"text": "pls andaman ka budget trip plan krdo",
+"intent": "plan_trip"
+},
+{
+"text": "meghalaya ka 7 din ka itenary bna do",
+"intent": "plan_trip"
+},
+{
+"text": "maldives honeymoon plan under 1 lakh kro",
+"intent": "plan_trip"
+},
+{
+"text": "phuket frnds ke sath trip plan krna h",
+"intent": "plan_trip"
+},
+{
+"text": "kyoto jane ka pura plan bnado pls",
+"intent": "plan_trip"
+},
+{
+"text": "I need a 7-day road trip itinerary covering Mysore and Coorg with scenic stops.",
+"intent": "plan_trip"
+},
+{
+"text": "Please help me plan a luxury vacation to the Maldives for 5 days.",
+"intent": "plan_trip"
+},
+{
+"text": "Create a budget-friendly itinerary for a 3-day trip to Pondicherry.",
+"intent": "plan_trip"
+},
+{
+"text": "I'd like to plan a family holiday in Kashmir during winter.",
+"intent": "plan_trip"
+},
+{
+"text": "Can you organize a 10-day Europe trip starting from Paris?",
+"intent": "plan_trip"
+},
+{
+"text": "Help me build a weekend itinerary for Mussoorie with my partner.",
+"intent": "plan_trip"
+},
+{
+"text": "Plan a 6-day adventure holiday in Nepal with trekking included.",
+"intent": "plan_trip"
+},
+{
+"text": "I want an itinerary for a monsoon getaway to Mahabaleshwar.",
+"intent": "plan_trip"
+},
+{
+"text": "Please prepare a 2-day trip plan for Agra with train travel.",
+"intent": "plan_trip"
+},
+{
+"text": "I need a pet-friendly vacation plan for Ooty next month.",
+"intent": "plan_trip"
+},
+{
+"text": "Can you plan a backpacking trip across Thailand for two weeks?",
+"intent": "plan_trip"
+},
+{
+"text": "Make an itinerary for a family vacation in Bali with kids.",
+"intent": "plan_trip"
+},
+{
+"text": "Help me plan a luxury honeymoon in Santorini.",
+"intent": "plan_trip"
+},
+{
+"text": "I want to create a 5-day itinerary for Hong Kong.",
+"intent": "plan_trip"
+},
+{
+"text": "Plan a spiritual journey covering Haridwar and Rishikesh.",
+"intent": "plan_trip"
+},
+{
+"text": "Can you make a budget itinerary for Hampi over a long weekend?",
+"intent": "plan_trip"
+},
+{
+"text": "I want to visit Sikkim with friends for a week, help me plan it.",
+"intent": "plan_trip"
+},
+{
+"text": "Prepare a wheelchair-friendly travel plan for London.",
+"intent": "plan_trip"
+},
+{
+"text": "I'd like a festival trip itinerary for Kolkata during Durga Puja.",
+"intent": "plan_trip"
+},
+{
+"text": "Can you create a summer vacation plan for Andaman Islands?",
+"intent": "plan_trip"
+},
+{
+"text": "Mujhe Pondicherry ka chill weekend plan bana do.",
+"intent": "plan_trip"
+},
+{
+"text": "Thailand backpacking trip ka budget itinerary chahiye.",
+"intent": "plan_trip"
+},
+{
+"text": "Haridwar aur Rishikesh ek saath cover karna hai, plan bana do.",
+"intent": "plan_trip"
+},
+{
+"text": "Maldives honeymoon ke liye best itinerary bana do.",
+"intent": "plan_trip"
+},
+{
+"text": "Kashmir winter vacation family ke saath plan karna hai.",
+"intent": "plan_trip"
+},
+{
+"text": "Nepal trekking trip organize karne me help karo.",
+"intent": "plan_trip"
+},
+{
+"text": "Andaman 6 din ke liye travel plan chahiye.",
+"intent": "plan_trip"
+},
+{
+"text": "Sikkim road trip ka route suggest karo.",
+"intent": "plan_trip"
+},
+{
+"text": "Mahabaleshwar monsoon getaway plan karna hai.",
+"intent": "plan_trip"
+},
+{
+"text": "Agra weekend trip train se plan karo.",
+"intent": "plan_trip"
+},
+{
+"text": "Europe starting from Paris",
+"intent": "plan_trip"
+},
+{
+"text": "Hampi backpacking itinerary",
+"intent": "plan_trip"
+},
+{
+"text": "Maldives luxury escape",
+"intent": "plan_trip"
+},
+{
+"text": "Andaman family vacation",
+"intent": "plan_trip"
+},
+{
+"text": "London accessible tour",
+"intent": "plan_trip"
+},
+{
+"text": "Sikkim with friends",
+"intent": "plan_trip"
+},
+{
+"text": "Kolkata Durga Puja trip",
+"intent": "plan_trip"
+},
+{
+"text": "Nepal trekking holiday",
+"intent": "plan_trip"
+},
+{
+"text": "Ooty pet-friendly getaway",
+"intent": "plan_trip"
+},
+{
+"text": "Mussoorie couple weekend",
+"intent": "plan_trip"
+},
+{
+"text": "plz thailand backpack trip plan kro",
+"intent": "plan_trip"
+},
+{
+"text": "maldivs honeymoon ka plan bnao",
+"intent": "plan_trip"
+},
+{
+"text": "sikkim trip frnds ke sath set krdo",
+"intent": "plan_trip"
+},
+{
+"text": "hampi 3 day itenary chahiye",
+"intent": "plan_trip"
+},
+{
+"text": "agrra weekend plan btao",
+"intent": "plan_trip"
+},
+{
+"text": "london wheelchair trip plan krna h",
+"intent": "plan_trip"
+},
+{
+"text": "pondi trip under 15k bnado",
+"intent": "plan_trip"
+},
+{
+"text": "nepal trek ka pura plan chahiye yrr",
+"intent": "plan_trip"
+},
+{
+"text": "kolkata durga puja trip plss",
+"intent": "plan_trip"
+},
+{
+"text": "andaman family vacay ka itenary",
+"intent": "plan_trip"
+}
+]

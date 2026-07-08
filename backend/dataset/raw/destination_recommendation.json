@@ -1,0 +1,602 @@
+[
+{
+"text": "I would like a recommendation for a peaceful mountain destination to visit during summer.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Please suggest an ideal beach destination for a couple planning a vacation.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Kindly recommend a heritage destination suitable for first-time travelers.",
+"intent": "destination_recommendation"
+},
+{
+"text": "I am looking for a family-friendly destination to visit during the winter holidays.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Please recommend a destination for a luxury honeymoon.",
+"intent": "destination_recommendation"
+},
+{
+"text": "I would appreciate suggestions for a spiritual destination in India.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Please suggest a destination that is ideal for adventure enthusiasts.",
+"intent": "destination_recommendation"
+},
+{
+"text": "I need recommendations for a destination under a budget of ₹25000.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Kindly suggest a visa-free international destination for Indian travelers.",
+"intent": "destination_recommendation"
+},
+{
+"text": "I would like recommendations for a relaxing destination during the monsoon season.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Where should I go if I just want beaches and chill vibes?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Need a cool place to visit with my friends this long weekend.",
+"intent": "destination_recommendation"
+},
+{
+"text": "I'm confused between mountains and beaches, what do you suggest?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Suggest somewhere fun for a solo trip.",
+"intent": "destination_recommendation"
+},
+{
+"text": "I wanna escape the city for a few days, any ideas?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Recommend a destination with amazing nature.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Looking for a place with great nightlife.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Need a destination that's perfect for backpacking.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Suggest a place where I can actually relax.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Help me pick a destination for my next vacation.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Which destination is best for a honeymoon?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Can you recommend a destination under ₹10000?",
+"intent": "destination_recommendation"
+},
+{
+"text": "What destination would you suggest for a family vacation?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Which place is good for a winter getaway?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Can you suggest a destination for senior citizens?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Where should I travel if I love adventure sports?",
+"intent": "destination_recommendation"
+},
+{
+"text": "What destination works well for a long weekend?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Which country is good for a first international trip?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Can you recommend a pet-friendly travel destination?",
+"intent": "destination_recommendation"
+},
+{
+"text": "What's a good destination for nature lovers?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Beach destination",
+"intent": "destination_recommendation"
+},
+{
+"text": "Mountain getaway",
+"intent": "destination_recommendation"
+},
+{
+"text": "Budget international trip",
+"intent": "destination_recommendation"
+},
+{
+"text": "Luxury honeymoon",
+"intent": "destination_recommendation"
+},
+{
+"text": "Solo backpacking",
+"intent": "destination_recommendation"
+},
+{
+"text": "Weekend escape",
+"intent": "destination_recommendation"
+},
+{
+"text": "Family holiday",
+"intent": "destination_recommendation"
+},
+{
+"text": "Nature destination",
+"intent": "destination_recommendation"
+},
+{
+"text": "Spiritual travel",
+"intent": "destination_recommendation"
+},
+{
+"text": "Visa-free country",
+"intent": "destination_recommendation"
+},
+{
+"text": "plz sugest a gud beach destination",
+"intent": "destination_recommendation"
+},
+{
+"text": "need cheap place to travl",
+"intent": "destination_recommendation"
+},
+{
+"text": "whts best place for honeymoon",
+"intent": "destination_recommendation"
+},
+{
+"text": "recomend me mountain trip",
+"intent": "destination_recommendation"
+},
+{
+"text": "best destinaton for solo",
+"intent": "destination_recommendation"
+},
+{
+"text": "under 25k where shud i go",
+"intent": "destination_recommendation"
+},
+{
+"text": "good place fr family vacay",
+"intent": "destination_recommendation"
+},
+{
+"text": "need visa free cuntry",
+"intent": "destination_recommendation"
+},
+{
+"text": "pet frndly destination pls",
+"intent": "destination_recommendation"
+},
+{
+"text": "winter trip sugestions",
+"intent": "destination_recommendation"
+},
+{
+"text": "Goa ya Kerala me se kis destination ko choose karna better rahega?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Mujhe summer vacation ke liye koi thandi jagah recommend karo.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Family ke saath jane ke liye best destination suggest karo.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Solo trip ke liye koi safe destination batao.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Honeymoon ke liye India me sabse achhi destination kaunsi hogi?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Adventure pasand hai, us hisaab se koi destination recommend karo.",
+"intent": "destination_recommendation"
+},
+{
+"text": "₹50000 ke andar international destination suggest karo.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Monsoon me ghoomne ke liye best destination kya hogi?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Long weekend ke liye koi nearby destination recommend karo.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Nature lovers ke liye best destination batao.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Beach vibes chahiye, kaha jaun?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Friends ke saath mast trip ke liye koi jagah suggest karo.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Mujhe crowded places avoid karni hain, kya recommend karoge?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Relax karna hai bas, destination suggest karo.",
+"intent": "destination_recommendation"
+},
+{
+"text": "First international trip ke liye koi easy destination batao.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Luxury vacation ke liye best place recommend karo.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Backpacking ke liye koi underrated destination chahiye.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Festival season me kaha jana worth rahega?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Kids ke saath travel karna hai, destination suggest karo.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Mujhe mountains aur greenery dono chahiye, kaha jaun?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Can you suggest a destination for a peaceful solo vacation?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Which destination is ideal for a couple during monsoon?",
+"intent": "destination_recommendation"
+},
+{
+"text": "What would you recommend for a first backpacking trip?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Can you suggest somewhere that's good for both nature and adventure?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Which destination is best if I only have a long weekend?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Can you recommend a destination that doesn't require a visa?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Where should I travel for a luxury holiday?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Which destination is suitable for senior citizens?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Can you suggest somewhere child-friendly for a holiday?",
+"intent": "destination_recommendation"
+},
+{
+"text": "What's a good destination for a winter vacation?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Weekend destination",
+"intent": "destination_recommendation"
+},
+{
+"text": "Peaceful hill station",
+"intent": "destination_recommendation"
+},
+{
+"text": "Beach holiday ideas",
+"intent": "destination_recommendation"
+},
+{
+"text": "Adventure destination",
+"intent": "destination_recommendation"
+},
+{
+"text": "Family getaway",
+"intent": "destination_recommendation"
+},
+{
+"text": "Luxury destination",
+"intent": "destination_recommendation"
+},
+{
+"text": "Pet-friendly trip",
+"intent": "destination_recommendation"
+},
+{
+"text": "Nature escape",
+"intent": "destination_recommendation"
+},
+{
+"text": "International vacation",
+"intent": "destination_recommendation"
+},
+{
+"text": "Spiritual destination",
+"intent": "destination_recommendation"
+},
+{
+"text": "plz recomend hill station",
+"intent": "destination_recommendation"
+},
+{
+"text": "need gud beach place",
+"intent": "destination_recommendation"
+},
+{
+"text": "family ke liye best destinaton",
+"intent": "destination_recommendation"
+},
+{
+"text": "solo trip kaha jau pls",
+"intent": "destination_recommendation"
+},
+{
+"text": "cheap internashnal destination",
+"intent": "destination_recommendation"
+},
+{
+"text": "honeymon ke liye place btao",
+"intent": "destination_recommendation"
+},
+{
+"text": "adventur wali jagah chahiye",
+"intent": "destination_recommendation"
+},
+{
+"text": "visa free countri suggest kro",
+"intent": "destination_recommendation"
+},
+{
+"text": "pet frendly place batao",
+"intent": "destination_recommendation"
+},
+{
+"text": "under 50k kaha ghumu",
+"intent": "destination_recommendation"
+},
+{
+"text": "Mujhe beach aur nightlife dono ke liye ek hi destination recommend karo.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Winter me snowfall dekhni ho to kis destination par jana chahiye?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Couple ke liye peaceful destination suggest karo jahan nature ho.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Under ₹10000 me weekend ke liye koi achha destination batao.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Visa-free international destination recommend karo jo beginners ke liye achha ho.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Friends ke group ke liye adventurous destination chahiye.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Monsoon me greenery enjoy karne ke liye best destination batao.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Pilgrimage ke liye kaunsi destination sabse achhi rahegi?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Luxury international vacation ke liye koi destination suggest karo.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Wheelchair accessible destination recommend kar do.",
+"intent": "destination_recommendation"
+},
+{
+"text": "I'm looking for a destination that's perfect for a digital detox.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Recommend a destination where I can enjoy both mountains and lakes.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Which destination would you pick for someone traveling abroad for the first time?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Can you suggest a destination that's lively without being overcrowded?",
+"intent": "destination_recommendation"
+},
+{
+"text": "What destination would you recommend for a relaxing holiday with parents?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Which destination is ideal for photography enthusiasts?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Can you recommend somewhere with a mix of culture and nature?",
+"intent": "destination_recommendation"
+},
+{
+"text": "I'm searching for a destination that's great during festival season.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Suggest a destination that's suitable for traveling with a pet.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Recommend a destination where I can completely disconnect from city life.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Desert destination",
+"intent": "destination_recommendation"
+},
+{
+"text": "Romantic getaway",
+"intent": "destination_recommendation"
+},
+{
+"text": "Visa-free holiday",
+"intent": "destination_recommendation"
+},
+{
+"text": "Monsoon escape",
+"intent": "destination_recommendation"
+},
+{
+"text": "Snow destination",
+"intent": "destination_recommendation"
+},
+{
+"text": "Offbeat vacation",
+"intent": "destination_recommendation"
+},
+{
+"text": "Weekend with friends",
+"intent": "destination_recommendation"
+},
+{
+"text": "Couple vacation",
+"intent": "destination_recommendation"
+},
+{
+"text": "City break",
+"intent": "destination_recommendation"
+},
+{
+"text": "Relaxing holiday",
+"intent": "destination_recommendation"
+},
+{
+"text": "recomend me snow place",
+"intent": "destination_recommendation"
+},
+{
+"text": "best place fr monsoon trip",
+"intent": "destination_recommendation"
+},
+{
+"text": "need a luxry destinaton",
+"intent": "destination_recommendation"
+},
+{
+"text": "which countri shud i visit",
+"intent": "destination_recommendation"
+},
+{
+"text": "pet frndly holiday spot",
+"intent": "destination_recommendation"
+},
+{
+"text": "where shud frends go",
+"intent": "destination_recommendation"
+},
+{
+"text": "gud place for backpackrs",
+"intent": "destination_recommendation"
+},
+{
+"text": "need place wid nature",
+"intent": "destination_recommendation"
+},
+{
+"text": "frist time abroad sugestion",
+"intent": "destination_recommendation"
+},
+{
+"text": "under 10k trip ideas plz",
+"intent": "destination_recommendation"
+},
+{
+"text": "Agar sirf relaxation chahiye ho to kaha jana chahiye?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Mujhe jungle experience ke liye koi destination recommend karo.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Beach se zyada mountains pasand hain, kya suggest karoge?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Bachchon ke saath travel ke liye safe destination batao.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Koi underrated destination suggest karo jahan tourists kam hote hain.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Mujhe heritage aur culture dono ke liye ek destination chahiye.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Road trip ke liye sabse achha destination kaunsa hoga?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Solo female traveler ke liye kaunsi destination suitable hogi?",
+"intent": "destination_recommendation"
+},
+{
+"text": "Nature photography ke liye best destination recommend karo.",
+"intent": "destination_recommendation"
+},
+{
+"text": "Festival holidays me visit karne ke liye koi unique destination suggest karo.",
+"intent": "destination_recommendation"
+}
+]

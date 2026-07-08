@@ -1,0 +1,161 @@
+[
+{
+"text": "I am looking for a budget hotel in Jaipur under ₹2000 per night.",
+"intent": "hotel_query"
+},
+{
+"text": "Please recommend a luxury resort in Goa for a couple.",
+"intent": "hotel_query"
+},
+{
+"text": "I would like to find a heritage hotel in Udaipur.",
+"intent": "hotel_query"
+},
+{
+"text": "Kindly suggest a family-friendly hotel in Kerala with breakfast included.",
+"intent": "hotel_query"
+},
+{
+"text": "I need a wheelchair-accessible hotel in Singapore.",
+"intent": "hotel_query"
+},
+{
+"text": "Please help me find a boutique hotel in Paris near the city center.",
+"intent": "hotel_query"
+},
+{
+"text": "I am searching for a pet-friendly homestay in Manali.",
+"intent": "hotel_query"
+},
+{
+"text": "Please suggest a serviced apartment in Dubai for a week-long stay.",
+"intent": "hotel_query"
+},
+{
+"text": "I would like to stay at a beach resort in Bali.",
+"intent": "hotel_query"
+},
+{
+"text": "Kindly recommend a mountain lodge in Ladakh.",
+"intent": "hotel_query"
+},
+{
+"text": "Need a nice hotel in Goa with a pool.",
+"intent": "hotel_query"
+},
+{
+"text": "Looking for a cheap hostel in Rishikesh.",
+"intent": "hotel_query"
+},
+{
+"text": "I want a cozy Airbnb in Tokyo.",
+"intent": "hotel_query"
+},
+{
+"text": "Show me hotels in Switzerland with amazing views.",
+"intent": "hotel_query"
+},
+{
+"text": "Need a place to stay in Jaipur that's not too expensive.",
+"intent": "hotel_query"
+},
+{
+"text": "I'm after a beachfront resort in Goa.",
+"intent": "hotel_query"
+},
+{
+"text": "Looking for a hostel where solo travelers usually stay in Bali.",
+"intent": "hotel_query"
+},
+{
+"text": "Need a family hotel in Dubai.",
+"intent": "hotel_query"
+},
+{
+"text": "I want a luxury stay in Paris.",
+"intent": "hotel_query"
+},
+{
+"text": "Find me a homestay in Kerala.",
+"intent": "hotel_query"
+},
+{
+"text": "Can you recommend a hotel in Manali with breakfast included?",
+"intent": "hotel_query"
+},
+{
+"text": "Are there any budget hotels in Udaipur under ₹1000 per night?",
+"intent": "hotel_query"
+},
+{
+"text": "Which resort in Goa has a private beach?",
+"intent": "hotel_query"
+},
+{
+"text": "Can you suggest a pet-friendly hotel in Jaipur?",
+"intent": "hotel_query"
+},
+{
+"text": "Is there a hostel near the city center in Tokyo?",
+"intent": "hotel_query"
+},
+{
+"text": "What are the best boutique hotels in Singapore?",
+"intent": "hotel_query"
+},
+{
+"text": "Can I find a heritage property in Rajasthan for my stay?",
+"intent": "hotel_query"
+},
+{
+"text": "Which hotels in Bali are suitable for honeymoon couples?",
+"intent": "hotel_query"
+},
+{
+"text": "Are there any serviced apartments in London?",
+"intent": "hotel_query"
+},
+{
+"text": "Can you show me hotels in Ladakh with mountain views?",
+"intent": "hotel_query"
+},
+{
+"text": "Budget hotel in Goa",
+"intent": "hotel_query"
+},
+{
+"text": "Hostel in Tokyo",
+"intent": "hotel_query"
+},
+{
+"text": "Luxury resort in Bali",
+"intent": "hotel_query"
+},
+{
+"text": "Pet-friendly stay",
+"intent": "hotel_query"
+},
+{
+"text": "Airbnb near city center",
+"intent": "hotel_query"
+},
+{
+"text": "Heritage hotel",
+"intent": "hotel_query"
+},
+{
+"text": "Beach resort",
+"intent": "hotel_query"
+},
+{
+"text": "Mountain lodge",
+"intent": "hotel_query"
+},
+{
+"text": "Serviced apartment",
+"intent": "hotel_query"
+},
+{
+"text": "Family hotel",
+"intent": "hotel_query"
+},
