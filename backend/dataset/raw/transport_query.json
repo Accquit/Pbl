@@ -1,0 +1,482 @@
+[
+{
+"text": "I would like to know the fastest way to travel from Delhi to Jaipur.",
+"intent": "transport_query"
+},
+{
+"text": "Please suggest the most economical transport option from Mumbai to Goa.",
+"intent": "transport_query"
+},
+{
+"text": "I need information about train services between Chennai and Ooty.",
+"intent": "transport_query"
+},
+{
+"text": "Kindly compare flights and trains for traveling from Delhi to Varanasi.",
+"intent": "transport_query"
+},
+{
+"text": "Please tell me the most comfortable way to travel from Manali to Leh.",
+"intent": "transport_query"
+},
+{
+"text": "I would like to know the ferry options available in Kochi.",
+"intent": "transport_query"
+},
+{
+"text": "Please provide details about flights from Delhi to Dubai.",
+"intent": "transport_query"
+},
+{
+"text": "I am looking for transport options from Mumbai to Singapore.",
+"intent": "transport_query"
+},
+{
+"text": "Kindly recommend the best mode of transport from Tokyo to Kyoto.",
+"intent": "transport_query"
+},
+{
+"text": "I would like information about metro connectivity in Singapore.",
+"intent": "transport_query"
+},
+{
+"text": "Need the cheapest way to get from Bangalore to Mysore.",
+"intent": "transport_query"
+},
+{
+"text": "What's the quickest way to reach Goa from Pune?",
+"intent": "transport_query"
+},
+{
+"text": "I'm thinking of driving from Delhi to Rishikesh, is that a good idea?",
+"intent": "transport_query"
+},
+{
+"text": "Need a cab from Jaipur to Ajmer.",
+"intent": "transport_query"
+},
+{
+"text": "Looking for a night bus from Manali to Delhi.",
+"intent": "transport_query"
+},
+{
+"text": "Should I fly or take the train to Kolkata?",
+"intent": "transport_query"
+},
+{
+"text": "Can I rent a bike in Leh?",
+"intent": "transport_query"
+},
+{
+"text": "Need ferry timings in Goa.",
+"intent": "transport_query"
+},
+{
+"text": "Looking for airport transfer options in Dubai.",
+"intent": "transport_query"
+},
+{
+"text": "Need metro details for Tokyo.",
+"intent": "transport_query"
+},
+{
+"text": "Is the train faster than the bus from Delhi to Chandigarh?",
+"intent": "transport_query"
+},
+{
+"text": "Can you compare flights and buses from Mumbai to Hyderabad?",
+"intent": "transport_query"
+},
+{
+"text": "What is the cheapest way to travel from India to Nepal?",
+"intent": "transport_query"
+},
+{
+"text": "How long does it take to drive from Chennai to Pondicherry?",
+"intent": "transport_query"
+},
+{
+"text": "Are there direct flights from Delhi to Bali?",
+"intent": "transport_query"
+},
+{
+"text": "Which transport option is best for senior citizens between Agra and Jaipur?",
+"intent": "transport_query"
+},
+{
+"text": "Can I book a ferry from Athens to Santorini?",
+"intent": "transport_query"
+},
+{
+"text": "What's the distance between Manali and Leh by road?",
+"intent": "transport_query"
+},
+{
+"text": "Is self-driving from Mumbai to Goa practical?",
+"intent": "transport_query"
+},
+{
+"text": "Can you tell me the train timings from Delhi to Amritsar?",
+"intent": "transport_query"
+},
+{
+"text": "Flight to Dubai",
+"intent": "transport_query"
+},
+{
+"text": "Delhi to Jaipur train",
+"intent": "transport_query"
+},
+{
+"text": "Mumbai Goa bus",
+"intent": "transport_query"
+},
+{
+"text": "Cab to airport",
+"intent": "transport_query"
+},
+{
+"text": "Metro route",
+"intent": "transport_query"
+},
+{
+"text": "Bike rental",
+"intent": "transport_query"
+},
+{
+"text": "Road trip distance",
+"intent": "transport_query"
+},
+{
+"text": "Ferry timings",
+"intent": "transport_query"
+},
+{
+"text": "Train schedule",
+"intent": "transport_query"
+},
+{
+"text": "Bus availability",
+"intent": "transport_query"
+},
+{
+"text": "plz tell cheapest train delhi to jaipur",
+"intent": "transport_query"
+},
+{
+"text": "need bus frm mumbai to goa",
+"intent": "transport_query"
+},
+{
+"text": "flite to dubai timing",
+"intent": "transport_query"
+},
+{
+"text": "cab frm airport to hotel",
+"intent": "transport_query"
+},
+{
+"text": "bike rent in leh",
+"intent": "transport_query"
+},
+{
+"text": "cheep train to varanasi",
+"intent": "transport_query"
+},
+{
+"text": "metro route singapor",
+"intent": "transport_query"
+},
+{
+"text": "best bus to manali",
+"intent": "transport_query"
+},
+{
+"text": "fery timing in goa",
+"intent": "transport_query"
+},
+{
+"text": "roadtrip delhi rishikesh distnce",
+"intent": "transport_query"
+},
+{
+"text": "Delhi se Jaipur jane ke liye sabse sasta option kya hai?",
+"intent": "transport_query"
+},
+{
+"text": "Mumbai se Goa train better rahegi ya bus?",
+"intent": "transport_query"
+},
+{
+"text": "Manali se Leh ke liye cab mil jayegi?",
+"intent": "transport_query"
+},
+{
+"text": "Delhi se Dubai ki direct flight chahiye.",
+"intent": "transport_query"
+},
+{
+"text": "Tokyo me metro kaise use karte hain?",
+"intent": "transport_query"
+},
+{
+"text": "Singapore me MRT ka route batao.",
+"intent": "transport_query"
+},
+{
+"text": "Goa me bike rent kaha se milegi?",
+"intent": "transport_query"
+},
+{
+"text": "Chennai se Ooty bus timings batao.",
+"intent": "transport_query"
+},
+{
+"text": "Mumbai airport se city ke liye cab options chahiye.",
+"intent": "transport_query"
+},
+{
+"text": "Kochi me ferry service ke timings kya hain?",
+"intent": "transport_query"
+},
+{
+"text": "Can you compare train and flight from Delhi to Mumbai?",
+"intent": "transport_query"
+},
+{
+"text": "Which is faster, bus or cab from Jaipur to Udaipur?",
+"intent": "transport_query"
+},
+{
+"text": "Is there an overnight train from Bangalore to Hyderabad?",
+"intent": "transport_query"
+},
+{
+"text": "How much time does a flight from Mumbai to Singapore take?",
+"intent": "transport_query"
+},
+{
+"text": "Can I rent a scooter in Bali?",
+"intent": "transport_query"
+},
+{
+"text": "Are there ferries between Hong Kong islands?",
+"intent": "transport_query"
+},
+{
+"text": "What's the best transport from Paris airport to the city?",
+"intent": "transport_query"
+},
+{
+"text": "Can I travel from Tokyo to Osaka by bullet train?",
+"intent": "transport_query"
+},
+{
+"text": "Is self-drive available in New Zealand for tourists?",
+"intent": "transport_query"
+},
+{
+"text": "Which option is cheaper between cab and metro in Delhi?",
+"intent": "transport_query"
+},
+{
+"text": "Airport transfer",
+"intent": "transport_query"
+},
+{
+"text": "Delhi metro",
+"intent": "transport_query"
+},
+{
+"text": "Goa bike rental",
+"intent": "transport_query"
+},
+{
+"text": "Night train",
+"intent": "transport_query"
+},
+{
+"text": "Self-drive car",
+"intent": "transport_query"
+},
+{
+"text": "Bus timings",
+"intent": "transport_query"
+},
+{
+"text": "Flight duration",
+"intent": "transport_query"
+},
+{
+"text": "Cab fare",
+"intent": "transport_query"
+},
+{
+"text": "Ferry booking",
+"intent": "transport_query"
+},
+{
+"text": "Train availability",
+"intent": "transport_query"
+},
+{
+"text": "I need the most comfortable transport option from Delhi to Shimla.",
+"intent": "transport_query"
+},
+{
+"text": "Please compare bus and self-drive options between Mysore and Coorg.",
+"intent": "transport_query"
+},
+{
+"text": "I would like to know if there are direct flights from Chennai to Bangkok.",
+"intent": "transport_query"
+},
+{
+"text": "Kindly suggest the best transport from Zurich to Interlaken.",
+"intent": "transport_query"
+},
+{
+"text": "Please provide information about train connectivity between Paris and Amsterdam.",
+"intent": "transport_query"
+},
+{
+"text": "Looking for the fastest way to travel from Kochi to Munnar.",
+"intent": "transport_query"
+},
+{
+"text": "Need transport from Delhi airport to Gurgaon.",
+"intent": "transport_query"
+},
+{
+"text": "What's the easiest way to get from Jaipur to Pushkar?",
+"intent": "transport_query"
+},
+{
+"text": "I'm trying to decide between a train and a flight from Delhi to Srinagar.",
+"intent": "transport_query"
+},
+{
+"text": "Need a reliable cab service from Mumbai airport to Pune.",
+"intent": "transport_query"
+},
+{
+"text": "Can you tell me how long the road trip from Bangalore to Hampi takes?",
+"intent": "transport_query"
+},
+{
+"text": "Is there a direct bus from Rishikesh to Dehradun airport?",
+"intent": "transport_query"
+},
+{
+"text": "Can I book ferry tickets from Bali to Nusa Penida?",
+"intent": "transport_query"
+},
+{
+"text": "Which is the cheapest way to travel from London to Edinburgh?",
+"intent": "transport_query"
+},
+{
+"text": "Are overnight buses available from Jaipur to Jaisalmer?",
+"intent": "transport_query"
+},
+{
+"text": "Can senior citizens easily travel from Agra to Delhi by train?",
+"intent": "transport_query"
+},
+{
+"text": "How frequently do metro trains run in Dubai?",
+"intent": "transport_query"
+},
+{
+"text": "Is renting a bike a good option for getting around Udaipur?",
+"intent": "transport_query"
+},
+{
+"text": "What's the travel time from Osaka to Kyoto by train?",
+"intent": "transport_query"
+},
+{
+"text": "Can I pre-book an airport taxi in Singapore?",
+"intent": "transport_query"
+},
+{
+"text": "Delhi se Agra train kitni der leti hai?",
+"intent": "transport_query"
+},
+{
+"text": "Goa me scooter rent karna easy hai kya?",
+"intent": "transport_query"
+},
+{
+"text": "Mumbai se Pune bus ya train, kya better rahega?",
+"intent": "transport_query"
+},
+{
+"text": "Manali jane ke liye Volvo bus milti hai?",
+"intent": "transport_query"
+},
+{
+"text": "Dubai metro airport tak jati hai kya?",
+"intent": "transport_query"
+},
+{
+"text": "Tokyo se Kyoto bullet train ka timing batao.",
+"intent": "transport_query"
+},
+{
+"text": "Singapore airport se city ka fastest transport kya hai?",
+"intent": "transport_query"
+},
+{
+"text": "Paris me metro pass lena sahi rahega?",
+"intent": "transport_query"
+},
+{
+"text": "Leh me bike rental ka option available hai?",
+"intent": "transport_query"
+},
+{
+"text": "Chennai se Pondicherry road trip kitne hours ka hai?",
+"intent": "transport_query"
+},
+{
+"text": "cheep flite to singapore",
+"intent": "transport_query"
+},
+{
+"text": "best train frm delhi to agra",
+"intent": "transport_query"
+},
+{
+"text": "cab fare jaipur to pushkar",
+"intent": "transport_query"
+},
+{
+"text": "need metro map dubai",
+"intent": "transport_query"
+},
+{
+"text": "goa scooty rent price",
+"intent": "transport_query"
+},
+{
+"text": "bus frm manali to leh",
+"intent": "transport_query"
+},
+{
+"text": "tokyo bullet train booking",
+"intent": "transport_query"
+},
+{
+"text": "paris airport taxi cost",
+"intent": "transport_query"
+},
+{
+"text": "bike rent in udaipur pls",
+"intent": "transport_query"
+},
+{
+"text": "fery bali to nusa penida timing",
+"intent": "transport_query"
+}
+]

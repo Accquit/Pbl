@@ -159,3 +159,324 @@
 "text": "Family hotel",
 "intent": "hotel_query"
 },
+{
+"text": "plz sugest budget hotel in goa",
+"intent": "hotel_query"
+},
+{
+"text": "need cheap hostel in manali",
+"intent": "hotel_query"
+},
+{
+"text": "gud resort in bali with pool",
+"intent": "hotel_query"
+},
+{
+"text": "best hotal in dubai for family",
+"intent": "hotel_query"
+},
+{
+"text": "homstay in kerla near nature",
+"intent": "hotel_query"
+},
+{
+"text": "need airbnb in paris",
+"intent": "hotel_query"
+},
+{
+"text": "pet frndly hotel in jaipur",
+"intent": "hotel_query"
+},
+{
+"text": "hostel under 1000 in rishikesh",
+"intent": "hotel_query"
+},
+{
+"text": "boutiq hotel in singapore",
+"intent": "hotel_query"
+},
+{
+"text": "lodg in ladakh with view",
+"intent": "hotel_query"
+},
+{
+"text": "Goa me budget hotel suggest karo.",
+"intent": "hotel_query"
+},
+{
+"text": "Jaipur me heritage hotel chahiye.",
+"intent": "hotel_query"
+},
+{
+"text": "Kerala me family ke liye resort batao.",
+"intent": "hotel_query"
+},
+{
+"text": "Manali me pet-friendly homestay chahiye.",
+"intent": "hotel_query"
+},
+{
+"text": "Bali me pool wala resort recommend karo.",
+"intent": "hotel_query"
+},
+{
+"text": "Dubai me serviced apartment dekhna hai.",
+"intent": "hotel_query"
+},
+{
+"text": "Paris me boutique hotel suggest karo.",
+"intent": "hotel_query"
+},
+{
+"text": "Tokyo me solo traveler ke liye hostel chahiye.",
+"intent": "hotel_query"
+},
+{
+"text": "Singapore me city center ke paas hotel batao.",
+"intent": "hotel_query"
+},
+{
+"text": "Ladakh me mountain lodge recommend karo.",
+"intent": "hotel_query"
+},
+{
+"text": "Could you recommend a child-friendly hotel in Goa?",
+"intent": "hotel_query"
+},
+{
+"text": "Is there a luxury resort in Kerala with a private pool?",
+"intent": "hotel_query"
+},
+{
+"text": "Can you suggest a hostel in Paris for backpackers?",
+"intent": "hotel_query"
+},
+{
+"text": "Which Airbnb in Bali is good for couples?",
+"intent": "hotel_query"
+},
+{
+"text": "Do you know any affordable hotels in Singapore?",
+"intent": "hotel_query"
+},
+{
+"text": "Can you find a hotel in Tokyo with free breakfast?",
+"intent": "hotel_query"
+},
+{
+"text": "Are there pet-friendly resorts in Goa?",
+"intent": "hotel_query"
+},
+{
+"text": "Which homestays in Manali have mountain views?",
+"intent": "hotel_query"
+},
+{
+"text": "Can you suggest a hotel near the city center in Dubai?",
+"intent": "hotel_query"
+},
+{
+"text": "Is there a boutique hotel in Udaipur with a pool?",
+"intent": "hotel_query"
+},
+{
+"text": "Budget stay under ₹1000",
+"intent": "hotel_query"
+},
+{
+"text": "Luxury honeymoon resort",
+"intent": "hotel_query"
+},
+{
+"text": "Hostel for solo traveler",
+"intent": "hotel_query"
+},
+{
+"text": "Beachfront accommodation",
+"intent": "hotel_query"
+},
+{
+"text": "Pet-friendly resort",
+"intent": "hotel_query"
+},
+{
+"text": "Hotel with breakfast",
+"intent": "hotel_query"
+},
+{
+"text": "Airbnb for family",
+"intent": "hotel_query"
+},
+{
+"text": "Wheelchair accessible hotel",
+"intent": "hotel_query"
+},
+{
+"text": "Homestay in mountains",
+"intent": "hotel_query"
+},
+{
+"text": "Resort with pool",
+"intent": "hotel_query"
+},
+{
+"text": "I'm searching for a luxury hotel in Switzerland with spa facilities.",
+"intent": "hotel_query"
+},
+{
+"text": "Recommend a budget homestay in Hampi for a solo traveler.",
+"intent": "hotel_query"
+},
+{
+"text": "I need a beachfront resort in Phuket for my vacation.",
+"intent": "hotel_query"
+},
+{
+"text": "Please suggest a family-friendly hotel in Mysore with a swimming pool.",
+"intent": "hotel_query"
+},
+{
+"text": "Looking for a boutique hotel in Kyoto near the city center.",
+"intent": "hotel_query"
+},
+{
+"text": "Can you help me find a hostel in Bangkok for backpackers?",
+"intent": "hotel_query"
+},
+{
+"text": "I want a serviced apartment in New York for a short stay.",
+"intent": "hotel_query"
+},
+{
+"text": "Need a luxury resort in Maldives for honeymoon.",
+"intent": "hotel_query"
+},
+{
+"text": "Please recommend a heritage property in Jodhpur.",
+"intent": "hotel_query"
+},
+{
+"text": "I'm looking for a budget hotel in Ooty with breakfast included.",
+"intent": "hotel_query"
+},
+{
+"text": "Is there a hotel in Jaipur with free parking?",
+"intent": "hotel_query"
+},
+{
+"text": "Which resorts in Goa are good for families with kids?",
+"intent": "hotel_query"
+},
+{
+"text": "Can you suggest a pet-friendly Airbnb in Bali?",
+"intent": "hotel_query"
+},
+{
+"text": "Are there any hostels in Singapore with private rooms?",
+"intent": "hotel_query"
+},
+{
+"text": "Can I get a hotel in Manali with mountain-facing rooms?",
+"intent": "hotel_query"
+},
+{
+"text": "Which hotels in Dubai offer airport shuttle service?",
+"intent": "hotel_query"
+},
+{
+"text": "Can you recommend a resort in Kerala for senior citizens?",
+"intent": "hotel_query"
+},
+{
+"text": "Are there budget hotels in Paris near the city center?",
+"intent": "hotel_query"
+},
+{
+"text": "Which homestays in Rishikesh are suitable for couples?",
+"intent": "hotel_query"
+},
+{
+"text": "Can you find a wheelchair-accessible hotel in London?",
+"intent": "hotel_query"
+},
+{
+"text": "Goa me couple ke liye resort chahiye.",
+"intent": "hotel_query"
+},
+{
+"text": "Jaipur me ₹2000 ke andar hotel batao.",
+"intent": "hotel_query"
+},
+{
+"text": "Manali me hostel recommend karo.",
+"intent": "hotel_query"
+},
+{
+"text": "Dubai me luxury hotel suggest karo.",
+"intent": "hotel_query"
+},
+{
+"text": "Singapore me budget stay chahiye.",
+"intent": "hotel_query"
+},
+{
+"text": "Paris me Airbnb dekhna hai.",
+"intent": "hotel_query"
+},
+{
+"text": "Ladakh me lodge with mountain view chahiye.",
+"intent": "hotel_query"
+},
+{
+"text": "Tokyo me affordable hotel suggest karo.",
+"intent": "hotel_query"
+},
+{
+"text": "Kerala me homestay recommend kar do.",
+"intent": "hotel_query"
+},
+{
+"text": "Udaipur me heritage stay chahiye.",
+"intent": "hotel_query"
+},
+{
+"text": "best hotel in goa under 2k",
+"intent": "hotel_query"
+},
+{
+"text": "need cheep hostel in tokyo",
+"intent": "hotel_query"
+},
+{
+"text": "gud homstay in manali",
+"intent": "hotel_query"
+},
+{
+"text": "paris me luxry hotel chahiye",
+"intent": "hotel_query"
+},
+{
+"text": "pet frndly airbnb in bali",
+"intent": "hotel_query"
+},
+{
+"text": "dubai hotel wid pool pls",
+"intent": "hotel_query"
+},
+{
+"text": "hostel under 1000 in jaipur",
+"intent": "hotel_query"
+},
+{
+"text": "need family resrt in kerala",
+"intent": "hotel_query"
+},
+{
+"text": "boutique hotal in kyoto",
+"intent": "hotel_query"
+},
+{
+"text": "serviced apartmnt in singapore",
+"intent": "hotel_query"
+}
+]

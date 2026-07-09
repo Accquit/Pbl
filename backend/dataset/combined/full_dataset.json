@@ -1,0 +1,6002 @@
+[
+  {
+    "text": "I would like to know the estimated budget for a 5-day trip to Goa.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Please provide an approximate cost for a week-long vacation in Kerala.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "I need an estimate of the total expenses for a family trip to Jaipur.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Kindly tell me the expected budget for a honeymoon in Bali.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "I would like to know the daily travel budget required for Paris.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Please estimate the cost of a luxury vacation in Switzerland.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "I need information about the visa fees for traveling to Japan.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Please tell me the approximate travel insurance cost for Europe.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "I would like to estimate the budget for a solo backpacking trip to Ladakh.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Kindly provide the expected expenses for a weekend trip to Rishikesh.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "How much cash should I keep for a Goa trip?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Trying to figure out how expensive Tokyo will be.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Need a rough budget for Dubai.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "How much would a Manali trip usually cost?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Wondering if ₹25000 is enough for Bali.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Need an idea of daily expenses in Singapore.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "What's a realistic budget for a Paris vacation?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Trying to keep my Kerala trip under budget.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "How expensive is Switzerland for a couple?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Need to estimate my travel costs before I decide.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "How much does a 7-day Goa trip usually cost?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Can I visit Jaipur with a budget of ₹10000?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "What's the average daily budget for Tokyo?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "How much should I budget for a family vacation in Kerala?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Is ₹50000 enough for a trip to Singapore?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "How much would a honeymoon in Maldives cost?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Can you estimate the visa expenses for Dubai?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "What's the expected food budget for a week in Bangkok?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "How much should I set aside for activities in Ladakh?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Can I travel to Paris on a backpacker's budget?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Goa trip budget",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Daily expenses",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Visa cost",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Travel insurance",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Weekend budget",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Luxury trip cost",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Family budget",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Backpacking expenses",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Total trip cost",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Under ₹25000",
+    "intent": "budget_query"
+  },
+  {
+    "text": "plz tell goa trip cost",
+    "intent": "budget_query"
+  },
+  {
+    "text": "how mch money for bali",
+    "intent": "budget_query"
+  },
+  {
+    "text": "tokyo daily expnses",
+    "intent": "budget_query"
+  },
+  {
+    "text": "need cheep budget for manali",
+    "intent": "budget_query"
+  },
+  {
+    "text": "switzerland trip prce",
+    "intent": "budget_query"
+  },
+  {
+    "text": "visa fee for japan pls",
+    "intent": "budget_query"
+  },
+  {
+    "text": "paris holiday cost estmate",
+    "intent": "budget_query"
+  },
+  {
+    "text": "dubai travel insurence cost",
+    "intent": "budget_query"
+  },
+  {
+    "text": "ladakh total expnse",
+    "intent": "budget_query"
+  },
+  {
+    "text": "singapor budget for 5 days",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Goa trip ke liye kitna budget rakhna chahiye?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Jaipur weekend trip ka total kharcha kitna aayega?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Kerala vacation ke daily expenses batao.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Bali honeymoon ka approximate budget kya hoga?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Tokyo trip ke liye kitne paise chahiye honge?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Singapore jane ka overall budget estimate chahiye.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Paris vacation ₹1 lakh me ho jayegi kya?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Manali solo trip ka budget batao.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Ladakh backpacking ka expected kharcha kitna hai?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Dubai visa aur insurance ka cost kya hoga?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Can you estimate the budget for a 10-day trip to Thailand?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "How much would I spend on a family vacation in Goa?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Is ₹25000 enough for a week in Kerala?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "What's the average daily cost for backpacking in Bali?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Can you give me an estimate for a luxury trip to Dubai?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "How expensive is Switzerland for a 5-day holiday?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "What should I budget for activities in Rishikesh?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "How much does travel insurance usually cost for Europe?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Can I manage a Tokyo trip within ₹1 lakh?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "What's the expected accommodation cost in Paris?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Trip under ₹10000",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Weekend expenses",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Food budget",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Visa fees",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Insurance cost",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Luxury budget",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Daily spending",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Backpacker budget",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Family travel cost",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Vacation expenses",
+    "intent": "budget_query"
+  },
+  {
+    "text": "I would like to estimate the cost of a 15-day Europe vacation.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Please provide a rough budget for a couple visiting Kyoto for one week.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "I need an estimate of accommodation expenses for a stay in London.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Kindly tell me the expected food expenses during a trip to Bangkok.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Please estimate the total travel budget for a family holiday in Dubai.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "I'm trying to work out the cost of a long weekend in Udaipur.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Need to know if Goa fits my ₹15000 budget.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Trying to estimate how much a Ladakh adventure will cost.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "I need a realistic daily spending estimate for New York.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Wondering how expensive Bali is for two people.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Can you estimate the total cost of a honeymoon in Paris?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "How much money should I budget for a backpacking trip to Vietnam?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Is ₹50000 enough for a week in Switzerland?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "What's the expected cost of sightseeing activities in Jaipur?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "How much should I budget for a solo vacation in Singapore?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Can you tell me the average daily expense in Goa for a backpacker?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "How expensive is a luxury vacation in the Maldives?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "What would a family of four spend during a Kerala holiday?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Can I complete a Rishikesh trip within ₹10000?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "What's the estimated visa cost for traveling to Singapore?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Goa trip ka daily budget kitna hoga?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Jaipur ghoomne ka total kharcha estimate karo.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Bali ke liye couple budget kitna rakhna chahiye?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Dubai vacation ₹50000 me manage ho jayegi kya?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Kerala trip me food aur stay ka average expense kya hoga?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Tokyo ke liye per day kitne paise rakhne chahiye?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Paris trip ka luxury budget batao.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Manali weekend trip ka budget estimate chahiye.",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Switzerland jane ke liye minimum budget kitna hona chahiye?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "Thailand trip ka visa aur insurance mila ke kitna kharcha hoga?",
+    "intent": "budget_query"
+  },
+  {
+    "text": "need budjet for dubai trip",
+    "intent": "budget_query"
+  },
+  {
+    "text": "goa daily expence pls",
+    "intent": "budget_query"
+  },
+  {
+    "text": "paris cost under 1 lakh",
+    "intent": "budget_query"
+  },
+  {
+    "text": "cheep bali vacation cost",
+    "intent": "budget_query"
+  },
+  {
+    "text": "tokyo food expnses",
+    "intent": "budget_query"
+  },
+  {
+    "text": "kerla total trip prce",
+    "intent": "budget_query"
+  },
+  {
+    "text": "switzerland luxry budget",
+    "intent": "budget_query"
+  },
+  {
+    "text": "visa fee singapor",
+    "intent": "budget_query"
+  },
+  {
+    "text": "ladakh backpack cost estmate",
+    "intent": "budget_query"
+  },
+  {
+    "text": "weekend trip under 10k",
+    "intent": "budget_query"
+  },
+  {
+    "text": "I would like a recommendation for a peaceful mountain destination to visit during summer.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Please suggest an ideal beach destination for a couple planning a vacation.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Kindly recommend a heritage destination suitable for first-time travelers.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "I am looking for a family-friendly destination to visit during the winter holidays.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Please recommend a destination for a luxury honeymoon.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "I would appreciate suggestions for a spiritual destination in India.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Please suggest a destination that is ideal for adventure enthusiasts.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "I need recommendations for a destination under a budget of ₹25000.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Kindly suggest a visa-free international destination for Indian travelers.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "I would like recommendations for a relaxing destination during the monsoon season.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Where should I go if I just want beaches and chill vibes?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Need a cool place to visit with my friends this long weekend.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "I'm confused between mountains and beaches, what do you suggest?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Suggest somewhere fun for a solo trip.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "I wanna escape the city for a few days, any ideas?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Recommend a destination with amazing nature.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Looking for a place with great nightlife.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Need a destination that's perfect for backpacking.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Suggest a place where I can actually relax.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Help me pick a destination for my next vacation.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Which destination is best for a honeymoon?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Can you recommend a destination under ₹10000?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "What destination would you suggest for a family vacation?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Which place is good for a winter getaway?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Can you suggest a destination for senior citizens?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Where should I travel if I love adventure sports?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "What destination works well for a long weekend?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Which country is good for a first international trip?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Can you recommend a pet-friendly travel destination?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "What's a good destination for nature lovers?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Beach destination",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Mountain getaway",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Budget international trip",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Luxury honeymoon",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Solo backpacking",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Weekend escape",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Family holiday",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Nature destination",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Spiritual travel",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Visa-free country",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "plz sugest a gud beach destination",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "need cheap place to travl",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "whts best place for honeymoon",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "recomend me mountain trip",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "best destinaton for solo",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "under 25k where shud i go",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "good place fr family vacay",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "need visa free cuntry",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "pet frndly destination pls",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "winter trip sugestions",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Goa ya Kerala me se kis destination ko choose karna better rahega?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Mujhe summer vacation ke liye koi thandi jagah recommend karo.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Family ke saath jane ke liye best destination suggest karo.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Solo trip ke liye koi safe destination batao.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Honeymoon ke liye India me sabse achhi destination kaunsi hogi?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Adventure pasand hai, us hisaab se koi destination recommend karo.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "₹50000 ke andar international destination suggest karo.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Monsoon me ghoomne ke liye best destination kya hogi?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Long weekend ke liye koi nearby destination recommend karo.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Nature lovers ke liye best destination batao.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Beach vibes chahiye, kaha jaun?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Friends ke saath mast trip ke liye koi jagah suggest karo.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Mujhe crowded places avoid karni hain, kya recommend karoge?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Relax karna hai bas, destination suggest karo.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "First international trip ke liye koi easy destination batao.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Luxury vacation ke liye best place recommend karo.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Backpacking ke liye koi underrated destination chahiye.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Festival season me kaha jana worth rahega?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Kids ke saath travel karna hai, destination suggest karo.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Mujhe mountains aur greenery dono chahiye, kaha jaun?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Can you suggest a destination for a peaceful solo vacation?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Which destination is ideal for a couple during monsoon?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "What would you recommend for a first backpacking trip?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Can you suggest somewhere that's good for both nature and adventure?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Which destination is best if I only have a long weekend?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Can you recommend a destination that doesn't require a visa?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Where should I travel for a luxury holiday?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Which destination is suitable for senior citizens?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Can you suggest somewhere child-friendly for a holiday?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "What's a good destination for a winter vacation?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Weekend destination",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Peaceful hill station",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Beach holiday ideas",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Adventure destination",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Family getaway",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Luxury destination",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Pet-friendly trip",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Nature escape",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "International vacation",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Spiritual destination",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "plz recomend hill station",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "need gud beach place",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "family ke liye best destinaton",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "solo trip kaha jau pls",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "cheap internashnal destination",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "honeymon ke liye place btao",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "adventur wali jagah chahiye",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "visa free countri suggest kro",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "pet frendly place batao",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "under 50k kaha ghumu",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Mujhe beach aur nightlife dono ke liye ek hi destination recommend karo.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Winter me snowfall dekhni ho to kis destination par jana chahiye?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Couple ke liye peaceful destination suggest karo jahan nature ho.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Under ₹10000 me weekend ke liye koi achha destination batao.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Visa-free international destination recommend karo jo beginners ke liye achha ho.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Friends ke group ke liye adventurous destination chahiye.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Monsoon me greenery enjoy karne ke liye best destination batao.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Pilgrimage ke liye kaunsi destination sabse achhi rahegi?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Luxury international vacation ke liye koi destination suggest karo.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Wheelchair accessible destination recommend kar do.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "I'm looking for a destination that's perfect for a digital detox.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Recommend a destination where I can enjoy both mountains and lakes.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Which destination would you pick for someone traveling abroad for the first time?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Can you suggest a destination that's lively without being overcrowded?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "What destination would you recommend for a relaxing holiday with parents?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Which destination is ideal for photography enthusiasts?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Can you recommend somewhere with a mix of culture and nature?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "I'm searching for a destination that's great during festival season.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Suggest a destination that's suitable for traveling with a pet.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Recommend a destination where I can completely disconnect from city life.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Desert destination",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Romantic getaway",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Visa-free holiday",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Monsoon escape",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Snow destination",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Offbeat vacation",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Weekend with friends",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Couple vacation",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "City break",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Relaxing holiday",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "recomend me snow place",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "best place fr monsoon trip",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "need a luxry destinaton",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "which countri shud i visit",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "pet frndly holiday spot",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "where shud frends go",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "gud place for backpackrs",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "need place wid nature",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "frist time abroad sugestion",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "under 10k trip ideas plz",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Agar sirf relaxation chahiye ho to kaha jana chahiye?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Mujhe jungle experience ke liye koi destination recommend karo.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Beach se zyada mountains pasand hain, kya suggest karoge?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Bachchon ke saath travel ke liye safe destination batao.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Koi underrated destination suggest karo jahan tourists kam hote hain.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Mujhe heritage aur culture dono ke liye ek destination chahiye.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Road trip ke liye sabse achha destination kaunsa hoga?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Solo female traveler ke liye kaunsi destination suitable hogi?",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Nature photography ke liye best destination recommend karo.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "Festival holidays me visit karne ke liye koi unique destination suggest karo.",
+    "intent": "destination_recommendation"
+  },
+  {
+    "text": "I would like to know the most significant historical attractions in Jaipur.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Please suggest the top natural landmarks to explore in Kerala.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "I am interested in discovering cultural attractions in Kyoto.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Kindly recommend family-friendly places to visit in Singapore.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "I would like information about hidden gems in Udaipur.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Please tell me about famous spiritual sites in Varanasi.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "I want to explore scenic viewpoints around Ladakh.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Please recommend notable museums and galleries in Paris.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "I would like to discover interesting shopping districts in Tokyo.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Kindly suggest iconic landmarks worth seeing in London.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "What are the coolest places to check out in Goa?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Show me some underrated spots around Manali.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "I wanna see the best beaches in Bali.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Tell me where the nightlife is happening in Bangkok.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Need some awesome places to explore in Mysore.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "I'm looking for peaceful places around Rishikesh.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "What should I explore first in New York?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Recommend some fun attractions in Dubai.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "I want to find beautiful waterfalls near Hampi.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Show me the must-see places in Switzerland.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "What are the most famous attractions in Jaipur?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Can you suggest hidden places to explore in Goa?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Which temples are worth visiting in Madurai?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Are there any offbeat places in Kerala?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "What can I explore around Mount Fuji?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Can you recommend scenic places in Kashmir?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Where can I experience local art in Paris?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "What are some good waterfront attractions in Singapore?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Which places in Udaipur are less crowded?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Can you suggest adventure spots near Manali?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Hidden gems in Goa",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Historic places in Jaipur",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Best viewpoints in Ladakh",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Temples around Varanasi",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Paris art museums",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Tokyo shopping streets",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Beaches in Bali",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Nightlife in Bangkok",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Nature spots in Kerala",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Dubai landmarks",
+    "intent": "explore_places"
+  },
+  {
+    "text": "plz show best places in goa",
+    "intent": "explore_places"
+  },
+  {
+    "text": "wht to see in paris",
+    "intent": "explore_places"
+  },
+  {
+    "text": "hidden gemz in jaipur",
+    "intent": "explore_places"
+  },
+  {
+    "text": "tokyo me mst places konsa",
+    "intent": "explore_places"
+  },
+  {
+    "text": "gud viewpoints in ladakh plz",
+    "intent": "explore_places"
+  },
+  {
+    "text": "best beachs in bali",
+    "intent": "explore_places"
+  },
+  {
+    "text": "show me famus spots in kerla",
+    "intent": "explore_places"
+  },
+  {
+    "text": "dubai atrctions list",
+    "intent": "explore_places"
+  },
+  {
+    "text": "varanasi tempels to see",
+    "intent": "explore_places"
+  },
+  {
+    "text": "mysore palces worth visitng",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Goa me kaun kaun si hidden places explore kar sakta hu?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Jaipur ke famous historical monuments dikhao.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Kerala me nature lovers ke liye best places batao.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Ladakh ke sabse scenic viewpoints kaun se hain?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Rishikesh me peaceful jagah recommend karo.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Udaipur ke hidden gems ke baare me batana.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Paris me art aur culture experience karne ke liye kya dekhna chahiye?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Tokyo ke shopping areas suggest karo.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Singapore me family-friendly attractions kaunsi hain?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Dubai me iconic landmarks explore karna chahta hu.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Bali me beaches ke alawa aur kya explore kar sakte hain?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Bangkok ke nightlife areas ke baare me batao.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Hampi me heritage sites kaunsi miss nahi karni chahiye?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Mysore ke cultural attractions suggest karo.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Varanasi ke spiritual places explore karna hai.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "London me first-time visitors ke liye must-see places batao.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "New York ke famous sightseeing spots kaun se hain?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Kyoto me traditional places dekhne layak kaun se hain?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Switzerland ke beautiful villages recommend karo.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Manali me adventure spots dikhana.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Can you suggest some quiet places in Goa besides the popular beaches?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Which attractions should I not miss in Singapore?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Are there any hidden temples around Jaipur?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "What are some unique places to explore in Bali?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Can you recommend scenic lakes near Udaipur?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Where can I enjoy mountain views in Himachal?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "What cultural attractions are worth exploring in Kyoto?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Which landmarks in Dubai are less crowded?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Can you show me famous places around Hampi?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "What are the top spiritual attractions in Rishikesh?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Hidden spots in Kerala",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Places near Mount Fuji",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Art galleries in Paris",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Waterfront places in Singapore",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Adventure places in Ladakh",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Temples in Madurai",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Old streets of Kyoto",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Night markets in Bangkok",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Historic forts in Rajasthan",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Nature trails in Manali",
+    "intent": "explore_places"
+  },
+  {
+    "text": "pls sugest hidden places in bali",
+    "intent": "explore_places"
+  },
+  {
+    "text": "goa me aur kya dekh skta hu",
+    "intent": "explore_places"
+  },
+  {
+    "text": "paris ke famus landmarks btao",
+    "intent": "explore_places"
+  },
+  {
+    "text": "tokyo shopping strts konsa",
+    "intent": "explore_places"
+  },
+  {
+    "text": "kerla me best nature spotz",
+    "intent": "explore_places"
+  },
+  {
+    "text": "dubai me hidden atrctions",
+    "intent": "explore_places"
+  },
+  {
+    "text": "ladakh ke view points dikhao",
+    "intent": "explore_places"
+  },
+  {
+    "text": "mysore me kya kya dekhu",
+    "intent": "explore_places"
+  },
+  {
+    "text": "singapor ke must see places",
+    "intent": "explore_places"
+  },
+  {
+    "text": "kyoto ke old tempels",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Goa me less crowded beaches kaun si hain?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Jaipur ke royal palaces ke baare me aur batao.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Kerala me wildlife dekhne ke liye best places suggest karo.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Ladakh me photography ke liye top locations kaun si hain?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Rishikesh me riverside attractions explore karna chahta hu.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Udaipur ke lakes aur viewpoints recommend karo.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Paris ke famous gardens aur public spaces dikhana.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Tokyo me anime lovers ke liye kaun si jagah dekhni chahiye?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Singapore ke best nature parks kaun se hain?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Dubai ke modern architecture wale places batao.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "What are some beautiful sunrise spots in Manali?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Can you recommend hidden alleys and neighborhoods to explore in Tokyo?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Which attractions in London are great for history lovers?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "What are the best places to experience local culture in Bali?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Could you suggest scenic places around Interlaken?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Where can I enjoy peaceful gardens in Kyoto?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Can you recommend famous places to explore in New York at night?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "What are some interesting places around Mysore Palace?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Which attractions are perfect for families in Dubai?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Can you suggest offbeat places around Hampi?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Hill viewpoints in Ooty",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Hidden streets of Paris",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Goa forts to explore",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Waterfalls near Manali",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Temples in Kyoto",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Museums in London",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Lakes around Udaipur",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Night views in New York",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Adventure zones in Rishikesh",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Historical ruins in Hampi",
+    "intent": "explore_places"
+  },
+  {
+    "text": "goa me secret beaches btao",
+    "intent": "explore_places"
+  },
+  {
+    "text": "paris ke hidden spots dikhao",
+    "intent": "explore_places"
+  },
+  {
+    "text": "tokyo me anime places konsa",
+    "intent": "explore_places"
+  },
+  {
+    "text": "kerla ke waterfalls list kro",
+    "intent": "explore_places"
+  },
+  {
+    "text": "dubai ke cool atrctions kya h",
+    "intent": "explore_places"
+  },
+  {
+    "text": "ladakh me best photo spotz",
+    "intent": "explore_places"
+  },
+  {
+    "text": "rishikesh me kya kya dekhna",
+    "intent": "explore_places"
+  },
+  {
+    "text": "singapore ke parks dikhao pls",
+    "intent": "explore_places"
+  },
+  {
+    "text": "new york ke famus places",
+    "intent": "explore_places"
+  },
+  {
+    "text": "london ke old buildings batao",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Mujhe Goa ke Portuguese architecture wale areas dekhne hain.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Jaipur me sunset dekhne ke liye best jagah kaunsi hai?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Kerala ke backwaters ke aas paas aur kya explore kar sakte hain?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Bali me famous temples ke alawa hidden attractions bhi batao.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Tokyo me unique neighborhoods explore karna chahta hu.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Singapore ke free public attractions suggest karo.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Varanasi ke ghats ke alawa aur kya dekhne layak hai?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Bangkok me local markets aur cultural places dikhana.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Switzerland ke lesser-known mountain villages recommend karo.",
+    "intent": "explore_places"
+  },
+  {
+    "text": "Mysore me heritage walks ke liye kaun se areas explore karne chahiye?",
+    "intent": "explore_places"
+  },
+  {
+    "text": "I am looking for a budget hotel in Jaipur under ₹2000 per night.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Please recommend a luxury resort in Goa for a couple.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "I would like to find a heritage hotel in Udaipur.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Kindly suggest a family-friendly hotel in Kerala with breakfast included.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "I need a wheelchair-accessible hotel in Singapore.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Please help me find a boutique hotel in Paris near the city center.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "I am searching for a pet-friendly homestay in Manali.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Please suggest a serviced apartment in Dubai for a week-long stay.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "I would like to stay at a beach resort in Bali.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Kindly recommend a mountain lodge in Ladakh.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Need a nice hotel in Goa with a pool.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Looking for a cheap hostel in Rishikesh.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "I want a cozy Airbnb in Tokyo.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Show me hotels in Switzerland with amazing views.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Need a place to stay in Jaipur that's not too expensive.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "I'm after a beachfront resort in Goa.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Looking for a hostel where solo travelers usually stay in Bali.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Need a family hotel in Dubai.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "I want a luxury stay in Paris.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Find me a homestay in Kerala.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Can you recommend a hotel in Manali with breakfast included?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Are there any budget hotels in Udaipur under ₹1000 per night?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Which resort in Goa has a private beach?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Can you suggest a pet-friendly hotel in Jaipur?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Is there a hostel near the city center in Tokyo?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "What are the best boutique hotels in Singapore?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Can I find a heritage property in Rajasthan for my stay?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Which hotels in Bali are suitable for honeymoon couples?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Are there any serviced apartments in London?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Can you show me hotels in Ladakh with mountain views?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Budget hotel in Goa",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Hostel in Tokyo",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Luxury resort in Bali",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Pet-friendly stay",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Airbnb near city center",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Heritage hotel",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Beach resort",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Mountain lodge",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Serviced apartment",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Family hotel",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "plz sugest budget hotel in goa",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "need cheap hostel in manali",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "gud resort in bali with pool",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "best hotal in dubai for family",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "homstay in kerla near nature",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "need airbnb in paris",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "pet frndly hotel in jaipur",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "hostel under 1000 in rishikesh",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "boutiq hotel in singapore",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "lodg in ladakh with view",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Goa me budget hotel suggest karo.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Jaipur me heritage hotel chahiye.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Kerala me family ke liye resort batao.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Manali me pet-friendly homestay chahiye.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Bali me pool wala resort recommend karo.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Dubai me serviced apartment dekhna hai.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Paris me boutique hotel suggest karo.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Tokyo me solo traveler ke liye hostel chahiye.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Singapore me city center ke paas hotel batao.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Ladakh me mountain lodge recommend karo.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Could you recommend a child-friendly hotel in Goa?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Is there a luxury resort in Kerala with a private pool?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Can you suggest a hostel in Paris for backpackers?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Which Airbnb in Bali is good for couples?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Do you know any affordable hotels in Singapore?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Can you find a hotel in Tokyo with free breakfast?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Are there pet-friendly resorts in Goa?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Which homestays in Manali have mountain views?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Can you suggest a hotel near the city center in Dubai?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Is there a boutique hotel in Udaipur with a pool?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Budget stay under ₹1000",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Luxury honeymoon resort",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Hostel for solo traveler",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Beachfront accommodation",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Pet-friendly resort",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Hotel with breakfast",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Airbnb for family",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Wheelchair accessible hotel",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Homestay in mountains",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Resort with pool",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "I'm searching for a luxury hotel in Switzerland with spa facilities.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Recommend a budget homestay in Hampi for a solo traveler.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "I need a beachfront resort in Phuket for my vacation.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Please suggest a family-friendly hotel in Mysore with a swimming pool.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Looking for a boutique hotel in Kyoto near the city center.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Can you help me find a hostel in Bangkok for backpackers?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "I want a serviced apartment in New York for a short stay.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Need a luxury resort in Maldives for honeymoon.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Please recommend a heritage property in Jodhpur.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "I'm looking for a budget hotel in Ooty with breakfast included.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Is there a hotel in Jaipur with free parking?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Which resorts in Goa are good for families with kids?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Can you suggest a pet-friendly Airbnb in Bali?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Are there any hostels in Singapore with private rooms?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Can I get a hotel in Manali with mountain-facing rooms?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Which hotels in Dubai offer airport shuttle service?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Can you recommend a resort in Kerala for senior citizens?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Are there budget hotels in Paris near the city center?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Which homestays in Rishikesh are suitable for couples?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Can you find a wheelchair-accessible hotel in London?",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Goa me couple ke liye resort chahiye.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Jaipur me ₹2000 ke andar hotel batao.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Manali me hostel recommend karo.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Dubai me luxury hotel suggest karo.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Singapore me budget stay chahiye.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Paris me Airbnb dekhna hai.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Ladakh me lodge with mountain view chahiye.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Tokyo me affordable hotel suggest karo.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Kerala me homestay recommend kar do.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Udaipur me heritage stay chahiye.",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "best hotel in goa under 2k",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "need cheep hostel in tokyo",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "gud homstay in manali",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "paris me luxry hotel chahiye",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "pet frndly airbnb in bali",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "dubai hotel wid pool pls",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "hostel under 1000 in jaipur",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "need family resrt in kerala",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "boutique hotal in kyoto",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "serviced apartmnt in singapore",
+    "intent": "hotel_query"
+  },
+  {
+    "text": "Please add one extra day to my existing Jaipur itinerary.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Kindly replace the Goa beach visit with a spice plantation tour in my travel plan.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "I would like to reduce my Kerala trip from seven days to five days.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Please change my hotel in Udaipur to a luxury property while keeping the rest of the itinerary unchanged.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "I need my Ladakh itinerary updated to include Nubra Valley.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Please remove the rafting activity from my Rishikesh schedule and add a yoga session instead.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Kindly revise my Paris itinerary to fit within a budget of ₹1 lakh.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Please replace the flight with train travel in my Delhi to Goa itinerary.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "I would like to extend my Switzerland vacation by two days.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Please modify my Singapore itinerary so it is wheelchair accessible.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can you add another day to my Bali trip?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Swap the museum visit with a food tour in my Tokyo itinerary.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Drop one beach from my Goa plan and add a cafe crawl instead.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "I wanna make my Manali trip one day shorter.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can we change my Dubai hotel to something cheaper?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Move all outdoor stuff in my Kerala itinerary to the first two days.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Replace the bus ride with a road trip in my Coorg plan.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can you squeeze Agra into my Jaipur weekend plan?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Take out the shopping day from my Paris itinerary.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Shift my Singapore sightseeing to the weekend.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can you shorten my Ladakh itinerary by three days?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Could you replace the train with a flight in my current travel plan?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Is it possible to add Udaipur to my Rajasthan itinerary?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can you make my honeymoon itinerary more luxurious?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Could you remove one destination from my Europe itinerary?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can we reduce the overall budget of my Bali trip to ₹25000?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Would you change my family itinerary to include more child-friendly attractions?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can you rearrange my Tokyo itinerary to avoid long travel between attractions?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Could you update my Rishikesh itinerary for senior citizens?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can I replace one hotel night with a homestay in Kerala?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Add one more day in Goa",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Remove Jaipur fort visit",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Luxury hotel instead",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Shorter Manali trip",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Budget under ₹10000",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Swap flight with train",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Extra day in Paris",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Skip beach day",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Include Tokyo Disney",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Pet-friendly stay only",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "plz add 1 more day in goa plan",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "chnge my hotel in bali to cheap one",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "rmve rafting frm rishikesh trip",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "make it 5 dys not 7",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "swich flight to train pls",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "pls add udaipur in my rajsthan plan",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "need less expnsive hotel in dubai",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "chnge beach day to shopping day",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "add one mor day in paris",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "rmv one destination frm my europe trip",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Meri Goa trip me North Goa ki jagah South Goa rakh do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Jaipur itinerary me shopping ka time kam karke monuments ke liye zyada time de do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Manali trip me Solang Valley ko pehle din shift kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Kerala wale plan me houseboat stay ek raat aur badha do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Ladakh itinerary me Pangong Lake ke liye extra stop add kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Paris trip ka pura schedule thoda relaxed bana do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Tokyo itinerary me anime shopping ke liye extra time add kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Dubai trip se desert safari hata ke city tour add kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Singapore itinerary ko senior citizens ke liye comfortable bana do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Switzerland plan me ek scenic village aur include kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can you replace my hostel in Bali with a mid-range hotel?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Would you move my hiking activity to the last day of the trip?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can you update my itinerary to avoid traveling during the monsoon?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Could you make my Europe itinerary work with only train travel?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can you replace one sightseeing day with a leisure day?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Would it be possible to reduce my itinerary to a weekend trip?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can you add a few adventure activities without increasing the budget?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Could you switch my accommodation to a family-friendly resort?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can you rearrange the itinerary so I spend less time commuting?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Would you update my honeymoon itinerary with a candlelight dinner?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Remove one sightseeing stop",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Add another night in Bali",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Switch to a flight",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Replace luxury hotel",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "More free time",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Skip the museum",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Include a food tour",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Budget below ₹25000",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Pet-friendly hotel only",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Shorten the road trip",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "pls add one more stop in kerala",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "chnge my hotel to budget one",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "rmve shopping day frm itinerary",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "swich bus to flight plz",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "mak it 3 days only",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "paris trip ka budget km kro",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "tokyo plan me disney add kro",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "goa trip me north hata do",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "less walkng more cab pls",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "add homestay insted of hotel",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Goa wale plan me ek din aur add kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Meri Bali itinerary me beach hopping kam karke cafes add kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Manali trip ka return train se kar do flight ki jagah.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Rishikesh itinerary me camping ko pehle din shift kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Dubai wale itinerary me luxury hotel ki jagah serviced apartment kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Udaipur trip me boat ride evening me reschedule kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Jaipur itinerary ko festival dates ke hisaab se update kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Singapore trip me Universal Studios ke liye full day reserve kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Switzerland itinerary ka total budget ₹1 lakh ke andar le aao.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Mere existing itinerary me wheelchair accessible transport arrange kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Meri Goa itinerary me ek aur beach add kar do aur shopping ka time kam kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Jaipur trip me hotel change karke heritage stay kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Kerala itinerary se Munnar hata kar Alleppey add kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Ladakh trip ko 10 din se 7 din ka kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Meri Paris itinerary me Louvre ki jagah Eiffel Tower sunset visit rakh do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Singapore plan me Sentosa ke liye ek extra din add kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Dubai itinerary ka budget ₹50000 ke andar adjust kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Rishikesh trip me rafting hata ke camping add kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Tokyo itinerary me train ki jagah flight connections use karna hai.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Udaipur trip ko weekend ke hisaab se adjust kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Goa wale plan me nightlife thodi kam kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Bali itinerary me ek spa session add karna hai.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Manali trip ka last day free rakh do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Switzerland itinerary me scenic train ride include kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Mere family trip me bachchon ke liye aur activities add kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Backpacking itinerary ko thoda aur budget-friendly bana do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Business trip me evening meetings hata do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Road trip ka route thoda chhota kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Honeymoon plan me private dinner add kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Pilgrimage itinerary me ek aur temple include kar do.",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can you move my Goa sightseeing to the second day?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Could you replace the resort in Bali with a private villa?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can we remove one city from my Switzerland itinerary?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Would you update my Kerala itinerary for the monsoon season?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can you fit a road trip into my existing Rajasthan plan?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Is it possible to lower my travel budget to ₹25000 without changing the duration?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Could you change my hotel to something pet-friendly?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can you add a rest day in the middle of my Ladakh itinerary?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Would you switch my return journey from bus to train?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Can you make my Tokyo itinerary less hectic?",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "One more day in Kerala",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Skip shopping in Dubai",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Budget hotel instead",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Add Munnar stop",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Train return only",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Less walking please",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Remove one activity",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Luxury stay upgrade",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Shorten final day",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "Include local market",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "plz hotel ko change krdo",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "rmve one day frm my goa trip",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "bali itenary me spa add kro",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "chnge train to bus pls",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "kerla plan ko budget me lao",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "tokyo ka last day free krdo",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "paris me aur ek din add krna h",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "rmv museum add food tour",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "less activites more relax pls",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "chnge my stay to homestay",
+    "intent": "modify_itinerary"
+  },
+  {
+    "text": "I've been trying to learn Python but keep getting stuck.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Need help solving a tricky math problem.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "I'm thinking about buying a new laptop.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Can't decide which phone to upgrade to.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Been watching way too many movies lately.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Trying to get back into the gym.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "I need a good study routine for exams.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Looking for a fun multiplayer game.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "I accidentally deleted an important file.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Thinking of learning guitar this year.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Can you solve 27 multiplied by 48?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "What's the difference between RAM and SSD?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "How do I boil eggs perfectly?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Who won yesterday's cricket match?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Can you explain recursion with an example?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "How do I ask someone out politely?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "What's a good workout for chest day?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Should I invest in index funds?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Can you summarize the latest AI news?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Why does my code keep throwing a null pointer exception?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Homework help",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Gaming PC build",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Movie recommendation",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Gym routine",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Relationship advice",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Math question",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Laptop comparison",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Cooking tips",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Cricket score",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Stock market",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "helo can u fix my code",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "wat is 999 x 888",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "best geming mouse",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "my hed hurts alot",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "recpie for choco cake",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "plz help wid algebra",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "best movi this year",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "gpu not wrking",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "how fix wifi probelm",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "cant login acount",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Mujhe Java ka concept samajh nahi aa raha.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Kal ka cricket match kisne jeeta?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Math ka ek question solve kar do.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Mera laptop bahut slow chal raha hai.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Protein powder lena sahi rahega kya?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Relationship me trust kaise build karte hain?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Python seekhne ke liye kaha se shuru karun?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Mujhe ek achhi web series suggest karo.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Share market me invest karna worth hai kya?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Gym ke baad soreness kam kaise karun?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Can you explain object-oriented programming?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "How do I improve my public speaking skills?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "What's the best way to memorize formulas?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Can you help me write a resume?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "How do I reduce screen time?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "What's the healthiest breakfast?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Can you explain compound interest?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "How do I fix my Bluetooth connection?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Should I buy a mechanical keyboard?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Can you recommend a beginner-friendly anime?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Need coding help",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Fitness advice",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Exam preparation",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Gaming setup",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Career guidance",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Medical question",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Recipe ideas",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Investment tips",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Movie review",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Coding interview",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "plz solve calc ques",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "jav script errror",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "cant opn my file",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "chiken recipie pls",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "which gym suplment best",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "my pc keeps frezing",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "stok market basics",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "algbra doubt",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "hedache since mornng",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "movi name forgot",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Mere phone ki battery bahut jaldi khatam ho jati hai.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "AI aur machine learning me kya difference hai?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Mujhe apni English improve karni hai.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Crypto me invest karna safe hai kya?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Mera Wi-Fi baar baar disconnect ho raha hai.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Can you explain how binary search works?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "What's the easiest way to learn calculus?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "How can I sleep better at night?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Can you recommend a good mystery novel?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "How do I start saving money every month?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "What's the latest news about artificial intelligence?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Can you help me debug my Java program?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "How do I make fluffy pancakes?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Which console is better for gaming right now?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "How can I improve my chess rating?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Need assignment help",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Fitness motivation",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Python error",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Laptop overheating",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Relationship problem",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "best phon under 30k",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "cant instal python",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "how los weight fast",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "my keybord not wrking",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "need helth advice",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "exam stres help",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "which gpu gud for gaming",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "cant understnd recursion",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "movi sugestion pls",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "crypto go up agin?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Coding interview tips chahiye.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Mera C++ program compile hi nahi ho raha.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Kal gym miss ho gaya, ab kya karun?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Resume improve karne me help kar do.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Koi achhi sci-fi movie recommend karo.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Mujhe data structures samajhne hain.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Bank account open karne ke liye kya documents chahiye?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Weight gain ke liye workout routine batao.",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "IPL ka points table kaise work karta hai?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Discord server grow kaise karte hain?",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "I would like to plan a 5-day cultural trip to Jaipur with a mid-range budget.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Please create a weekend itinerary for my family in Udaipur with child-friendly attractions.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Kindly help me plan a 7-day honeymoon in Kerala with luxury accommodation.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I need a detailed itinerary for a 10-day solo backpacking trip across Ladakh.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Please prepare a 3-day business trip schedule for Mumbai including convenient transport.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I want to organize a budget-friendly 2-day trip to Rishikesh with train travel.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Could you create a 6-day family vacation plan for Goa with senior-friendly activities?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I would appreciate a luxury itinerary for a week in Paris with flights included.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Please plan a 12-day sightseeing holiday across Switzerland within a budget of ₹1 lakh.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I need assistance creating a monsoon travel plan for Munnar lasting five days.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you help me plan a weekend getaway to Goa with my friends?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I wanna plan a cheap trip to Manali for three days.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Help me make a fun Bali itinerary for a week with my cousins.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Need a road trip plan from Delhi to Jaipur for the weekend.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Planning a solo adventure in Ladakh for 10 days, can you map it out?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Let's build a family vacation plan for Kerala this summer.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I need a chilled itinerary for Singapore with good food spots.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Make me a budget backpacking plan for Vietnam.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I want a luxury Dubai vacation plan for five days.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you sort out a quick weekend plan for Rishikesh?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "How should I plan a 7-day honeymoon in Bali?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you create an itinerary for a budget trip to Goa under ₹25000?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "What's the best way to plan a winter vacation in Manali with friends?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Could you help me plan a family trip to Tokyo for 10 days?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "How can I organize a pilgrimage to Varanasi for my parents?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you make a 3-day Paris itinerary for a couple?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "What would a good road trip through Rajasthan look like?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you plan a pet-friendly holiday in Coorg?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "How do I plan a wheelchair-accessible vacation in Singapore?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Could you prepare a luxury Switzerland itinerary for two weeks?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Weekend in Goa with friends",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Budget Ladakh itinerary",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Family vacation to Kerala for 5 days",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Paris honeymoon plan",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Tokyo trip next winter",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Road trip to Udaipur",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Dubai for a long weekend",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Backpacking through Himachal",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Pilgrimage to Kedarnath",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Singapore with kids",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "plz plan my goa trip under 20k",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "need itenary for manali 5 dys",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "wanna plan dubai vacay nxt month",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "mak a paris trip for me n my wife",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "plan kerla family tour in monsoon",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "trip for ladak by bike 7 days plss",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "can u plan singapor holiday cheap",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "need roadtrip plan delhi to rishikesh asap",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "plan bali honeymoon wid luxry stay",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "udaipur 2 day trip plan pls",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Mujhe Goa ke liye 4 din ka budget trip plan chahiye.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Jaipur weekend getaway plan bana do friends ke saath.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Kerala honeymoon ke liye luxury itinerary suggest karo.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Manali solo trip ka 5 din ka plan bana do.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Rishikesh adventure trip bus se plan karna hai.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Family ke saath Udaipur jana hai, ek achha itinerary bana do.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Ladakh bike trip ke liye 10 din ka route plan karo.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Paris vacation plan chahiye couple ke liye next spring.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Tokyo trip ko ₹1 lakh ke andar kaise plan karun?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Dubai ke liye 3 din ka luxury travel plan bana do.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Singapore family trip child-friendly attractions ke saath plan karo.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Bali backpacking trip low budget me organize karna hai.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Goa road trip ka complete plan bana do Delhi se.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Shimla aur Manali cover karne wala 7 din ka itinerary chahiye.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Mere parents ke liye senior-friendly Varanasi pilgrimage plan karo.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Switzerland honeymoon trip train travel ke saath plan karna hai.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Coorg monsoon vacation ke liye itinerary bana do.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Amritsar weekend trip family ke liye plan kar do.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Ooty summer vacation ka budget itinerary chahiye.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Mysore aur Coorg dono cover karne wala trip plan bana do.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can we plan Goa trip under ₹15000?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Mujhe Bali jana hai, itinerary banaoge?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Friends ke saath Ladakh kab aur kaise plan karein?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Kerala houseboat include karke trip plan kar do?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Paris me 5 din ka best travel plan kya hoga?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Tokyo solo travel ka itinerary bana sakte ho?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Singapore trip wheelchair accessible kaise plan karun?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Goa flight se jaun ya train, us hisaab se plan bana do.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Family ke liye Dubai itinerary banaoge?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Jaipur aur Udaipur dono cover karne wala trip possible hai?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Goa with college gang",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Budget Bali plan",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Kerala 6 din family",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Ladakh bike ride itinerary",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Paris honeymoon next month",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Rishikesh rafting trip",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Tokyo in winter",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Dubai luxury vacation",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Coorg road trip",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Varanasi pilgrimage",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "plz goa ka trip plan krdo",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "ladakh bike trip ka route btao plz",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "kerla trip 5 din me plan kro",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "pariis honeymoon plan chahiye",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "tokyo jane ka plan bnado",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "goa under 10k me trip bn skta h?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "dubai vacay plan kro jaldi",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "udaipur family tour ka itenary chahiye",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "singapor trip cheap me plan krna h",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "manali frnds ke sath 3 din ka plan",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I'd like to plan a 15-day Europe trip covering Paris, Switzerland, and Rome with a luxury budget.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Please create a 7-day itinerary for a couple visiting Bali during the dry season.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Help me organize a 3-day weekend escape to Pondicherry by road.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I need a family-friendly itinerary for a week in Kashmir during summer vacation.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you plan a budget solo trip to Hampi for four days?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I want a train-based itinerary for exploring Darjeeling over five days.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Please plan a luxury honeymoon to the Maldives for six nights.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Create a pilgrimage itinerary covering Haridwar and Rishikesh over three days.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I need a business trip plan for Bengaluru with free evenings for sightseeing.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Plan a pet-friendly vacation to Mussoorie with a road trip itinerary.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you make a fun itinerary for Phuket with my friends for six days?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Help me plan a budget trip to Sri Lanka under ₹30000.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I want a road trip plan through Spiti Valley with adventure activities.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Let's plan a winter holiday in Auli with skiing included.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Make me a family itinerary for Disneyland Paris and the city.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you plan a monsoon escape to Meghalaya for a week?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Need a luxury Singapore itinerary with Marina Bay and Sentosa.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I want to plan a backpacking trip across Nepal for 10 days.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Help me create a weekend itinerary for Agra and Fatehpur Sikri.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I'd like a child-friendly itinerary for Chennai and Mahabalipuram.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "How should I plan a 5-day trip to Andaman Islands?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you help me organize a luxury vacation in Santorini?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "What's a good itinerary for exploring Kyoto in one week?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Could you plan a budget trip to Ooty under ₹10000?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you build a road trip itinerary from Mumbai to Goa?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "How can I plan a wheelchair-friendly vacation in Dubai?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you prepare a family trip to Hong Kong during the holidays?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "What's the best way to plan a 10-day Australia vacation?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you create a honeymoon itinerary for Mauritius?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "How do I plan a festival trip to Jaipur during Diwali?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Meghalaya backpacking plan",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Andaman family vacation",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Phuket with friends",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Nepal road adventure",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Maldives honeymoon itinerary",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Kyoto in spring",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Auli skiing weekend",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Hampi budget getaway",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Sri Lanka under ₹30000",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Mussoorie road trip",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Goa ka 5 din ka trip family ke liye plan kar do.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Bali honeymoon ka mast itinerary bana do.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Shimla aur Kufri dono cover karna hai, plan bana do.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Friends ke saath Phuket jana hai, pura trip set kar do.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Mujhe Kedarnath yatra ka complete travel plan chahiye.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "pls andaman ka budget trip plan krdo",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "meghalaya ka 7 din ka itenary bna do",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "maldives honeymoon plan under 1 lakh kro",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "phuket frnds ke sath trip plan krna h",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "kyoto jane ka pura plan bnado pls",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I need a 7-day road trip itinerary covering Mysore and Coorg with scenic stops.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Please help me plan a luxury vacation to the Maldives for 5 days.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Create a budget-friendly itinerary for a 3-day trip to Pondicherry.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I'd like to plan a family holiday in Kashmir during winter.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you organize a 10-day Europe trip starting from Paris?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Help me build a weekend itinerary for Mussoorie with my partner.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Plan a 6-day adventure holiday in Nepal with trekking included.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I want an itinerary for a monsoon getaway to Mahabaleshwar.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Please prepare a 2-day trip plan for Agra with train travel.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I need a pet-friendly vacation plan for Ooty next month.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you plan a backpacking trip across Thailand for two weeks?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Make an itinerary for a family vacation in Bali with kids.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Help me plan a luxury honeymoon in Santorini.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I want to create a 5-day itinerary for Hong Kong.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Plan a spiritual journey covering Haridwar and Rishikesh.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you make a budget itinerary for Hampi over a long weekend?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I want to visit Sikkim with friends for a week, help me plan it.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Prepare a wheelchair-friendly travel plan for London.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I'd like a festival trip itinerary for Kolkata during Durga Puja.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Can you create a summer vacation plan for Andaman Islands?",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Mujhe Pondicherry ka chill weekend plan bana do.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Thailand backpacking trip ka budget itinerary chahiye.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Haridwar aur Rishikesh ek saath cover karna hai, plan bana do.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Maldives honeymoon ke liye best itinerary bana do.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Kashmir winter vacation family ke saath plan karna hai.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Nepal trekking trip organize karne me help karo.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Andaman 6 din ke liye travel plan chahiye.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Sikkim road trip ka route suggest karo.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Mahabaleshwar monsoon getaway plan karna hai.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Agra weekend trip train se plan karo.",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Europe starting from Paris",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Hampi backpacking itinerary",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Maldives luxury escape",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Andaman family vacation",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "London accessible tour",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Sikkim with friends",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Kolkata Durga Puja trip",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Nepal trekking holiday",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Ooty pet-friendly getaway",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "Mussoorie couple weekend",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "plz thailand backpack trip plan kro",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "maldivs honeymoon ka plan bnao",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "sikkim trip frnds ke sath set krdo",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "hampi 3 day itenary chahiye",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "agrra weekend plan btao",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "london wheelchair trip plan krna h",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "pondi trip under 15k bnado",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "nepal trek ka pura plan chahiye yrr",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "kolkata durga puja trip plss",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "andaman family vacay ka itenary",
+    "intent": "plan_trip"
+  },
+  {
+    "text": "I am looking for a vegetarian restaurant in Jaipur.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Please recommend a fine dining restaurant in Goa for a couple.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "I would like to find an authentic local cuisine restaurant in Kerala.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Kindly suggest a family-friendly restaurant in Udaipur.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Please recommend a rooftop restaurant in Dubai.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "I need a vegan-friendly cafe in Paris.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Please suggest a seafood restaurant in Singapore.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "I would like to know good breakfast cafes in Tokyo.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Kindly recommend a halal restaurant in London.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "I am searching for a gluten-free restaurant in Bangkok.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Need a cozy cafe in Manali.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Looking for the best street food in Delhi.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Show me a nice restaurant in Mumbai for dinner.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Need a budget place to eat in Rishikesh.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "I want a good seafood spot in Goa.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Looking for a cafe to chill in Bali.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Need a late-night food place in Jaipur.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Recommend a romantic restaurant in Paris.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Looking for cheap eats in Bangkok.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Need a cafe with good coffee in Tokyo.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Can you recommend a vegetarian restaurant in Delhi?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Where can I find authentic street food in Mumbai?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Are there any vegan cafes in Singapore?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Which restaurant in Goa is good for seafood?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Can you suggest a Jain restaurant in Jaipur?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "What are the best breakfast places in Bangalore?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Is there a rooftop restaurant in Dubai with city views?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Can I find gluten-free food in Paris?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Which cafes in Manali are popular with travelers?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Where can I get dinner under ₹200 in Udaipur?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Street food in Delhi",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Cafe in Tokyo",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Seafood restaurant",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Vegetarian restaurant",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Budget cafe",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Late night food",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Rooftop dining",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Breakfast spot",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Fine dining",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Local cuisine",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "best resturant in goa",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "need cheep food in delhi",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "gud cafe in manali",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "veg restro in jaipur",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "late nite food mumbai",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "sea fud place in goa",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "vegan cafe paris pls",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "roof top resturant dubai",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "breakfst cafe tokyo",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "jain food in udaipur",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Goa me best seafood restaurant batao.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Jaipur me vegetarian restaurant suggest karo.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Delhi me famous street food kaha milega?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Mumbai me late night khane ki jagah chahiye.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Manali me cozy cafe recommend karo.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Kerala me local cuisine serve karne wala restaurant batao.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Paris me vegan cafe chahiye.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Tokyo me breakfast ke liye achha cafe suggest karo.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Dubai me rooftop dining kaha milegi?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Singapore me halal restaurant recommend karo.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Can you suggest a budget restaurant in Goa?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Where can I find authentic local food in Jaipur?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Is there a family-friendly restaurant in Bali?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Which cafe in Paris is good for coffee?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Can you recommend a seafood restaurant in Bangkok?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Are there vegetarian restaurants in Tokyo?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Which rooftop restaurant in Singapore is worth trying?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Can I get gluten-free food in London?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Where can I eat under ₹200 in Rishikesh?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Which cafes in Udaipur are good for couples?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Budget restaurant",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Seafood place",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Street food",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Halal restaurant",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Vegan cafe",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Jain food",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Coffee shop",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Family restaurant",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Luxury dining",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Breakfast cafe",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "I am looking for a cafe in Kyoto with a quiet atmosphere.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Please recommend a fine dining restaurant in Mumbai for an anniversary dinner.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "I need a vegetarian restaurant in Rishikesh that serves Jain food.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Kindly suggest a family-friendly seafood restaurant in Kochi.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Please help me find a budget-friendly cafe in Bangalore.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Looking for a nice brunch place in London.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Need a romantic rooftop restaurant in Bangkok.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "I'm searching for an authentic sushi restaurant in Tokyo.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Recommend a cozy bakery cafe in Paris.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Need a seafood restaurant in Dubai for dinner.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Can you suggest a cafe in Goa that's good for remote work?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Which restaurant in Singapore serves good vegetarian food?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Is there a cafe in Bali that's popular with backpackers?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Can I find a gluten-free bakery in New York?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Where can I get authentic Rajasthani food in Jaipur?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Are there any late-night cafes in Delhi?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Which restaurant in Udaipur has a lake view?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Can you recommend a vegan restaurant in Amsterdam?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Where can I find affordable breakfast in Manali?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Is there a halal restaurant near central Tokyo?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Goa me beachside cafe chahiye.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Jaipur me authentic Rajasthani restaurant batao.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Mumbai me rooftop dining recommend karo.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Delhi me budget cafe suggest karo.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Kerala me seafood restaurant chahiye.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Paris me dessert cafe batao.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Singapore me late night food kaha milega?",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Bangkok me local food restaurant recommend karo.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Tokyo me ramen restaurant suggest karo.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "Bali me vegan cafe dekhna hai.",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "best cafe in paris pls",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "need veg resturant delhi",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "roof top cafe bangkok",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "cheep food in singapore",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "late nite cafe goa",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "halal restro tokyo",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "gluten free cafe london",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "authentic food jaipur pls",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "sea fud resturant kochi",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "budget brunch place bangalore",
+    "intent": "restaurant_query"
+  },
+  {
+    "text": "I would like to know the fastest way to travel from Delhi to Jaipur.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Please suggest the most economical transport option from Mumbai to Goa.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "I need information about train services between Chennai and Ooty.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Kindly compare flights and trains for traveling from Delhi to Varanasi.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Please tell me the most comfortable way to travel from Manali to Leh.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "I would like to know the ferry options available in Kochi.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Please provide details about flights from Delhi to Dubai.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "I am looking for transport options from Mumbai to Singapore.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Kindly recommend the best mode of transport from Tokyo to Kyoto.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "I would like information about metro connectivity in Singapore.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Need the cheapest way to get from Bangalore to Mysore.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "What's the quickest way to reach Goa from Pune?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "I'm thinking of driving from Delhi to Rishikesh, is that a good idea?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Need a cab from Jaipur to Ajmer.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Looking for a night bus from Manali to Delhi.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Should I fly or take the train to Kolkata?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Can I rent a bike in Leh?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Need ferry timings in Goa.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Looking for airport transfer options in Dubai.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Need metro details for Tokyo.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Is the train faster than the bus from Delhi to Chandigarh?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Can you compare flights and buses from Mumbai to Hyderabad?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "What is the cheapest way to travel from India to Nepal?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "How long does it take to drive from Chennai to Pondicherry?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Are there direct flights from Delhi to Bali?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Which transport option is best for senior citizens between Agra and Jaipur?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Can I book a ferry from Athens to Santorini?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "What's the distance between Manali and Leh by road?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Is self-driving from Mumbai to Goa practical?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Can you tell me the train timings from Delhi to Amritsar?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Flight to Dubai",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Delhi to Jaipur train",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Mumbai Goa bus",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Cab to airport",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Metro route",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Bike rental",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Road trip distance",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Ferry timings",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Train schedule",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Bus availability",
+    "intent": "transport_query"
+  },
+  {
+    "text": "plz tell cheapest train delhi to jaipur",
+    "intent": "transport_query"
+  },
+  {
+    "text": "need bus frm mumbai to goa",
+    "intent": "transport_query"
+  },
+  {
+    "text": "flite to dubai timing",
+    "intent": "transport_query"
+  },
+  {
+    "text": "cab frm airport to hotel",
+    "intent": "transport_query"
+  },
+  {
+    "text": "bike rent in leh",
+    "intent": "transport_query"
+  },
+  {
+    "text": "cheep train to varanasi",
+    "intent": "transport_query"
+  },
+  {
+    "text": "metro route singapor",
+    "intent": "transport_query"
+  },
+  {
+    "text": "best bus to manali",
+    "intent": "transport_query"
+  },
+  {
+    "text": "fery timing in goa",
+    "intent": "transport_query"
+  },
+  {
+    "text": "roadtrip delhi rishikesh distnce",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Delhi se Jaipur jane ke liye sabse sasta option kya hai?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Mumbai se Goa train better rahegi ya bus?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Manali se Leh ke liye cab mil jayegi?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Delhi se Dubai ki direct flight chahiye.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Tokyo me metro kaise use karte hain?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Singapore me MRT ka route batao.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Goa me bike rent kaha se milegi?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Chennai se Ooty bus timings batao.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Mumbai airport se city ke liye cab options chahiye.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Kochi me ferry service ke timings kya hain?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Can you compare train and flight from Delhi to Mumbai?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Which is faster, bus or cab from Jaipur to Udaipur?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Is there an overnight train from Bangalore to Hyderabad?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "How much time does a flight from Mumbai to Singapore take?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Can I rent a scooter in Bali?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Are there ferries between Hong Kong islands?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "What's the best transport from Paris airport to the city?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Can I travel from Tokyo to Osaka by bullet train?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Is self-drive available in New Zealand for tourists?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Which option is cheaper between cab and metro in Delhi?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Airport transfer",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Delhi metro",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Goa bike rental",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Night train",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Self-drive car",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Bus timings",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Flight duration",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Cab fare",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Ferry booking",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Train availability",
+    "intent": "transport_query"
+  },
+  {
+    "text": "I need the most comfortable transport option from Delhi to Shimla.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Please compare bus and self-drive options between Mysore and Coorg.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "I would like to know if there are direct flights from Chennai to Bangkok.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Kindly suggest the best transport from Zurich to Interlaken.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Please provide information about train connectivity between Paris and Amsterdam.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Looking for the fastest way to travel from Kochi to Munnar.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Need transport from Delhi airport to Gurgaon.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "What's the easiest way to get from Jaipur to Pushkar?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "I'm trying to decide between a train and a flight from Delhi to Srinagar.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Need a reliable cab service from Mumbai airport to Pune.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Can you tell me how long the road trip from Bangalore to Hampi takes?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Is there a direct bus from Rishikesh to Dehradun airport?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Can I book ferry tickets from Bali to Nusa Penida?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Which is the cheapest way to travel from London to Edinburgh?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Are overnight buses available from Jaipur to Jaisalmer?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Can senior citizens easily travel from Agra to Delhi by train?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "How frequently do metro trains run in Dubai?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Is renting a bike a good option for getting around Udaipur?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "What's the travel time from Osaka to Kyoto by train?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Can I pre-book an airport taxi in Singapore?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Delhi se Agra train kitni der leti hai?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Goa me scooter rent karna easy hai kya?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Mumbai se Pune bus ya train, kya better rahega?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Manali jane ke liye Volvo bus milti hai?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Dubai metro airport tak jati hai kya?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Tokyo se Kyoto bullet train ka timing batao.",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Singapore airport se city ka fastest transport kya hai?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Paris me metro pass lena sahi rahega?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Leh me bike rental ka option available hai?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "Chennai se Pondicherry road trip kitne hours ka hai?",
+    "intent": "transport_query"
+  },
+  {
+    "text": "cheep flite to singapore",
+    "intent": "transport_query"
+  },
+  {
+    "text": "best train frm delhi to agra",
+    "intent": "transport_query"
+  },
+  {
+    "text": "cab fare jaipur to pushkar",
+    "intent": "transport_query"
+  },
+  {
+    "text": "need metro map dubai",
+    "intent": "transport_query"
+  },
+  {
+    "text": "goa scooty rent price",
+    "intent": "transport_query"
+  },
+  {
+    "text": "bus frm manali to leh",
+    "intent": "transport_query"
+  },
+  {
+    "text": "tokyo bullet train booking",
+    "intent": "transport_query"
+  },
+  {
+    "text": "paris airport taxi cost",
+    "intent": "transport_query"
+  },
+  {
+    "text": "bike rent in udaipur pls",
+    "intent": "transport_query"
+  },
+  {
+    "text": "fery bali to nusa penida timing",
+    "intent": "transport_query"
+  },
+  {
+    "text": "I would like to learn more about the history of Jaipur.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Please provide general information about Kerala.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "I would like to know what Ladakh is famous for.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Kindly explain the cultural significance of Varanasi.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Please tell me why Kyoto is considered a special destination.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "I would like to understand the historical importance of Hampi.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Please provide information about the local customs in Japan.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "I need to know which language is commonly spoken in Bali.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Kindly explain the currency used in Switzerland.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "I would like to know whether Dubai is safe for tourists.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Tell me what makes Goa so popular.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What's the vibe like in Tokyo?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "I've heard a lot about Kashmir, what's so special about it?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Give me the basics about Singapore.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "I wanna know why people love visiting Paris.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What's unique about Udaipur?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Tell me something interesting about Mysore.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "I'm curious about Rishikesh.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Need some facts about Bangkok.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What's New York best known for?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Why is Jaipur called the Pink City?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What is Kerala famous for?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Is Ladakh considered safe for solo travelers?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What language do people speak in Switzerland?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Why do tourists visit Bali so often?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What currency is used in Singapore?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Do I need a visa to visit Japan?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Is Paris tourist-friendly?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What is Varanasi known for?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Why is Hampi historically important?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "About Goa",
+    "intent": "travel_information"
+  },
+  {
+    "text": "History of Jaipur",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Tokyo facts",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Kerala culture",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Bali language",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Dubai safety",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Swiss currency",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Kyoto traditions",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Paris overview",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Goa popularity",
+    "intent": "travel_information"
+  },
+  {
+    "text": "tell me abt jaipur",
+    "intent": "travel_information"
+  },
+  {
+    "text": "wht is goa famus for",
+    "intent": "travel_information"
+  },
+  {
+    "text": "tokyo safe or not",
+    "intent": "travel_information"
+  },
+  {
+    "text": "kerla culture info",
+    "intent": "travel_information"
+  },
+  {
+    "text": "dubai currncy",
+    "intent": "travel_information"
+  },
+  {
+    "text": "ladakh why so popular",
+    "intent": "travel_information"
+  },
+  {
+    "text": "pariis tourist info",
+    "intent": "travel_information"
+  },
+  {
+    "text": "japan visa needed?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "bali langauge",
+    "intent": "travel_information"
+  },
+  {
+    "text": "singapor facts pls",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Goa ke baare me thoda detail me batao.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Jaipur itna famous kyun hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Kerala ki culture kis cheez ke liye jani jati hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Ladakh tourists ke liye safe mana jata hai kya?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Varanasi ki historical importance kya hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Tokyo me log mainly kaunsi language bolte hain?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Paris ko romantic city kyun kehte hain?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Singapore ki khas baat kya hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Dubai me currency kaunsi use hoti hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Bali itna popular destination kyun hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Mysore kis cheez ke liye famous hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Kashmir ko heaven on earth kyun bolte hain?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Kyoto ki traditions ke baare me batao.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "London ki cultural identity kya hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Bangkok me local customs kya follow karte hain?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Rishikesh spiritual city kyun mana jata hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Switzerland ki official languages kaunsi hain?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Hampi UNESCO site kyun hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "New York ki sabse unique baat kya hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Udaipur ko City of Lakes kyun kehte hain?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Can you tell me what makes Kerala culturally unique?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Why do so many tourists choose Switzerland?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What is the historical background of Mysore?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Is Bali a good destination for first-time international travelers?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What traditions is Kyoto famous for?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Do people commonly speak English in Dubai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What is Goa best known for besides beaches?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Is Tokyo easy to navigate for foreign tourists?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What should I know about local etiquette in Thailand?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Why is Varanasi considered sacred?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "About Kashmir",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Tokyo culture",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Singapore language",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Visa for Dubai",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Currency in Japan",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Paris history",
+    "intent": "travel_information"
+  },
+  {
+    "text": "London facts",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Bangkok customs",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Kerala overview",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Hampi significance",
+    "intent": "travel_information"
+  },
+  {
+    "text": "goa info plz",
+    "intent": "travel_information"
+  },
+  {
+    "text": "why jaipur pink city",
+    "intent": "travel_information"
+  },
+  {
+    "text": "tokyo langauge",
+    "intent": "travel_information"
+  },
+  {
+    "text": "kerla safe for tourist",
+    "intent": "travel_information"
+  },
+  {
+    "text": "dubai famus for wht",
+    "intent": "travel_information"
+  },
+  {
+    "text": "swiss currncy name",
+    "intent": "travel_information"
+  },
+  {
+    "text": "pariis history short",
+    "intent": "travel_information"
+  },
+  {
+    "text": "kyoto traditons",
+    "intent": "travel_information"
+  },
+  {
+    "text": "varanasi why holy",
+    "intent": "travel_information"
+  },
+  {
+    "text": "bali tourist facts",
+    "intent": "travel_information"
+  },
+  {
+    "text": "I would like to learn about the cultural heritage of Rajasthan.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Please explain why Singapore is considered a global travel destination.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "I want to understand what makes Manali unique compared to other hill stations.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Kindly tell me about the history behind Udaipur.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Please provide some general information about Bangkok.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What makes Kashmir different from other tourist destinations?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "I'd like to know why Switzerland attracts so many visitors every year.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Tell me about the traditions people follow in Kerala.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "I'm curious about the history of London.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Need some general facts about Dubai.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Can you explain why Kyoto is culturally significant?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Is Goa suitable for first-time travelers?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What kind of culture can I expect in Bali?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Why is Mysore associated with royal heritage?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What should visitors know about customs in Japan?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Does Paris have any unique traditions?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What makes Rishikesh famous around the world?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Can tourists use English easily in Singapore?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "What currency should I expect to use in Thailand?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Why is Hampi considered an important historical destination?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "About Manali",
+    "intent": "travel_information"
+  },
+  {
+    "text": "History of Kashmir",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Goa culture",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Dubai overview",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Language in Paris",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Japan etiquette",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Thailand currency",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Safety in Bali",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Kerala traditions",
+    "intent": "travel_information"
+  },
+  {
+    "text": "New York facts",
+    "intent": "travel_information"
+  },
+  {
+    "text": "manali info pls",
+    "intent": "travel_information"
+  },
+  {
+    "text": "kashmir safe or not",
+    "intent": "travel_information"
+  },
+  {
+    "text": "why bali so famus",
+    "intent": "travel_information"
+  },
+  {
+    "text": "dubai langauge",
+    "intent": "travel_information"
+  },
+  {
+    "text": "tokyo currncy use",
+    "intent": "travel_information"
+  },
+  {
+    "text": "goa why populer",
+    "intent": "travel_information"
+  },
+  {
+    "text": "rishikesh tourist info",
+    "intent": "travel_information"
+  },
+  {
+    "text": "bangkok safe fr tourist",
+    "intent": "travel_information"
+  },
+  {
+    "text": "london visa info",
+    "intent": "travel_information"
+  },
+  {
+    "text": "udaipur history short",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Goa me log kaunsi language sabse zyada bolte hain?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Jaipur ki heritage itni famous kyun hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Kya Ladakh solo travelers ke liye generally safe mana jata hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Singapore me English commonly use hoti hai kya?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Paris ki culture kis cheez ke liye famous hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Tokyo ke local customs ke baare me batao.",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Dubai visit karne se pehle kya basic cheezein pata honi chahiye?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Bali ki local traditions kya hain?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "Switzerland ki official currency aur languages kya hain?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "New York ko itna iconic city kyun mana jata hai?",
+    "intent": "travel_information"
+  },
+  {
+    "text": "I would like to know the current weather conditions in Jaipur.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Please tell me the best season to visit Kerala.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "I need information about the winter climate in Ladakh.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Kindly explain the weather during the monsoon in Goa.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Please let me know the average temperature in Paris during spring.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "I would like to understand the snowfall conditions in Switzerland.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Please advise what kind of clothing is suitable for Tokyo in autumn.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "I need to know whether Dubai is too hot during summer.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Kindly tell me the expected weather in Kashmir during December.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "I would like to know the ideal time of year to visit Bali.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "What's the weather like in Manali right now?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Wondering if Goa gets too rainy in July.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Need to know if it's cold in Rishikesh these days.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "How hot does Bangkok get in April?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Trying to figure out if I need a jacket for London.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Is Singapore humid all year?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "How's the beach weather in Goa this month?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Need snow for skiing, is Switzerland good now?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "What's Bali like during the rainy season?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Curious about the climate in Udaipur during winter.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Can you tell me the temperature in Jaipur today?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Is October a good time to visit Kerala?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Does it snow in Manali during January?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "How much rainfall does Goa receive in monsoon?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "What is the best month to visit Ladakh?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Should I carry warm clothes for Paris in November?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Will it be too humid in Singapore next month?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Is Dubai comfortable to visit in December?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "What's the weather usually like in Tokyo during March?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Can I expect clear skies in Kashmir during summer?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Weather in Goa",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Manali snowfall",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Best season for Bali",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Dubai temperature",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Weather in Switzerland during winter",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Kerala monsoon",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Tokyo spring climate",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Rain in Bangkok",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Packing for London",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Kashmir in December",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Beach weather",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Snow season",
+    "intent": "weather_query"
+  },
+  {
+    "text": "plz tell weather in goa",
+    "intent": "weather_query"
+  },
+  {
+    "text": "manali temp today",
+    "intent": "weather_query"
+  },
+  {
+    "text": "how cold is switzerland nw",
+    "intent": "weather_query"
+  },
+  {
+    "text": "tokyo wether next week",
+    "intent": "weather_query"
+  },
+  {
+    "text": "dubai too hot rn?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "kerla rainy season",
+    "intent": "weather_query"
+  },
+  {
+    "text": "best month fr ladakh",
+    "intent": "weather_query"
+  },
+  {
+    "text": "bali monsoon weather",
+    "intent": "weather_query"
+  },
+  {
+    "text": "paris winter temprature",
+    "intent": "weather_query"
+  },
+  {
+    "text": "london climate now",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Goa ka weather abhi kaisa hai?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Manali me snowfall kab hoti hai?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Kerala visit karne ka best season kaunsa hai?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Jaipur me garmi kitni padti hai?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Ladakh jane ke liye best weather kab hota hai?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Dubai December me pleasant rehta hai kya?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Singapore ka weather saal bhar same rehta hai?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Paris me autumn ke time weather kaisa hota hai?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Tokyo ke liye winter clothes le jane chahiye?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Kashmir summer me thanda rehta hai kya?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Can you tell me if Bali is good during October?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Is Rishikesh too hot in May?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "What temperatures can I expect in Udaipur during January?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Will I need rain gear in Bangkok during August?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Does London get a lot of rain in spring?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "I would like to know the average temperature in Singapore throughout the year.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Please tell me whether Rishikesh is suitable for trekking during the monsoon.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "I need to know if Bali has pleasant beach weather in June.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Kindly explain the weather conditions in Udaipur during the summer season.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Please advise whether February is a good time to experience snow in Kashmir.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Trying to decide if October is a good month for Goa weather.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Need to know if Ladakh gets chilly at night even in summer.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Wondering whether Paris is pleasant during early spring.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "I'd like to know if Tokyo has cherry blossom weather in late March.",
+    "intent": "weather_query"
+  },
+  {
+    "text": "How humid does Bangkok feel during the rainy season?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Can you tell me if Switzerland is good for skiing in December?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Will I need sunscreen in Dubai during winter?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Is Kerala comfortable to visit before the monsoon starts?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "How cold can Manali get at night in December?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Does Jaipur cool down after sunset in summer?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Packing for Ladakh",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Goa in July",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Tokyo weather today",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Winter in Paris",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Rainy season in Bali",
+    "intent": "weather_query"
+  },
+  {
+    "text": "singapore humid or not",
+    "intent": "weather_query"
+  },
+  {
+    "text": "goa raining now?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "manali snow this mnth",
+    "intent": "weather_query"
+  },
+  {
+    "text": "dubai wether december",
+    "intent": "weather_query"
+  },
+  {
+    "text": "ladakh too cold at nite",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Paris me abhi thand kitni hai?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Goa jane ke liye rainy season avoid karna chahiye kya?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Manali me trekking ke liye best weather kab milta hai?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Dubai me June ka weather bahut zyada garam hota hai kya?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Kerala ke liye halka jacket le jana padega kya?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Tokyo me autumn ke time mausam kaisa rehta hai?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Switzerland me snowfall dekhne ka best month kaunsa hai?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "Bali ke liye beach weather kab sabse achha hota hai?",
+    "intent": "weather_query"
+  }
+]

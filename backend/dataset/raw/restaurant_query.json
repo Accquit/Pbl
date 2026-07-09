@@ -1,0 +1,482 @@
+[
+{
+"text": "I am looking for a vegetarian restaurant in Jaipur.",
+"intent": "restaurant_query"
+},
+{
+"text": "Please recommend a fine dining restaurant in Goa for a couple.",
+"intent": "restaurant_query"
+},
+{
+"text": "I would like to find an authentic local cuisine restaurant in Kerala.",
+"intent": "restaurant_query"
+},
+{
+"text": "Kindly suggest a family-friendly restaurant in Udaipur.",
+"intent": "restaurant_query"
+},
+{
+"text": "Please recommend a rooftop restaurant in Dubai.",
+"intent": "restaurant_query"
+},
+{
+"text": "I need a vegan-friendly cafe in Paris.",
+"intent": "restaurant_query"
+},
+{
+"text": "Please suggest a seafood restaurant in Singapore.",
+"intent": "restaurant_query"
+},
+{
+"text": "I would like to know good breakfast cafes in Tokyo.",
+"intent": "restaurant_query"
+},
+{
+"text": "Kindly recommend a halal restaurant in London.",
+"intent": "restaurant_query"
+},
+{
+"text": "I am searching for a gluten-free restaurant in Bangkok.",
+"intent": "restaurant_query"
+},
+{
+"text": "Need a cozy cafe in Manali.",
+"intent": "restaurant_query"
+},
+{
+"text": "Looking for the best street food in Delhi.",
+"intent": "restaurant_query"
+},
+{
+"text": "Show me a nice restaurant in Mumbai for dinner.",
+"intent": "restaurant_query"
+},
+{
+"text": "Need a budget place to eat in Rishikesh.",
+"intent": "restaurant_query"
+},
+{
+"text": "I want a good seafood spot in Goa.",
+"intent": "restaurant_query"
+},
+{
+"text": "Looking for a cafe to chill in Bali.",
+"intent": "restaurant_query"
+},
+{
+"text": "Need a late-night food place in Jaipur.",
+"intent": "restaurant_query"
+},
+{
+"text": "Recommend a romantic restaurant in Paris.",
+"intent": "restaurant_query"
+},
+{
+"text": "Looking for cheap eats in Bangkok.",
+"intent": "restaurant_query"
+},
+{
+"text": "Need a cafe with good coffee in Tokyo.",
+"intent": "restaurant_query"
+},
+{
+"text": "Can you recommend a vegetarian restaurant in Delhi?",
+"intent": "restaurant_query"
+},
+{
+"text": "Where can I find authentic street food in Mumbai?",
+"intent": "restaurant_query"
+},
+{
+"text": "Are there any vegan cafes in Singapore?",
+"intent": "restaurant_query"
+},
+{
+"text": "Which restaurant in Goa is good for seafood?",
+"intent": "restaurant_query"
+},
+{
+"text": "Can you suggest a Jain restaurant in Jaipur?",
+"intent": "restaurant_query"
+},
+{
+"text": "What are the best breakfast places in Bangalore?",
+"intent": "restaurant_query"
+},
+{
+"text": "Is there a rooftop restaurant in Dubai with city views?",
+"intent": "restaurant_query"
+},
+{
+"text": "Can I find gluten-free food in Paris?",
+"intent": "restaurant_query"
+},
+{
+"text": "Which cafes in Manali are popular with travelers?",
+"intent": "restaurant_query"
+},
+{
+"text": "Where can I get dinner under ₹200 in Udaipur?",
+"intent": "restaurant_query"
+},
+{
+"text": "Street food in Delhi",
+"intent": "restaurant_query"
+},
+{
+"text": "Cafe in Tokyo",
+"intent": "restaurant_query"
+},
+{
+"text": "Seafood restaurant",
+"intent": "restaurant_query"
+},
+{
+"text": "Vegetarian restaurant",
+"intent": "restaurant_query"
+},
+{
+"text": "Budget cafe",
+"intent": "restaurant_query"
+},
+{
+"text": "Late night food",
+"intent": "restaurant_query"
+},
+{
+"text": "Rooftop dining",
+"intent": "restaurant_query"
+},
+{
+"text": "Breakfast spot",
+"intent": "restaurant_query"
+},
+{
+"text": "Fine dining",
+"intent": "restaurant_query"
+},
+{
+"text": "Local cuisine",
+"intent": "restaurant_query"
+},
+{
+"text": "best resturant in goa",
+"intent": "restaurant_query"
+},
+{
+"text": "need cheep food in delhi",
+"intent": "restaurant_query"
+},
+{
+"text": "gud cafe in manali",
+"intent": "restaurant_query"
+},
+{
+"text": "veg restro in jaipur",
+"intent": "restaurant_query"
+},
+{
+"text": "late nite food mumbai",
+"intent": "restaurant_query"
+},
+{
+"text": "sea fud place in goa",
+"intent": "restaurant_query"
+},
+{
+"text": "vegan cafe paris pls",
+"intent": "restaurant_query"
+},
+{
+"text": "roof top resturant dubai",
+"intent": "restaurant_query"
+},
+{
+"text": "breakfst cafe tokyo",
+"intent": "restaurant_query"
+},
+{
+"text": "jain food in udaipur",
+"intent": "restaurant_query"
+},
+{
+"text": "Goa me best seafood restaurant batao.",
+"intent": "restaurant_query"
+},
+{
+"text": "Jaipur me vegetarian restaurant suggest karo.",
+"intent": "restaurant_query"
+},
+{
+"text": "Delhi me famous street food kaha milega?",
+"intent": "restaurant_query"
+},
+{
+"text": "Mumbai me late night khane ki jagah chahiye.",
+"intent": "restaurant_query"
+},
+{
+"text": "Manali me cozy cafe recommend karo.",
+"intent": "restaurant_query"
+},
+{
+"text": "Kerala me local cuisine serve karne wala restaurant batao.",
+"intent": "restaurant_query"
+},
+{
+"text": "Paris me vegan cafe chahiye.",
+"intent": "restaurant_query"
+},
+{
+"text": "Tokyo me breakfast ke liye achha cafe suggest karo.",
+"intent": "restaurant_query"
+},
+{
+"text": "Dubai me rooftop dining kaha milegi?",
+"intent": "restaurant_query"
+},
+{
+"text": "Singapore me halal restaurant recommend karo.",
+"intent": "restaurant_query"
+},
+{
+"text": "Can you suggest a budget restaurant in Goa?",
+"intent": "restaurant_query"
+},
+{
+"text": "Where can I find authentic local food in Jaipur?",
+"intent": "restaurant_query"
+},
+{
+"text": "Is there a family-friendly restaurant in Bali?",
+"intent": "restaurant_query"
+},
+{
+"text": "Which cafe in Paris is good for coffee?",
+"intent": "restaurant_query"
+},
+{
+"text": "Can you recommend a seafood restaurant in Bangkok?",
+"intent": "restaurant_query"
+},
+{
+"text": "Are there vegetarian restaurants in Tokyo?",
+"intent": "restaurant_query"
+},
+{
+"text": "Which rooftop restaurant in Singapore is worth trying?",
+"intent": "restaurant_query"
+},
+{
+"text": "Can I get gluten-free food in London?",
+"intent": "restaurant_query"
+},
+{
+"text": "Where can I eat under ₹200 in Rishikesh?",
+"intent": "restaurant_query"
+},
+{
+"text": "Which cafes in Udaipur are good for couples?",
+"intent": "restaurant_query"
+},
+{
+"text": "Budget restaurant",
+"intent": "restaurant_query"
+},
+{
+"text": "Seafood place",
+"intent": "restaurant_query"
+},
+{
+"text": "Street food",
+"intent": "restaurant_query"
+},
+{
+"text": "Halal restaurant",
+"intent": "restaurant_query"
+},
+{
+"text": "Vegan cafe",
+"intent": "restaurant_query"
+},
+{
+"text": "Jain food",
+"intent": "restaurant_query"
+},
+{
+"text": "Coffee shop",
+"intent": "restaurant_query"
+},
+{
+"text": "Family restaurant",
+"intent": "restaurant_query"
+},
+{
+"text": "Luxury dining",
+"intent": "restaurant_query"
+},
+{
+"text": "Breakfast cafe",
+"intent": "restaurant_query"
+},
+{
+"text": "I am looking for a cafe in Kyoto with a quiet atmosphere.",
+"intent": "restaurant_query"
+},
+{
+"text": "Please recommend a fine dining restaurant in Mumbai for an anniversary dinner.",
+"intent": "restaurant_query"
+},
+{
+"text": "I need a vegetarian restaurant in Rishikesh that serves Jain food.",
+"intent": "restaurant_query"
+},
+{
+"text": "Kindly suggest a family-friendly seafood restaurant in Kochi.",
+"intent": "restaurant_query"
+},
+{
+"text": "Please help me find a budget-friendly cafe in Bangalore.",
+"intent": "restaurant_query"
+},
+{
+"text": "Looking for a nice brunch place in London.",
+"intent": "restaurant_query"
+},
+{
+"text": "Need a romantic rooftop restaurant in Bangkok.",
+"intent": "restaurant_query"
+},
+{
+"text": "I'm searching for an authentic sushi restaurant in Tokyo.",
+"intent": "restaurant_query"
+},
+{
+"text": "Recommend a cozy bakery cafe in Paris.",
+"intent": "restaurant_query"
+},
+{
+"text": "Need a seafood restaurant in Dubai for dinner.",
+"intent": "restaurant_query"
+},
+{
+"text": "Can you suggest a cafe in Goa that's good for remote work?",
+"intent": "restaurant_query"
+},
+{
+"text": "Which restaurant in Singapore serves good vegetarian food?",
+"intent": "restaurant_query"
+},
+{
+"text": "Is there a cafe in Bali that's popular with backpackers?",
+"intent": "restaurant_query"
+},
+{
+"text": "Can I find a gluten-free bakery in New York?",
+"intent": "restaurant_query"
+},
+{
+"text": "Where can I get authentic Rajasthani food in Jaipur?",
+"intent": "restaurant_query"
+},
+{
+"text": "Are there any late-night cafes in Delhi?",
+"intent": "restaurant_query"
+},
+{
+"text": "Which restaurant in Udaipur has a lake view?",
+"intent": "restaurant_query"
+},
+{
+"text": "Can you recommend a vegan restaurant in Amsterdam?",
+"intent": "restaurant_query"
+},
+{
+"text": "Where can I find affordable breakfast in Manali?",
+"intent": "restaurant_query"
+},
+{
+"text": "Is there a halal restaurant near central Tokyo?",
+"intent": "restaurant_query"
+},
+{
+"text": "Goa me beachside cafe chahiye.",
+"intent": "restaurant_query"
+},
+{
+"text": "Jaipur me authentic Rajasthani restaurant batao.",
+"intent": "restaurant_query"
+},
+{
+"text": "Mumbai me rooftop dining recommend karo.",
+"intent": "restaurant_query"
+},
+{
+"text": "Delhi me budget cafe suggest karo.",
+"intent": "restaurant_query"
+},
+{
+"text": "Kerala me seafood restaurant chahiye.",
+"intent": "restaurant_query"
+},
+{
+"text": "Paris me dessert cafe batao.",
+"intent": "restaurant_query"
+},
+{
+"text": "Singapore me late night food kaha milega?",
+"intent": "restaurant_query"
+},
+{
+"text": "Bangkok me local food restaurant recommend karo.",
+"intent": "restaurant_query"
+},
+{
+"text": "Tokyo me ramen restaurant suggest karo.",
+"intent": "restaurant_query"
+},
+{
+"text": "Bali me vegan cafe dekhna hai.",
+"intent": "restaurant_query"
+},
+{
+"text": "best cafe in paris pls",
+"intent": "restaurant_query"
+},
+{
+"text": "need veg resturant delhi",
+"intent": "restaurant_query"
+},
+{
+"text": "roof top cafe bangkok",
+"intent": "restaurant_query"
+},
+{
+"text": "cheep food in singapore",
+"intent": "restaurant_query"
+},
+{
+"text": "late nite cafe goa",
+"intent": "restaurant_query"
+},
+{
+"text": "halal restro tokyo",
+"intent": "restaurant_query"
+},
+{
+"text": "gluten free cafe london",
+"intent": "restaurant_query"
+},
+{
+"text": "authentic food jaipur pls",
+"intent": "restaurant_query"
+},
+{
+"text": "sea fud resturant kochi",
+"intent": "restaurant_query"
+},
+{
+"text": "budget brunch place bangalore",
+"intent": "restaurant_query"
+}
+]

@@ -1,0 +1,482 @@
+[
+{
+"text": "I would like to know the estimated budget for a 5-day trip to Goa.",
+"intent": "budget_query"
+},
+{
+"text": "Please provide an approximate cost for a week-long vacation in Kerala.",
+"intent": "budget_query"
+},
+{
+"text": "I need an estimate of the total expenses for a family trip to Jaipur.",
+"intent": "budget_query"
+},
+{
+"text": "Kindly tell me the expected budget for a honeymoon in Bali.",
+"intent": "budget_query"
+},
+{
+"text": "I would like to know the daily travel budget required for Paris.",
+"intent": "budget_query"
+},
+{
+"text": "Please estimate the cost of a luxury vacation in Switzerland.",
+"intent": "budget_query"
+},
+{
+"text": "I need information about the visa fees for traveling to Japan.",
+"intent": "budget_query"
+},
+{
+"text": "Please tell me the approximate travel insurance cost for Europe.",
+"intent": "budget_query"
+},
+{
+"text": "I would like to estimate the budget for a solo backpacking trip to Ladakh.",
+"intent": "budget_query"
+},
+{
+"text": "Kindly provide the expected expenses for a weekend trip to Rishikesh.",
+"intent": "budget_query"
+},
+{
+"text": "How much cash should I keep for a Goa trip?",
+"intent": "budget_query"
+},
+{
+"text": "Trying to figure out how expensive Tokyo will be.",
+"intent": "budget_query"
+},
+{
+"text": "Need a rough budget for Dubai.",
+"intent": "budget_query"
+},
+{
+"text": "How much would a Manali trip usually cost?",
+"intent": "budget_query"
+},
+{
+"text": "Wondering if ₹25000 is enough for Bali.",
+"intent": "budget_query"
+},
+{
+"text": "Need an idea of daily expenses in Singapore.",
+"intent": "budget_query"
+},
+{
+"text": "What's a realistic budget for a Paris vacation?",
+"intent": "budget_query"
+},
+{
+"text": "Trying to keep my Kerala trip under budget.",
+"intent": "budget_query"
+},
+{
+"text": "How expensive is Switzerland for a couple?",
+"intent": "budget_query"
+},
+{
+"text": "Need to estimate my travel costs before I decide.",
+"intent": "budget_query"
+},
+{
+"text": "How much does a 7-day Goa trip usually cost?",
+"intent": "budget_query"
+},
+{
+"text": "Can I visit Jaipur with a budget of ₹10000?",
+"intent": "budget_query"
+},
+{
+"text": "What's the average daily budget for Tokyo?",
+"intent": "budget_query"
+},
+{
+"text": "How much should I budget for a family vacation in Kerala?",
+"intent": "budget_query"
+},
+{
+"text": "Is ₹50000 enough for a trip to Singapore?",
+"intent": "budget_query"
+},
+{
+"text": "How much would a honeymoon in Maldives cost?",
+"intent": "budget_query"
+},
+{
+"text": "Can you estimate the visa expenses for Dubai?",
+"intent": "budget_query"
+},
+{
+"text": "What's the expected food budget for a week in Bangkok?",
+"intent": "budget_query"
+},
+{
+"text": "How much should I set aside for activities in Ladakh?",
+"intent": "budget_query"
+},
+{
+"text": "Can I travel to Paris on a backpacker's budget?",
+"intent": "budget_query"
+},
+{
+"text": "Goa trip budget",
+"intent": "budget_query"
+},
+{
+"text": "Daily expenses",
+"intent": "budget_query"
+},
+{
+"text": "Visa cost",
+"intent": "budget_query"
+},
+{
+"text": "Travel insurance",
+"intent": "budget_query"
+},
+{
+"text": "Weekend budget",
+"intent": "budget_query"
+},
+{
+"text": "Luxury trip cost",
+"intent": "budget_query"
+},
+{
+"text": "Family budget",
+"intent": "budget_query"
+},
+{
+"text": "Backpacking expenses",
+"intent": "budget_query"
+},
+{
+"text": "Total trip cost",
+"intent": "budget_query"
+},
+{
+"text": "Under ₹25000",
+"intent": "budget_query"
+},
+{
+"text": "plz tell goa trip cost",
+"intent": "budget_query"
+},
+{
+"text": "how mch money for bali",
+"intent": "budget_query"
+},
+{
+"text": "tokyo daily expnses",
+"intent": "budget_query"
+},
+{
+"text": "need cheep budget for manali",
+"intent": "budget_query"
+},
+{
+"text": "switzerland trip prce",
+"intent": "budget_query"
+},
+{
+"text": "visa fee for japan pls",
+"intent": "budget_query"
+},
+{
+"text": "paris holiday cost estmate",
+"intent": "budget_query"
+},
+{
+"text": "dubai travel insurence cost",
+"intent": "budget_query"
+},
+{
+"text": "ladakh total expnse",
+"intent": "budget_query"
+},
+{
+"text": "singapor budget for 5 days",
+"intent": "budget_query"
+},
+{
+"text": "Goa trip ke liye kitna budget rakhna chahiye?",
+"intent": "budget_query"
+},
+{
+"text": "Jaipur weekend trip ka total kharcha kitna aayega?",
+"intent": "budget_query"
+},
+{
+"text": "Kerala vacation ke daily expenses batao.",
+"intent": "budget_query"
+},
+{
+"text": "Bali honeymoon ka approximate budget kya hoga?",
+"intent": "budget_query"
+},
+{
+"text": "Tokyo trip ke liye kitne paise chahiye honge?",
+"intent": "budget_query"
+},
+{
+"text": "Singapore jane ka overall budget estimate chahiye.",
+"intent": "budget_query"
+},
+{
+"text": "Paris vacation ₹1 lakh me ho jayegi kya?",
+"intent": "budget_query"
+},
+{
+"text": "Manali solo trip ka budget batao.",
+"intent": "budget_query"
+},
+{
+"text": "Ladakh backpacking ka expected kharcha kitna hai?",
+"intent": "budget_query"
+},
+{
+"text": "Dubai visa aur insurance ka cost kya hoga?",
+"intent": "budget_query"
+},
+{
+"text": "Can you estimate the budget for a 10-day trip to Thailand?",
+"intent": "budget_query"
+},
+{
+"text": "How much would I spend on a family vacation in Goa?",
+"intent": "budget_query"
+},
+{
+"text": "Is ₹25000 enough for a week in Kerala?",
+"intent": "budget_query"
+},
+{
+"text": "What's the average daily cost for backpacking in Bali?",
+"intent": "budget_query"
+},
+{
+"text": "Can you give me an estimate for a luxury trip to Dubai?",
+"intent": "budget_query"
+},
+{
+"text": "How expensive is Switzerland for a 5-day holiday?",
+"intent": "budget_query"
+},
+{
+"text": "What should I budget for activities in Rishikesh?",
+"intent": "budget_query"
+},
+{
+"text": "How much does travel insurance usually cost for Europe?",
+"intent": "budget_query"
+},
+{
+"text": "Can I manage a Tokyo trip within ₹1 lakh?",
+"intent": "budget_query"
+},
+{
+"text": "What's the expected accommodation cost in Paris?",
+"intent": "budget_query"
+},
+{
+"text": "Trip under ₹10000",
+"intent": "budget_query"
+},
+{
+"text": "Weekend expenses",
+"intent": "budget_query"
+},
+{
+"text": "Food budget",
+"intent": "budget_query"
+},
+{
+"text": "Visa fees",
+"intent": "budget_query"
+},
+{
+"text": "Insurance cost",
+"intent": "budget_query"
+},
+{
+"text": "Luxury budget",
+"intent": "budget_query"
+},
+{
+"text": "Daily spending",
+"intent": "budget_query"
+},
+{
+"text": "Backpacker budget",
+"intent": "budget_query"
+},
+{
+"text": "Family travel cost",
+"intent": "budget_query"
+},
+{
+"text": "Vacation expenses",
+"intent": "budget_query"
+},
+{
+"text": "I would like to estimate the cost of a 15-day Europe vacation.",
+"intent": "budget_query"
+},
+{
+"text": "Please provide a rough budget for a couple visiting Kyoto for one week.",
+"intent": "budget_query"
+},
+{
+"text": "I need an estimate of accommodation expenses for a stay in London.",
+"intent": "budget_query"
+},
+{
+"text": "Kindly tell me the expected food expenses during a trip to Bangkok.",
+"intent": "budget_query"
+},
+{
+"text": "Please estimate the total travel budget for a family holiday in Dubai.",
+"intent": "budget_query"
+},
+{
+"text": "I'm trying to work out the cost of a long weekend in Udaipur.",
+"intent": "budget_query"
+},
+{
+"text": "Need to know if Goa fits my ₹15000 budget.",
+"intent": "budget_query"
+},
+{
+"text": "Trying to estimate how much a Ladakh adventure will cost.",
+"intent": "budget_query"
+},
+{
+"text": "I need a realistic daily spending estimate for New York.",
+"intent": "budget_query"
+},
+{
+"text": "Wondering how expensive Bali is for two people.",
+"intent": "budget_query"
+},
+{
+"text": "Can you estimate the total cost of a honeymoon in Paris?",
+"intent": "budget_query"
+},
+{
+"text": "How much money should I budget for a backpacking trip to Vietnam?",
+"intent": "budget_query"
+},
+{
+"text": "Is ₹50000 enough for a week in Switzerland?",
+"intent": "budget_query"
+},
+{
+"text": "What's the expected cost of sightseeing activities in Jaipur?",
+"intent": "budget_query"
+},
+{
+"text": "How much should I budget for a solo vacation in Singapore?",
+"intent": "budget_query"
+},
+{
+"text": "Can you tell me the average daily expense in Goa for a backpacker?",
+"intent": "budget_query"
+},
+{
+"text": "How expensive is a luxury vacation in the Maldives?",
+"intent": "budget_query"
+},
+{
+"text": "What would a family of four spend during a Kerala holiday?",
+"intent": "budget_query"
+},
+{
+"text": "Can I complete a Rishikesh trip within ₹10000?",
+"intent": "budget_query"
+},
+{
+"text": "What's the estimated visa cost for traveling to Singapore?",
+"intent": "budget_query"
+},
+{
+"text": "Goa trip ka daily budget kitna hoga?",
+"intent": "budget_query"
+},
+{
+"text": "Jaipur ghoomne ka total kharcha estimate karo.",
+"intent": "budget_query"
+},
+{
+"text": "Bali ke liye couple budget kitna rakhna chahiye?",
+"intent": "budget_query"
+},
+{
+"text": "Dubai vacation ₹50000 me manage ho jayegi kya?",
+"intent": "budget_query"
+},
+{
+"text": "Kerala trip me food aur stay ka average expense kya hoga?",
+"intent": "budget_query"
+},
+{
+"text": "Tokyo ke liye per day kitne paise rakhne chahiye?",
+"intent": "budget_query"
+},
+{
+"text": "Paris trip ka luxury budget batao.",
+"intent": "budget_query"
+},
+{
+"text": "Manali weekend trip ka budget estimate chahiye.",
+"intent": "budget_query"
+},
+{
+"text": "Switzerland jane ke liye minimum budget kitna hona chahiye?",
+"intent": "budget_query"
+},
+{
+"text": "Thailand trip ka visa aur insurance mila ke kitna kharcha hoga?",
+"intent": "budget_query"
+},
+{
+"text": "need budjet for dubai trip",
+"intent": "budget_query"
+},
+{
+"text": "goa daily expence pls",
+"intent": "budget_query"
+},
+{
+"text": "paris cost under 1 lakh",
+"intent": "budget_query"
+},
+{
+"text": "cheep bali vacation cost",
+"intent": "budget_query"
+},
+{
+"text": "tokyo food expnses",
+"intent": "budget_query"
+},
+{
+"text": "kerla total trip prce",
+"intent": "budget_query"
+},
+{
+"text": "switzerland luxry budget",
+"intent": "budget_query"
+},
+{
+"text": "visa fee singapor",
+"intent": "budget_query"
+},
+{
+"text": "ladakh backpack cost estmate",
+"intent": "budget_query"
+},
+{
+"text": "weekend trip under 10k",
+"intent": "budget_query"
+}
+]

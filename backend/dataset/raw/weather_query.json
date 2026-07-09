@@ -1,0 +1,402 @@
+[
+{
+"text": "I would like to know the current weather conditions in Jaipur.",
+"intent": "weather_query"
+},
+{
+"text": "Please tell me the best season to visit Kerala.",
+"intent": "weather_query"
+},
+{
+"text": "I need information about the winter climate in Ladakh.",
+"intent": "weather_query"
+},
+{
+"text": "Kindly explain the weather during the monsoon in Goa.",
+"intent": "weather_query"
+},
+{
+"text": "Please let me know the average temperature in Paris during spring.",
+"intent": "weather_query"
+},
+{
+"text": "I would like to understand the snowfall conditions in Switzerland.",
+"intent": "weather_query"
+},
+{
+"text": "Please advise what kind of clothing is suitable for Tokyo in autumn.",
+"intent": "weather_query"
+},
+{
+"text": "I need to know whether Dubai is too hot during summer.",
+"intent": "weather_query"
+},
+{
+"text": "Kindly tell me the expected weather in Kashmir during December.",
+"intent": "weather_query"
+},
+{
+"text": "I would like to know the ideal time of year to visit Bali.",
+"intent": "weather_query"
+},
+{
+"text": "What's the weather like in Manali right now?",
+"intent": "weather_query"
+},
+{
+"text": "Wondering if Goa gets too rainy in July.",
+"intent": "weather_query"
+},
+{
+"text": "Need to know if it's cold in Rishikesh these days.",
+"intent": "weather_query"
+},
+{
+"text": "How hot does Bangkok get in April?",
+"intent": "weather_query"
+},
+{
+"text": "Trying to figure out if I need a jacket for London.",
+"intent": "weather_query"
+},
+{
+"text": "Is Singapore humid all year?",
+"intent": "weather_query"
+},
+{
+"text": "How's the beach weather in Goa this month?",
+"intent": "weather_query"
+},
+{
+"text": "Need snow for skiing, is Switzerland good now?",
+"intent": "weather_query"
+},
+{
+"text": "What's Bali like during the rainy season?",
+"intent": "weather_query"
+},
+{
+"text": "Curious about the climate in Udaipur during winter.",
+"intent": "weather_query"
+},
+{
+"text": "Can you tell me the temperature in Jaipur today?",
+"intent": "weather_query"
+},
+{
+"text": "Is October a good time to visit Kerala?",
+"intent": "weather_query"
+},
+{
+"text": "Does it snow in Manali during January?",
+"intent": "weather_query"
+},
+{
+"text": "How much rainfall does Goa receive in monsoon?",
+"intent": "weather_query"
+},
+{
+"text": "What is the best month to visit Ladakh?",
+"intent": "weather_query"
+},
+{
+"text": "Should I carry warm clothes for Paris in November?",
+"intent": "weather_query"
+},
+{
+"text": "Will it be too humid in Singapore next month?",
+"intent": "weather_query"
+},
+{
+"text": "Is Dubai comfortable to visit in December?",
+"intent": "weather_query"
+},
+{
+"text": "What's the weather usually like in Tokyo during March?",
+"intent": "weather_query"
+},
+{
+"text": "Can I expect clear skies in Kashmir during summer?",
+"intent": "weather_query"
+},
+{
+"text": "Weather in Goa",
+"intent": "weather_query"
+},
+{
+"text": "Manali snowfall",
+"intent": "weather_query"
+},
+{
+"text": "Best season for Bali",
+"intent": "weather_query"
+},
+{
+"text": "Dubai temperature",
+"intent": "weather_query"
+},
+{
+"text": "Weather in Switzerland during winter",
+"intent": "weather_query"
+},
+{
+"text": "Kerala monsoon",
+"intent": "weather_query"
+},
+{
+"text": "Tokyo spring climate",
+"intent": "weather_query"
+},
+{
+"text": "Rain in Bangkok",
+"intent": "weather_query"
+},
+{
+"text": "Packing for London",
+"intent": "weather_query"
+},
+{
+"text": "Kashmir in December",
+"intent": "weather_query"
+},
+{
+"text": "Beach weather",
+"intent": "weather_query"
+},
+{
+"text": "Snow season",
+"intent": "weather_query"
+},
+{
+"text": "plz tell weather in goa",
+"intent": "weather_query"
+},
+{
+"text": "manali temp today",
+"intent": "weather_query"
+},
+{
+"text": "how cold is switzerland nw",
+"intent": "weather_query"
+},
+{
+"text": "tokyo wether next week",
+"intent": "weather_query"
+},
+{
+"text": "dubai too hot rn?",
+"intent": "weather_query"
+},
+{
+"text": "kerla rainy season",
+"intent": "weather_query"
+},
+{
+"text": "best month fr ladakh",
+"intent": "weather_query"
+},
+{
+"text": "bali monsoon weather",
+"intent": "weather_query"
+},
+{
+"text": "paris winter temprature",
+"intent": "weather_query"
+},
+{
+"text": "london climate now",
+"intent": "weather_query"
+},
+{
+"text": "Goa ka weather abhi kaisa hai?",
+"intent": "weather_query"
+},
+{
+"text": "Manali me snowfall kab hoti hai?",
+"intent": "weather_query"
+},
+{
+"text": "Kerala visit karne ka best season kaunsa hai?",
+"intent": "weather_query"
+},
+{
+"text": "Jaipur me garmi kitni padti hai?",
+"intent": "weather_query"
+},
+{
+"text": "Ladakh jane ke liye best weather kab hota hai?",
+"intent": "weather_query"
+},
+{
+"text": "Dubai December me pleasant rehta hai kya?",
+"intent": "weather_query"
+},
+{
+"text": "Singapore ka weather saal bhar same rehta hai?",
+"intent": "weather_query"
+},
+{
+"text": "Paris me autumn ke time weather kaisa hota hai?",
+"intent": "weather_query"
+},
+{
+"text": "Tokyo ke liye winter clothes le jane chahiye?",
+"intent": "weather_query"
+},
+{
+"text": "Kashmir summer me thanda rehta hai kya?",
+"intent": "weather_query"
+},
+{
+"text": "Can you tell me if Bali is good during October?",
+"intent": "weather_query"
+},
+{
+"text": "Is Rishikesh too hot in May?",
+"intent": "weather_query"
+},
+{
+"text": "What temperatures can I expect in Udaipur during January?",
+"intent": "weather_query"
+},
+{
+"text": "Will I need rain gear in Bangkok during August?",
+"intent": "weather_query"
+},
+{
+"text": "Does London get a lot of rain in spring?",
+"intent": "weather_query"
+},
+{
+"text": "I would like to know the average temperature in Singapore throughout the year.",
+"intent": "weather_query"
+},
+{
+"text": "Please tell me whether Rishikesh is suitable for trekking during the monsoon.",
+"intent": "weather_query"
+},
+{
+"text": "I need to know if Bali has pleasant beach weather in June.",
+"intent": "weather_query"
+},
+{
+"text": "Kindly explain the weather conditions in Udaipur during the summer season.",
+"intent": "weather_query"
+},
+{
+"text": "Please advise whether February is a good time to experience snow in Kashmir.",
+"intent": "weather_query"
+},
+{
+"text": "Trying to decide if October is a good month for Goa weather.",
+"intent": "weather_query"
+},
+{
+"text": "Need to know if Ladakh gets chilly at night even in summer.",
+"intent": "weather_query"
+},
+{
+"text": "Wondering whether Paris is pleasant during early spring.",
+"intent": "weather_query"
+},
+{
+"text": "I'd like to know if Tokyo has cherry blossom weather in late March.",
+"intent": "weather_query"
+},
+{
+"text": "How humid does Bangkok feel during the rainy season?",
+"intent": "weather_query"
+},
+{
+"text": "Can you tell me if Switzerland is good for skiing in December?",
+"intent": "weather_query"
+},
+{
+"text": "Will I need sunscreen in Dubai during winter?",
+"intent": "weather_query"
+},
+{
+"text": "Is Kerala comfortable to visit before the monsoon starts?",
+"intent": "weather_query"
+},
+{
+"text": "How cold can Manali get at night in December?",
+"intent": "weather_query"
+},
+{
+"text": "Does Jaipur cool down after sunset in summer?",
+"intent": "weather_query"
+},
+{
+"text": "Packing for Ladakh",
+"intent": "weather_query"
+},
+{
+"text": "Goa in July",
+"intent": "weather_query"
+},
+{
+"text": "Tokyo weather today",
+"intent": "weather_query"
+},
+{
+"text": "Winter in Paris",
+"intent": "weather_query"
+},
+{
+"text": "Rainy season in Bali",
+"intent": "weather_query"
+},
+{
+"text": "singapore humid or not",
+"intent": "weather_query"
+},
+{
+"text": "goa raining now?",
+"intent": "weather_query"
+},
+{
+"text": "manali snow this mnth",
+"intent": "weather_query"
+},
+{
+"text": "dubai wether december",
+"intent": "weather_query"
+},
+{
+"text": "ladakh too cold at nite",
+"intent": "weather_query"
+},
+{
+"text": "Paris me abhi thand kitni hai?",
+"intent": "weather_query"
+},
+{
+"text": "Goa jane ke liye rainy season avoid karna chahiye kya?",
+"intent": "weather_query"
+},
+{
+"text": "Manali me trekking ke liye best weather kab milta hai?",
+"intent": "weather_query"
+},
+{
+"text": "Dubai me June ka weather bahut zyada garam hota hai kya?",
+"intent": "weather_query"
+},
+{
+"text": "Kerala ke liye halka jacket le jana padega kya?",
+"intent": "weather_query"
+},
+{
+"text": "Tokyo me autumn ke time mausam kaisa rehta hai?",
+"intent": "weather_query"
+},
+{
+"text": "Switzerland me snowfall dekhne ka best month kaunsa hai?",
+"intent": "weather_query"
+},
+{
+"text": "Bali ke liye beach weather kab sabse achha hota hai?",
+"intent": "weather_query"
+}
+]

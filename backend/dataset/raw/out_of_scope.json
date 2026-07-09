@@ -1,0 +1,482 @@
+[
+{
+"text": "I've been trying to learn Python but keep getting stuck.",
+"intent": "out_of_scope"
+},
+{
+"text": "Need help solving a tricky math problem.",
+"intent": "out_of_scope"
+},
+{
+"text": "I'm thinking about buying a new laptop.",
+"intent": "out_of_scope"
+},
+{
+"text": "Can't decide which phone to upgrade to.",
+"intent": "out_of_scope"
+},
+{
+"text": "Been watching way too many movies lately.",
+"intent": "out_of_scope"
+},
+{
+"text": "Trying to get back into the gym.",
+"intent": "out_of_scope"
+},
+{
+"text": "I need a good study routine for exams.",
+"intent": "out_of_scope"
+},
+{
+"text": "Looking for a fun multiplayer game.",
+"intent": "out_of_scope"
+},
+{
+"text": "I accidentally deleted an important file.",
+"intent": "out_of_scope"
+},
+{
+"text": "Thinking of learning guitar this year.",
+"intent": "out_of_scope"
+},
+{
+"text": "Can you solve 27 multiplied by 48?",
+"intent": "out_of_scope"
+},
+{
+"text": "What's the difference between RAM and SSD?",
+"intent": "out_of_scope"
+},
+{
+"text": "How do I boil eggs perfectly?",
+"intent": "out_of_scope"
+},
+{
+"text": "Who won yesterday's cricket match?",
+"intent": "out_of_scope"
+},
+{
+"text": "Can you explain recursion with an example?",
+"intent": "out_of_scope"
+},
+{
+"text": "How do I ask someone out politely?",
+"intent": "out_of_scope"
+},
+{
+"text": "What's a good workout for chest day?",
+"intent": "out_of_scope"
+},
+{
+"text": "Should I invest in index funds?",
+"intent": "out_of_scope"
+},
+{
+"text": "Can you summarize the latest AI news?",
+"intent": "out_of_scope"
+},
+{
+"text": "Why does my code keep throwing a null pointer exception?",
+"intent": "out_of_scope"
+},
+{
+"text": "Homework help",
+"intent": "out_of_scope"
+},
+{
+"text": "Gaming PC build",
+"intent": "out_of_scope"
+},
+{
+"text": "Movie recommendation",
+"intent": "out_of_scope"
+},
+{
+"text": "Gym routine",
+"intent": "out_of_scope"
+},
+{
+"text": "Relationship advice",
+"intent": "out_of_scope"
+},
+{
+"text": "Math question",
+"intent": "out_of_scope"
+},
+{
+"text": "Laptop comparison",
+"intent": "out_of_scope"
+},
+{
+"text": "Cooking tips",
+"intent": "out_of_scope"
+},
+{
+"text": "Cricket score",
+"intent": "out_of_scope"
+},
+{
+"text": "Stock market",
+"intent": "out_of_scope"
+},
+{
+"text": "helo can u fix my code",
+"intent": "out_of_scope"
+},
+{
+"text": "wat is 999 x 888",
+"intent": "out_of_scope"
+},
+{
+"text": "best geming mouse",
+"intent": "out_of_scope"
+},
+{
+"text": "my hed hurts alot",
+"intent": "out_of_scope"
+},
+{
+"text": "recpie for choco cake",
+"intent": "out_of_scope"
+},
+{
+"text": "plz help wid algebra",
+"intent": "out_of_scope"
+},
+{
+"text": "best movi this year",
+"intent": "out_of_scope"
+},
+{
+"text": "gpu not wrking",
+"intent": "out_of_scope"
+},
+{
+"text": "how fix wifi probelm",
+"intent": "out_of_scope"
+},
+{
+"text": "cant login acount",
+"intent": "out_of_scope"
+},
+{
+"text": "Mujhe Java ka concept samajh nahi aa raha.",
+"intent": "out_of_scope"
+},
+{
+"text": "Kal ka cricket match kisne jeeta?",
+"intent": "out_of_scope"
+},
+{
+"text": "Math ka ek question solve kar do.",
+"intent": "out_of_scope"
+},
+{
+"text": "Mera laptop bahut slow chal raha hai.",
+"intent": "out_of_scope"
+},
+{
+"text": "Protein powder lena sahi rahega kya?",
+"intent": "out_of_scope"
+},
+{
+"text": "Relationship me trust kaise build karte hain?",
+"intent": "out_of_scope"
+},
+{
+"text": "Python seekhne ke liye kaha se shuru karun?",
+"intent": "out_of_scope"
+},
+{
+"text": "Mujhe ek achhi web series suggest karo.",
+"intent": "out_of_scope"
+},
+{
+"text": "Share market me invest karna worth hai kya?",
+"intent": "out_of_scope"
+},
+{
+"text": "Gym ke baad soreness kam kaise karun?",
+"intent": "out_of_scope"
+},
+{
+"text": "Can you explain object-oriented programming?",
+"intent": "out_of_scope"
+},
+{
+"text": "How do I improve my public speaking skills?",
+"intent": "out_of_scope"
+},
+{
+"text": "What's the best way to memorize formulas?",
+"intent": "out_of_scope"
+},
+{
+"text": "Can you help me write a resume?",
+"intent": "out_of_scope"
+},
+{
+"text": "How do I reduce screen time?",
+"intent": "out_of_scope"
+},
+{
+"text": "What's the healthiest breakfast?",
+"intent": "out_of_scope"
+},
+{
+"text": "Can you explain compound interest?",
+"intent": "out_of_scope"
+},
+{
+"text": "How do I fix my Bluetooth connection?",
+"intent": "out_of_scope"
+},
+{
+"text": "Should I buy a mechanical keyboard?",
+"intent": "out_of_scope"
+},
+{
+"text": "Can you recommend a beginner-friendly anime?",
+"intent": "out_of_scope"
+},
+{
+"text": "Need coding help",
+"intent": "out_of_scope"
+},
+{
+"text": "Fitness advice",
+"intent": "out_of_scope"
+},
+{
+"text": "Exam preparation",
+"intent": "out_of_scope"
+},
+{
+"text": "Gaming setup",
+"intent": "out_of_scope"
+},
+{
+"text": "Career guidance",
+"intent": "out_of_scope"
+},
+{
+"text": "Medical question",
+"intent": "out_of_scope"
+},
+{
+"text": "Recipe ideas",
+"intent": "out_of_scope"
+},
+{
+"text": "Investment tips",
+"intent": "out_of_scope"
+},
+{
+"text": "Movie review",
+"intent": "out_of_scope"
+},
+{
+"text": "Coding interview",
+"intent": "out_of_scope"
+},
+{
+"text": "plz solve calc ques",
+"intent": "out_of_scope"
+},
+{
+"text": "jav script errror",
+"intent": "out_of_scope"
+},
+{
+"text": "cant opn my file",
+"intent": "out_of_scope"
+},
+{
+"text": "chiken recipie pls",
+"intent": "out_of_scope"
+},
+{
+"text": "which gym suplment best",
+"intent": "out_of_scope"
+},
+{
+"text": "my pc keeps frezing",
+"intent": "out_of_scope"
+},
+{
+"text": "stok market basics",
+"intent": "out_of_scope"
+},
+{
+"text": "algbra doubt",
+"intent": "out_of_scope"
+},
+{
+"text": "hedache since mornng",
+"intent": "out_of_scope"
+},
+{
+"text": "movi name forgot",
+"intent": "out_of_scope"
+},
+{
+"text": "Mere phone ki battery bahut jaldi khatam ho jati hai.",
+"intent": "out_of_scope"
+},
+{
+"text": "AI aur machine learning me kya difference hai?",
+"intent": "out_of_scope"
+},
+{
+"text": "Mujhe apni English improve karni hai.",
+"intent": "out_of_scope"
+},
+{
+"text": "Crypto me invest karna safe hai kya?",
+"intent": "out_of_scope"
+},
+{
+"text": "Mera Wi-Fi baar baar disconnect ho raha hai.",
+"intent": "out_of_scope"
+},
+{
+"text": "Can you explain how binary search works?",
+"intent": "out_of_scope"
+},
+{
+"text": "What's the easiest way to learn calculus?",
+"intent": "out_of_scope"
+},
+{
+"text": "How can I sleep better at night?",
+"intent": "out_of_scope"
+},
+{
+"text": "Can you recommend a good mystery novel?",
+"intent": "out_of_scope"
+},
+{
+"text": "How do I start saving money every month?",
+"intent": "out_of_scope"
+},
+{
+"text": "What's the latest news about artificial intelligence?",
+"intent": "out_of_scope"
+},
+{
+"text": "Can you help me debug my Java program?",
+"intent": "out_of_scope"
+},
+{
+"text": "How do I make fluffy pancakes?",
+"intent": "out_of_scope"
+},
+{
+"text": "Which console is better for gaming right now?",
+"intent": "out_of_scope"
+},
+{
+"text": "How can I improve my chess rating?",
+"intent": "out_of_scope"
+},
+{
+"text": "Need assignment help",
+"intent": "out_of_scope"
+},
+{
+"text": "Fitness motivation",
+"intent": "out_of_scope"
+},
+{
+"text": "Python error",
+"intent": "out_of_scope"
+},
+{
+"text": "Laptop overheating",
+"intent": "out_of_scope"
+},
+{
+"text": "Relationship problem",
+"intent": "out_of_scope"
+},
+{
+"text": "best phon under 30k",
+"intent": "out_of_scope"
+},
+{
+"text": "cant instal python",
+"intent": "out_of_scope"
+},
+{
+"text": "how los weight fast",
+"intent": "out_of_scope"
+},
+{
+"text": "my keybord not wrking",
+"intent": "out_of_scope"
+},
+{
+"text": "need helth advice",
+"intent": "out_of_scope"
+},
+{
+"text": "exam stres help",
+"intent": "out_of_scope"
+},
+{
+"text": "which gpu gud for gaming",
+"intent": "out_of_scope"
+},
+{
+"text": "cant understnd recursion",
+"intent": "out_of_scope"
+},
+{
+"text": "movi sugestion pls",
+"intent": "out_of_scope"
+},
+{
+"text": "crypto go up agin?",
+"intent": "out_of_scope"
+},
+{
+"text": "Coding interview tips chahiye.",
+"intent": "out_of_scope"
+},
+{
+"text": "Mera C++ program compile hi nahi ho raha.",
+"intent": "out_of_scope"
+},
+{
+"text": "Kal gym miss ho gaya, ab kya karun?",
+"intent": "out_of_scope"
+},
+{
+"text": "Resume improve karne me help kar do.",
+"intent": "out_of_scope"
+},
+{
+"text": "Koi achhi sci-fi movie recommend karo.",
+"intent": "out_of_scope"
+},
+{
+"text": "Mujhe data structures samajhne hain.",
+"intent": "out_of_scope"
+},
+{
+"text": "Bank account open karne ke liye kya documents chahiye?",
+"intent": "out_of_scope"
+},
+{
+"text": "Weight gain ke liye workout routine batao.",
+"intent": "out_of_scope"
+},
+{
+"text": "IPL ka points table kaise work karta hai?",
+"intent": "out_of_scope"
+},
+{
+"text": "Discord server grow kaise karte hain?",
+"intent": "out_of_scope"
+}
+]

@@ -1,0 +1,602 @@
+[
+{
+"text": "I would like to learn more about the history of Jaipur.",
+"intent": "travel_information"
+},
+{
+"text": "Please provide general information about Kerala.",
+"intent": "travel_information"
+},
+{
+"text": "I would like to know what Ladakh is famous for.",
+"intent": "travel_information"
+},
+{
+"text": "Kindly explain the cultural significance of Varanasi.",
+"intent": "travel_information"
+},
+{
+"text": "Please tell me why Kyoto is considered a special destination.",
+"intent": "travel_information"
+},
+{
+"text": "I would like to understand the historical importance of Hampi.",
+"intent": "travel_information"
+},
+{
+"text": "Please provide information about the local customs in Japan.",
+"intent": "travel_information"
+},
+{
+"text": "I need to know which language is commonly spoken in Bali.",
+"intent": "travel_information"
+},
+{
+"text": "Kindly explain the currency used in Switzerland.",
+"intent": "travel_information"
+},
+{
+"text": "I would like to know whether Dubai is safe for tourists.",
+"intent": "travel_information"
+},
+{
+"text": "Tell me what makes Goa so popular.",
+"intent": "travel_information"
+},
+{
+"text": "What's the vibe like in Tokyo?",
+"intent": "travel_information"
+},
+{
+"text": "I've heard a lot about Kashmir, what's so special about it?",
+"intent": "travel_information"
+},
+{
+"text": "Give me the basics about Singapore.",
+"intent": "travel_information"
+},
+{
+"text": "I wanna know why people love visiting Paris.",
+"intent": "travel_information"
+},
+{
+"text": "What's unique about Udaipur?",
+"intent": "travel_information"
+},
+{
+"text": "Tell me something interesting about Mysore.",
+"intent": "travel_information"
+},
+{
+"text": "I'm curious about Rishikesh.",
+"intent": "travel_information"
+},
+{
+"text": "Need some facts about Bangkok.",
+"intent": "travel_information"
+},
+{
+"text": "What's New York best known for?",
+"intent": "travel_information"
+},
+{
+"text": "Why is Jaipur called the Pink City?",
+"intent": "travel_information"
+},
+{
+"text": "What is Kerala famous for?",
+"intent": "travel_information"
+},
+{
+"text": "Is Ladakh considered safe for solo travelers?",
+"intent": "travel_information"
+},
+{
+"text": "What language do people speak in Switzerland?",
+"intent": "travel_information"
+},
+{
+"text": "Why do tourists visit Bali so often?",
+"intent": "travel_information"
+},
+{
+"text": "What currency is used in Singapore?",
+"intent": "travel_information"
+},
+{
+"text": "Do I need a visa to visit Japan?",
+"intent": "travel_information"
+},
+{
+"text": "Is Paris tourist-friendly?",
+"intent": "travel_information"
+},
+{
+"text": "What is Varanasi known for?",
+"intent": "travel_information"
+},
+{
+"text": "Why is Hampi historically important?",
+"intent": "travel_information"
+},
+{
+"text": "About Goa",
+"intent": "travel_information"
+},
+{
+"text": "History of Jaipur",
+"intent": "travel_information"
+},
+{
+"text": "Tokyo facts",
+"intent": "travel_information"
+},
+{
+"text": "Kerala culture",
+"intent": "travel_information"
+},
+{
+"text": "Bali language",
+"intent": "travel_information"
+},
+{
+"text": "Dubai safety",
+"intent": "travel_information"
+},
+{
+"text": "Swiss currency",
+"intent": "travel_information"
+},
+{
+"text": "Kyoto traditions",
+"intent": "travel_information"
+},
+{
+"text": "Paris overview",
+"intent": "travel_information"
+},
+{
+"text": "Goa popularity",
+"intent": "travel_information"
+},
+{
+"text": "tell me abt jaipur",
+"intent": "travel_information"
+},
+{
+"text": "wht is goa famus for",
+"intent": "travel_information"
+},
+{
+"text": "tokyo safe or not",
+"intent": "travel_information"
+},
+{
+"text": "kerla culture info",
+"intent": "travel_information"
+},
+{
+"text": "dubai currncy",
+"intent": "travel_information"
+},
+{
+"text": "ladakh why so popular",
+"intent": "travel_information"
+},
+{
+"text": "pariis tourist info",
+"intent": "travel_information"
+},
+{
+"text": "japan visa needed?",
+"intent": "travel_information"
+},
+{
+"text": "bali langauge",
+"intent": "travel_information"
+},
+{
+"text": "singapor facts pls",
+"intent": "travel_information"
+},
+{
+"text": "Goa ke baare me thoda detail me batao.",
+"intent": "travel_information"
+},
+{
+"text": "Jaipur itna famous kyun hai?",
+"intent": "travel_information"
+},
+{
+"text": "Kerala ki culture kis cheez ke liye jani jati hai?",
+"intent": "travel_information"
+},
+{
+"text": "Ladakh tourists ke liye safe mana jata hai kya?",
+"intent": "travel_information"
+},
+{
+"text": "Varanasi ki historical importance kya hai?",
+"intent": "travel_information"
+},
+{
+"text": "Tokyo me log mainly kaunsi language bolte hain?",
+"intent": "travel_information"
+},
+{
+"text": "Paris ko romantic city kyun kehte hain?",
+"intent": "travel_information"
+},
+{
+"text": "Singapore ki khas baat kya hai?",
+"intent": "travel_information"
+},
+{
+"text": "Dubai me currency kaunsi use hoti hai?",
+"intent": "travel_information"
+},
+{
+"text": "Bali itna popular destination kyun hai?",
+"intent": "travel_information"
+},
+{
+"text": "Mysore kis cheez ke liye famous hai?",
+"intent": "travel_information"
+},
+{
+"text": "Kashmir ko heaven on earth kyun bolte hain?",
+"intent": "travel_information"
+},
+{
+"text": "Kyoto ki traditions ke baare me batao.",
+"intent": "travel_information"
+},
+{
+"text": "London ki cultural identity kya hai?",
+"intent": "travel_information"
+},
+{
+"text": "Bangkok me local customs kya follow karte hain?",
+"intent": "travel_information"
+},
+{
+"text": "Rishikesh spiritual city kyun mana jata hai?",
+"intent": "travel_information"
+},
+{
+"text": "Switzerland ki official languages kaunsi hain?",
+"intent": "travel_information"
+},
+{
+"text": "Hampi UNESCO site kyun hai?",
+"intent": "travel_information"
+},
+{
+"text": "New York ki sabse unique baat kya hai?",
+"intent": "travel_information"
+},
+{
+"text": "Udaipur ko City of Lakes kyun kehte hain?",
+"intent": "travel_information"
+},
+{
+"text": "Can you tell me what makes Kerala culturally unique?",
+"intent": "travel_information"
+},
+{
+"text": "Why do so many tourists choose Switzerland?",
+"intent": "travel_information"
+},
+{
+"text": "What is the historical background of Mysore?",
+"intent": "travel_information"
+},
+{
+"text": "Is Bali a good destination for first-time international travelers?",
+"intent": "travel_information"
+},
+{
+"text": "What traditions is Kyoto famous for?",
+"intent": "travel_information"
+},
+{
+"text": "Do people commonly speak English in Dubai?",
+"intent": "travel_information"
+},
+{
+"text": "What is Goa best known for besides beaches?",
+"intent": "travel_information"
+},
+{
+"text": "Is Tokyo easy to navigate for foreign tourists?",
+"intent": "travel_information"
+},
+{
+"text": "What should I know about local etiquette in Thailand?",
+"intent": "travel_information"
+},
+{
+"text": "Why is Varanasi considered sacred?",
+"intent": "travel_information"
+},
+{
+"text": "About Kashmir",
+"intent": "travel_information"
+},
+{
+"text": "Tokyo culture",
+"intent": "travel_information"
+},
+{
+"text": "Singapore language",
+"intent": "travel_information"
+},
+{
+"text": "Visa for Dubai",
+"intent": "travel_information"
+},
+{
+"text": "Currency in Japan",
+"intent": "travel_information"
+},
+{
+"text": "Paris history",
+"intent": "travel_information"
+},
+{
+"text": "London facts",
+"intent": "travel_information"
+},
+{
+"text": "Bangkok customs",
+"intent": "travel_information"
+},
+{
+"text": "Kerala overview",
+"intent": "travel_information"
+},
+{
+"text": "Hampi significance",
+"intent": "travel_information"
+},
+{
+"text": "goa info plz",
+"intent": "travel_information"
+},
+{
+"text": "why jaipur pink city",
+"intent": "travel_information"
+},
+{
+"text": "tokyo langauge",
+"intent": "travel_information"
+},
+{
+"text": "kerla safe for tourist",
+"intent": "travel_information"
+},
+{
+"text": "dubai famus for wht",
+"intent": "travel_information"
+},
+{
+"text": "swiss currncy name",
+"intent": "travel_information"
+},
+{
+"text": "pariis history short",
+"intent": "travel_information"
+},
+{
+"text": "kyoto traditons",
+"intent": "travel_information"
+},
+{
+"text": "varanasi why holy",
+"intent": "travel_information"
+},
+{
+"text": "bali tourist facts",
+"intent": "travel_information"
+},
+{
+"text": "I would like to learn about the cultural heritage of Rajasthan.",
+"intent": "travel_information"
+},
+{
+"text": "Please explain why Singapore is considered a global travel destination.",
+"intent": "travel_information"
+},
+{
+"text": "I want to understand what makes Manali unique compared to other hill stations.",
+"intent": "travel_information"
+},
+{
+"text": "Kindly tell me about the history behind Udaipur.",
+"intent": "travel_information"
+},
+{
+"text": "Please provide some general information about Bangkok.",
+"intent": "travel_information"
+},
+{
+"text": "What makes Kashmir different from other tourist destinations?",
+"intent": "travel_information"
+},
+{
+"text": "I'd like to know why Switzerland attracts so many visitors every year.",
+"intent": "travel_information"
+},
+{
+"text": "Tell me about the traditions people follow in Kerala.",
+"intent": "travel_information"
+},
+{
+"text": "I'm curious about the history of London.",
+"intent": "travel_information"
+},
+{
+"text": "Need some general facts about Dubai.",
+"intent": "travel_information"
+},
+{
+"text": "Can you explain why Kyoto is culturally significant?",
+"intent": "travel_information"
+},
+{
+"text": "Is Goa suitable for first-time travelers?",
+"intent": "travel_information"
+},
+{
+"text": "What kind of culture can I expect in Bali?",
+"intent": "travel_information"
+},
+{
+"text": "Why is Mysore associated with royal heritage?",
+"intent": "travel_information"
+},
+{
+"text": "What should visitors know about customs in Japan?",
+"intent": "travel_information"
+},
+{
+"text": "Does Paris have any unique traditions?",
+"intent": "travel_information"
+},
+{
+"text": "What makes Rishikesh famous around the world?",
+"intent": "travel_information"
+},
+{
+"text": "Can tourists use English easily in Singapore?",
+"intent": "travel_information"
+},
+{
+"text": "What currency should I expect to use in Thailand?",
+"intent": "travel_information"
+},
+{
+"text": "Why is Hampi considered an important historical destination?",
+"intent": "travel_information"
+},
+{
+"text": "About Manali",
+"intent": "travel_information"
+},
+{
+"text": "History of Kashmir",
+"intent": "travel_information"
+},
+{
+"text": "Goa culture",
+"intent": "travel_information"
+},
+{
+"text": "Dubai overview",
+"intent": "travel_information"
+},
+{
+"text": "Language in Paris",
+"intent": "travel_information"
+},
+{
+"text": "Japan etiquette",
+"intent": "travel_information"
+},
+{
+"text": "Thailand currency",
+"intent": "travel_information"
+},
+{
+"text": "Safety in Bali",
+"intent": "travel_information"
+},
+{
+"text": "Kerala traditions",
+"intent": "travel_information"
+},
+{
+"text": "New York facts",
+"intent": "travel_information"
+},
+{
+"text": "manali info pls",
+"intent": "travel_information"
+},
+{
+"text": "kashmir safe or not",
+"intent": "travel_information"
+},
+{
+"text": "why bali so famus",
+"intent": "travel_information"
+},
+{
+"text": "dubai langauge",
+"intent": "travel_information"
+},
+{
+"text": "tokyo currncy use",
+"intent": "travel_information"
+},
+{
+"text": "goa why populer",
+"intent": "travel_information"
+},
+{
+"text": "rishikesh tourist info",
+"intent": "travel_information"
+},
+{
+"text": "bangkok safe fr tourist",
+"intent": "travel_information"
+},
+{
+"text": "london visa info",
+"intent": "travel_information"
+},
+{
+"text": "udaipur history short",
+"intent": "travel_information"
+},
+{
+"text": "Goa me log kaunsi language sabse zyada bolte hain?",
+"intent": "travel_information"
+},
+{
+"text": "Jaipur ki heritage itni famous kyun hai?",
+"intent": "travel_information"
+},
+{
+"text": "Kya Ladakh solo travelers ke liye generally safe mana jata hai?",
+"intent": "travel_information"
+},
+{
+"text": "Singapore me English commonly use hoti hai kya?",
+"intent": "travel_information"
+},
+{
+"text": "Paris ki culture kis cheez ke liye famous hai?",
+"intent": "travel_information"
+},
+{
+"text": "Tokyo ke local customs ke baare me batao.",
+"intent": "travel_information"
+},
+{
+"text": "Dubai visit karne se pehle kya basic cheezein pata honi chahiye?",
+"intent": "travel_information"
+},
+{
+"text": "Bali ki local traditions kya hain?",
+"intent": "travel_information"
+},
+{
+"text": "Switzerland ki official currency aur languages kya hain?",
+"intent": "travel_information"
+},
+{
+"text": "New York ko itna iconic city kyun mana jata hai?",
+"intent": "travel_information"
+}
+]
