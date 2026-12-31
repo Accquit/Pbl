@@ -1,0 +1,52 @@
+﻿text,true_intent,predicted_intent
+Looking for a fun multiplayer game.,out_of_scope,destination_recommendation
+Why is Hampi considered an important historical destination?,travel_information,destination_recommendation
+Can you recommend a beginner-friendly anime?,out_of_scope,destination_recommendation
+Which homestays in Rishikesh are suitable for couples?,hotel_query,travel_information
+Can I replace one hotel night with a homestay in Kerala?,modify_itinerary,hotel_query
+Kochi me ferry service ke timings kya hain?,transport_query,explore_places
+Hampi budget getaway,plan_trip,budget_query
+Goa ke baare me thoda detail me batao.,travel_information,explore_places
+Should I carry warm clothes for Paris in November?,weather_query,explore_places
+Nature trails in Manali,explore_places,destination_recommendation
+Can I visit Jaipur with a budget of ₹10000?,budget_query,modify_itinerary
+I need a chilled itinerary for Singapore with good food spots.,plan_trip,restaurant_query
+How do I start saving money every month?,out_of_scope,weather_query
+Goa with college gang,plan_trip,travel_information
+Which homestays in Manali have mountain views?,hotel_query,explore_places
+More free time,modify_itinerary,destination_recommendation
+Where should I travel for a luxury holiday?,destination_recommendation,plan_trip
+Kerala me homestay recommend kar do.,hotel_query,modify_itinerary
+less activites more relax pls,modify_itinerary,destination_recommendation
+weekend trip under 10k,budget_query,plan_trip
+paris airport taxi cost,transport_query,budget_query
+paris trip ka budget km kro,modify_itinerary,budget_query
+Solo backpacking,destination_recommendation,plan_trip
+Which hotels in Dubai offer airport shuttle service?,hotel_query,transport_query
+Monsoon escape,destination_recommendation,plan_trip
+goa me secret beaches btao,explore_places,travel_information
+What's a good workout for chest day?,out_of_scope,modify_itinerary
+swich bus to flight plz,modify_itinerary,transport_query
+Luxury stay upgrade,modify_itinerary,hotel_query
+Swap flight with train,modify_itinerary,transport_query
+Kerala ke liye halka jacket le jana padega kya?,weather_query,explore_places
+chnge my stay to homestay,modify_itinerary,hotel_query
+goa raining now?,weather_query,travel_information
+Kashmir in December,weather_query,travel_information
+Switzerland itinerary ka total budget ₹1 lakh ke andar le aao.,modify_itinerary,plan_trip
+I would like to discover interesting shopping districts in Tokyo.,explore_places,travel_information
+Budget international trip,destination_recommendation,budget_query
+Where can I eat under ₹200 in Rishikesh?,restaurant_query,travel_information
+plz help wid algebra,out_of_scope,plan_trip
+Family holiday,destination_recommendation,plan_trip
+Tokyo ke liye winter clothes le jane chahiye?,weather_query,destination_recommendation
+Train return only,modify_itinerary,transport_query
+Adventure zones in Rishikesh,explore_places,plan_trip
+Koi achhi sci-fi movie recommend karo.,out_of_scope,destination_recommendation
+Replace the bus ride with a road trip in my Coorg plan.,modify_itinerary,plan_trip
+ladakh why so popular,travel_information,explore_places
+Would you move my hiking activity to the last day of the trip?,modify_itinerary,plan_trip
+best phon under 30k,out_of_scope,explore_places
+less walkng more cab pls,modify_itinerary,transport_query
+Less walking please,modify_itinerary,out_of_scope
+"Mujhe crowded places avoid karni hain, kya recommend karoge?",destination_recommendation,explore_places

@@ -1,102 +1,152 @@
-import os
-import google.generativeai as genai
-from dotenv import load_dotenv
+"""Tourism response generation with explicit live/fallback provenance."""
 
-def generate_tour_response(intent, entities, raw_message):
-    """
-    Generates a contextual travel response using Gemini based on NLP inputs.
-    """
-    # Use absolute path for .env to avoid CWD issues
-    current_file_path = os.path.abspath(__file__)
-    ai_dir = os.path.dirname(current_file_path)
-    backend_dir = os.path.dirname(ai_dir)
-    env_path = os.path.join(backend_dir, ".env")
-    
-    load_dotenv(dotenv_path=env_path, override=True)
-    api_key = os.getenv("GEMINI_API_KEY")
-    
-    if not api_key or api_key == "your_google_gemini_api_key_here":
-        return "**Error**: Gemini API Key is missing. Please add it to the backend/.env file."
+import logging
+import os
+import re
+
+from ai.gemini_config import configure_gemini
+
+
+logger = logging.getLogger(__name__)
+GENERATION_TIMEOUT_SECONDS = 30
+
+
+def _local_fallback(intent, entities, reason):
+    disclaimer = (
+        "*Local fallback response — no live Gemini output. "
+        "It does not verify current prices, availability, weather, or opening hours.*"
+    )
+    location = entities.get("location")
+    duration = entities.get("duration")
+
+    if intent == "plan_trip" and location and duration:
+        match = re.search(r"\b(\d+)\s*(?:days?|nights?)\b", duration, re.IGNORECASE)
+        day_count = min(max(int(match.group(1)), 1), 7) if match else 3
+        lines = [
+            disclaimer,
+            "",
+            f"Here is a planning outline for **{duration} in {location}**:",
+        ]
+        for day in range(1, day_count + 1):
+            lines.extend([
+                "",
+                f"### Day {day}",
+                "- Choose one main activity and group nearby stops to reduce travel time.",
+                "- Leave a flexible break for meals and rest.",
+                "- Check current local information before booking or visiting.",
+            ])
+        if match and int(match.group(1)) > day_count:
+            lines.extend(["", "For the remaining days, repeat this flexible pattern around different areas."])
+        return "\n".join(lines)
+
+    if intent == "out_of_scope":
+        return f"{disclaimer}\n\nI’m designed to help with travel planning and tourism questions."
+
+    return (
+        f"{disclaimer}\n\n"
+        "I can offer general travel-planning guidance. Share a destination and any "
+        "dates, budget, or preferences you want me to consider."
+    )
+
+
+def generate_tour_response_result(intent, entities, raw_message):
+    """Return response text plus machine-readable live/fallback provenance."""
+    entities = entities or {}
+
+    if intent == "plan_trip" and not entities.get("location"):
+        return {
+            "text": "Where would you like to go?",
+            "generation": {"provider": "local", "mode": "clarification", "reason": "missing_destination"},
+        }
+    if intent == "plan_trip" and not entities.get("duration"):
+        return {
+            "text": f"How many days are you planning to spend in {entities['location']}?",
+            "generation": {"provider": "local", "mode": "clarification", "reason": "missing_duration"},
+        }
 
     try:
-        genai.configure(api_key=api_key)
-        model = genai.GenerativeModel('gemini-flash-latest')
-    except Exception as e:
-        print(f"Gemini Configuration Error: {e}")
-        return f"Gemini API configuration failed: {e}"
-    
-    # Construct base prompt
-    system_instruction = (
-        "You are TourAI, an expert, enthusiastic travel planner. "
-        "Your goal is to provide personalized, dynamic travel itineraries, suggestions, and advice."
-    )
-    
-    # Analyze missing entities to ask clarifying questions
-    if intent == "plan_trip" and not entities.get("location"):
-        return "I'd love to help you plan your trip! Where exactly would you like to go?"
-    if intent == "plan_trip" and not entities.get("duration"):
-        loc = entities.get('location')
-        return f"A trip to {loc} sounds amazing! How many days are you planning to stay?"
+        genai = configure_gemini()
+        model = genai.GenerativeModel(os.getenv("GEMINI_MODEL", "gemini-flash-latest"))
+    except RuntimeError:
+        logger.info("Gemini is not configured; using local fallback.")
+        return {
+            "text": _local_fallback(intent, entities, "missing_api_key"),
+            "generation": {"provider": "local", "mode": "fallback", "reason": "missing_api_key"},
+        }
+    except Exception as error:
+        logger.warning("Gemini configuration failed (%s).", type(error).__name__)
+        return {
+            "text": _local_fallback(intent, entities, "configuration_error"),
+            "generation": {"provider": "local", "mode": "fallback", "reason": "configuration_error"},
+        }
 
-    # Context string
     context_parts = []
-    if entities.get("location"): context_parts.append(f"Location: {entities.get('location')}")
-    if entities.get("duration"): context_parts.append(f"Duration: {entities.get('duration')}")
-    if entities.get("budget"): context_parts.append(f"Budget: {entities.get('budget')}")
-    if entities.get("style"): context_parts.append(f"Travel Style: {entities.get('style')}")
-    
-    context_str = "\n".join(context_parts) if context_parts else "None detected."
-
+    for key, title in (
+        ("location", "Location"),
+        ("duration", "Duration"),
+        ("budget", "Budget"),
+        ("style", "Travel style"),
+    ):
+        if entities.get(key):
+            context_parts.append(f"{title}: {entities[key]}")
+    context = "\n".join(context_parts) if context_parts else "No structured entities detected."
     prompt = f"""
-{system_instruction}
+You are TourAI, a travel-planning assistant. Give helpful, clear, personalized
+travel guidance using Markdown and headings no higher than level 3.
 
-User intent classification: {intent}
-Extracted facts from user message:
-{context_str}
+Intent: {intent}
+Structured details extracted from the message:
+{context}
 
-User's exact message: "{raw_message}"
+User message: {raw_message}
 
-Based on the intent and extracted facts, provide a highly personalized, well-formatted response.
-If they are planning a trip with a location and duration, generate a day-by-day itinerary.
-Use Markdown formatting (bullet points, bold text for headings). DONT use any headers higher than H3 (###).
-Keep the tone helpful and professional but exciting.
+Do not claim current weather, prices, booking availability, or opening hours.
+If you give general recommendations, make clear that the user should verify
+time-sensitive details with current sources.
 """
 
     try:
-        response = model.generate_content(prompt)
-        return response.text
-    except Exception as e:
-        print(f"Gemini API Error: {e}")
-        error_msg = str(e)
-        if "429" in error_msg or "quota" in error_msg.lower() or "exhausted" in error_msg.lower():
-            loc = entities.get("location", "your destination")
-            dur = entities.get("duration", "a few days")
-            budget_str = f" fitting your {entities['budget']} budget" if entities.get("budget") else ""
-            
-            mock_resp = f"""*(Note: Live AI generation is currently unavailable due to API quota limits. Showing a simulated response for demonstration.)*
+        response = model.generate_content(
+            prompt,
+            # Bound the whole HTTP request to the route's timeout budget.
+            # The legacy SDK's default retry policy can otherwise outlive the
+            # browser request timeout during transient service failures.
+            request_options={"timeout": GENERATION_TIMEOUT_SECONDS, "retry": None},
+        )
+        text = getattr(response, "text", None)
+        if not isinstance(text, str) or not text.strip():
+            logger.warning("Gemini returned an empty response.")
+            return {
+                "text": _local_fallback(intent, entities, "empty_response"),
+                "generation": {"provider": "local", "mode": "fallback", "reason": "empty_response"},
+            }
+        return {
+            "text": text.strip(),
+            "generation": {"provider": "gemini", "mode": "live", "reason": None},
+        }
+    except Exception as error:
+        message = str(error).casefold()
+        if "429" in message or "quota" in message or "exhausted" in message:
+            reason = "quota_exceeded"
+        elif "401" in message or "403" in message or "api key" in message or "authentication" in message:
+            reason = "authentication_failed"
+        elif "deadline" in message or "timeout" in message or "timed out" in message:
+            reason = "provider_timeout"
+        else:
+            reason = "api_error"
+        # Never log exception messages: provider errors can contain request details.
+        logger.warning("Gemini generation failed (%s; %s).", reason, type(error).__name__)
+        return {
+            "text": _local_fallback(intent, entities, reason),
+            "generation": {"provider": "local", "mode": "fallback", "reason": reason},
+        }
 
-I'd love to help you plan that trip! Here is a wonderful itinerary for **{dur}** in **{loc}**{budget_str}:
 
-### Day 1: Arrival & Orientation
-* **Morning**: Arrive, check into your accommodation, and get settled. 
-* **Afternoon**: Take a walking tour of the local neighborhoods to get your bearings.
-* **Evening**: Enjoy a welcome dinner featuring traditional local cuisine.
+def generate_tour_response(intent, entities, raw_message):
+    """Backward-compatible text-only API for existing scripts."""
+    return generate_tour_response_result(intent, entities, raw_message)["text"]
 
-### Day 2: The Classics
-* **Morning**: Visit the most famous landmarks and historical sites.
-* **Afternoon**: Explore a prominent museum or cultural center.
-* **Evening**: Relax at a popular local café or lounge.
-
-### Day 3: Hidden Gems
-* **Morning**: Venture off the beaten path to a lesser-known but gorgeous area.
-* **Afternoon**: Enjoy some shopping at local artisan markets.
-* **Evening**: Scenic sunset viewing followed by a special farewell dinner.
-
-Let me know if you would like me to adjust any of these plans!"""
-            return mock_resp
-            
-        return f"Sorry, my AI engine is currently unavailable. Error: {str(e)[:200]}"
 
 if __name__ == "__main__":
-    test_entities = {"location": "Rome", "duration": "3 days", "budget": "1500 USD", "style": "cultural"}
-    print(generate_tour_response("plan_trip", test_entities, "Plan a 3 day cultural trip to Rome for 1500 USD."))
+    sample_entities = {"location": "Rome", "duration": "3 days", "budget": "1500 USD", "style": "cultural"}
+    print(generate_tour_response("plan_trip", sample_entities, "Plan a 3 day cultural trip to Rome for 1500 USD."))

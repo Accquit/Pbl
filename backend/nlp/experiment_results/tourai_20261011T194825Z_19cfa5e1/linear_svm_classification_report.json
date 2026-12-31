@@ -1,0 +1,81 @@
+{
+  "budget_query": {
+    "precision": 0.84,
+    "recall": 0.875,
+    "f1-score": 0.8571428571428571,
+    "support": 24.0
+  },
+  "destination_recommendation": {
+    "precision": 0.7647058823529411,
+    "recall": 0.8666666666666667,
+    "f1-score": 0.8125,
+    "support": 30.0
+  },
+  "explore_places": {
+    "precision": 0.7878787878787878,
+    "recall": 0.8666666666666667,
+    "f1-score": 0.8253968253968254,
+    "support": 30.0
+  },
+  "hotel_query": {
+    "precision": 0.875,
+    "recall": 0.875,
+    "f1-score": 0.875,
+    "support": 24.0
+  },
+  "modify_itinerary": {
+    "precision": 0.8181818181818182,
+    "recall": 0.6,
+    "f1-score": 0.6923076923076923,
+    "support": 30.0
+  },
+  "out_of_scope": {
+    "precision": 0.95,
+    "recall": 0.7916666666666666,
+    "f1-score": 0.8636363636363636,
+    "support": 24.0
+  },
+  "plan_trip": {
+    "precision": 0.8717948717948718,
+    "recall": 0.85,
+    "f1-score": 0.8607594936708861,
+    "support": 40.0
+  },
+  "restaurant_query": {
+    "precision": 0.96,
+    "recall": 1.0,
+    "f1-score": 0.9795918367346939,
+    "support": 24.0
+  },
+  "transport_query": {
+    "precision": 0.8571428571428571,
+    "recall": 1.0,
+    "f1-score": 0.9230769230769231,
+    "support": 24.0
+  },
+  "travel_information": {
+    "precision": 0.875,
+    "recall": 0.9333333333333333,
+    "f1-score": 0.9032258064516129,
+    "support": 30.0
+  },
+  "weather_query": {
+    "precision": 0.8888888888888888,
+    "recall": 0.8,
+    "f1-score": 0.8421052631578947,
+    "support": 20.0
+  },
+  "accuracy": 0.8566666666666667,
+  "macro avg": {
+    "precision": 0.8625993732945605,
+    "recall": 0.8598484848484849,
+    "f1-score": 0.8577039146887043,
+    "support": 300.0
+  },
+  "weighted avg": {
+    "precision": 0.8586466529113587,
+    "recall": 0.8566666666666667,
+    "f1-score": 0.8541271542295245,
+    "support": 300.0
+  }
+}

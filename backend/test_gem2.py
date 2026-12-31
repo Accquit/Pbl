@@ -1,5 +1,6 @@
 import os, google.generativeai as genai
-genai.configure(api_key="AIzaSyBBXqQPWkPbV09FD0LM-MtSibEL71LlwTE")
+from ai.gemini_config import configure_gemini
+configure_gemini()
 models = ['gemini-flash-latest', 'gemini-pro-latest', 'gemini-2.0-flash', 'gemini-1.5-flash', 'gemini-2.0-flash-lite']
 for mn in models:
     try:

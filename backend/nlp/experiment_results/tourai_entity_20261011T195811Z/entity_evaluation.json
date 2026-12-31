@@ -1,0 +1,172 @@
+{
+  "experiment_id": "tourai_entity_20261011T195811Z",
+  "fixture_count": 5,
+  "ground_truth_note": "Five manually specified, synthetic regression fixtures based on explicit travel examples. They are not an external annotated corpus and do not support generalization claims.",
+  "field_metrics": {
+    "destination": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positive": 4,
+      "false_positive": 0,
+      "false_negative": 0,
+      "fixture_support": 4
+    },
+    "duration": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positive": 3,
+      "false_positive": 0,
+      "false_negative": 0,
+      "fixture_support": 3
+    },
+    "budget": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 0,
+      "fixture_support": 2
+    },
+    "travel_style": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 0,
+      "fixture_support": 2
+    },
+    "transport_mode": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0,
+      "fixture_support": 1
+    },
+    "accommodation_type": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 0,
+      "fixture_support": 2
+    }
+  },
+  "cases": [
+    {
+      "text": "Plan a luxury honeymoon trip to Bali for six days under ₹80,000.",
+      "expected": {
+        "destination": "Bali",
+        "duration": {
+          "value": 6,
+          "unit": "days"
+        },
+        "budget": {
+          "amount": 80000,
+          "currency": "INR"
+        },
+        "travel_style": "luxury"
+      },
+      "predicted": {
+        "destination": "Bali",
+        "duration": {
+          "value": 6,
+          "unit": "days"
+        },
+        "budget": {
+          "amount": 80000,
+          "currency": "INR"
+        },
+        "travel_style": "luxury",
+        "transport_mode": null,
+        "accommodation_type": null
+      }
+    },
+    {
+      "text": "Jaipur jaana hai 3 din ke liye, budget 10k hai.",
+      "expected": {
+        "destination": "Jaipur",
+        "duration": {
+          "value": 3,
+          "unit": "days"
+        },
+        "budget": {
+          "amount": 10000,
+          "currency": null
+        }
+      },
+      "predicted": {
+        "destination": "Jaipur",
+        "duration": {
+          "value": 3,
+          "unit": "days"
+        },
+        "budget": {
+          "amount": 10000,
+          "currency": null
+        },
+        "travel_style": null,
+        "transport_mode": null,
+        "accommodation_type": null
+      }
+    },
+    {
+      "text": "Switch the bus to a train and reduce the hotel budget.",
+      "expected": {
+        "transport_mode": "train",
+        "accommodation_type": "hotel"
+      },
+      "predicted": {
+        "destination": null,
+        "duration": null,
+        "budget": null,
+        "travel_style": null,
+        "transport_mode": "train",
+        "accommodation_type": "hotel"
+      }
+    },
+    {
+      "text": "Which hotels in Dubai offer an airport shuttle?",
+      "expected": {
+        "destination": "Dubai",
+        "accommodation_type": "hotel"
+      },
+      "predicted": {
+        "destination": "Dubai",
+        "duration": null,
+        "budget": null,
+        "travel_style": null,
+        "transport_mode": null,
+        "accommodation_type": "hotel"
+      }
+    },
+    {
+      "text": "Plan a budget trip to Tokyo for 3 days.",
+      "expected": {
+        "destination": "Tokyo",
+        "duration": {
+          "value": 3,
+          "unit": "days"
+        },
+        "travel_style": "budget"
+      },
+      "predicted": {
+        "destination": "Tokyo",
+        "duration": {
+          "value": 3,
+          "unit": "days"
+        },
+        "budget": null,
+        "travel_style": "budget",
+        "transport_mode": null,
+        "accommodation_type": null
+      }
+    }
+  ]
+}

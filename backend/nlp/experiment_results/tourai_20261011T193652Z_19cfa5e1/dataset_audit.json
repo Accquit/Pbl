@@ -1,0 +1,26 @@
+{
+  "row_count": 1500,
+  "class_count": 11,
+  "class_counts": {
+    "budget_query": 120,
+    "destination_recommendation": 150,
+    "explore_places": 150,
+    "hotel_query": 120,
+    "modify_itinerary": 150,
+    "out_of_scope": 120,
+    "plan_trip": 200,
+    "restaurant_query": 120,
+    "transport_query": 120,
+    "travel_information": 150,
+    "weather_query": 100
+  },
+  "blank_text_count": 0,
+  "normalized_duplicate_rows": 1,
+  "normalized_duplicate_groups": 1,
+  "cross_label_duplicate_groups": 0,
+  "cross_label_duplicate_examples": [],
+  "near_duplicate_threshold": 0.9,
+  "near_duplicate_pair_count": 0,
+  "near_duplicate_examples": [],
+  "near_duplicate_method": "Pairwise normalized-token Jaccard and SequenceMatcher ratios; both must be >= 0.90. This is a review aid, not an annotation decision."
+}

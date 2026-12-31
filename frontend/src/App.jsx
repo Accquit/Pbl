@@ -1,14 +1,13 @@
 import React, { useState } from 'react';
-import axios from 'axios';
 import ChatInterface from './components/ChatInterface';
-import NLPMetaData from './components/NLPMetaData';
-import { Brain } from 'lucide-react';
+import { chatErrorMessage, postChatMessage } from './api';
+
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:5000').replace(/\/+$/, '');
 
 function App() {
   const [messages, setMessages] = useState([
     { role: 'assistant', content: 'Hey! I\'m **TourAI** — your smart travel assistant. Tell me where you\'d like to go, and I\'ll plan the perfect trip for you. 🌍' }
   ]);
-  const [nlpData, setNlpData] = useState(null);
   const [isLoading, setIsLoading] = useState(false);
 
   const handleSendMessage = async (rawMessage) => {
@@ -16,15 +15,18 @@ function App() {
     setIsLoading(true);
 
     try {
-      const response = await axios.post('http://localhost:5000/api/chat', { message: rawMessage });
-      const { response: aiText, intent, entities, confidence } = response.data;
-      setNlpData({ intent, entities, confidence });
-      setMessages((prev) => [...prev, { role: 'assistant', content: aiText }]);
-    } catch (err) {
-      console.error('Backend error:', err);
+      const result = await postChatMessage(rawMessage, { baseURL: API_BASE_URL });
       setMessages((prev) => [...prev, {
         role: 'assistant',
-        content: '⚠️ **Cannot connect to the backend.** Please start the Flask server:\n\n```\ncd backend\n.\\venv2\\Scripts\\python.exe app.py\n```'
+        content: result.response,
+        generation: result.generation,
+      }]);
+    } catch (err) {
+      console.error('Backend error:', err);
+      const message = chatErrorMessage(err, API_BASE_URL);
+      setMessages((prev) => [...prev, {
+        role: 'assistant',
+        content: `⚠️ **Request failed.** ${message}`,
       }]);
     } finally {
       setIsLoading(false);

@@ -105,6 +105,21 @@ const ChatInterface = ({ messages, isLoading, onSendMessage }) => {
                             lineHeight: '1.65',
                             backdropFilter: 'blur(8px)',
                         }}>
+                            {msg.role === 'assistant' && msg.generation?.mode && (
+                                <div style={{
+                                    fontSize: '10px',
+                                    color: msg.generation.mode === 'live' ? '#4ade80' : '#fbbf24',
+                                    letterSpacing: '0.04em',
+                                    marginBottom: 8,
+                                    fontWeight: 700,
+                                }}>
+                                    {msg.generation.mode === 'live'
+                                        ? 'LIVE GEMINI RESPONSE'
+                                        : msg.generation.mode === 'fallback'
+                                            ? 'LOCAL FALLBACK'
+                                            : 'CLARIFICATION'}
+                                </div>
+                            )}
                             {msg.role === 'user' ? (
                                 <p style={{ margin: 0, fontWeight: 500 }}>{msg.content}</p>
                             ) : (
@@ -205,7 +220,7 @@ const ChatInterface = ({ messages, isLoading, onSendMessage }) => {
                         <Send size={18} color={input.trim() && !isLoading ? '#fff' : '#555'} />
                     </button>
                 </form>
-                <p style={{ textAlign: 'center', fontSize: '10px', color: '#333', marginTop: 10, letterSpacing: '0.1em' }}>POWERED BY NLP + GEMINI AI</p>
+                <p style={{ textAlign: 'center', fontSize: '10px', color: '#333', marginTop: 10, letterSpacing: '0.1em' }}>NLP + OPTIONAL GEMINI RESPONSES</p>
             </div>
 
         </div>

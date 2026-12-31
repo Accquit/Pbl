@@ -1,0 +1,1201 @@
+﻿dataset_row_id,training_row_id,fold,text,current_label,oof_predicted_label,oof_decision_score,runner_up_label,runner_up_decision_score
+734,0,5,Protein powder lena sahi rahega kya?,out_of_scope,transport_query,-0.19062249292287392,out_of_scope,-0.6783602152886488
+206,1,5,Pet-friendly trip,destination_recommendation,plan_trip,-0.0019396522034681452,hotel_query,-0.5795358813101227
+922,2,5,I want a road trip plan through Spiti Valley with adventure activities.,plan_trip,plan_trip,0.9967685077804684,modify_itinerary,-0.5875552736619376
+199,3,4,What's a good destination for a winter vacation?,destination_recommendation,destination_recommendation,0.6575155564182702,plan_trip,-0.6791260136173489
+139,4,4,Help me pick a destination for my next vacation.,destination_recommendation,destination_recommendation,1.092474599420348,plan_trip,-0.5029362548640803
+874,5,1,Mere parents ke liye senior-friendly Varanasi pilgrimage plan karo.,plan_trip,plan_trip,0.6198236118626993,explore_places,-0.7881085447447886
+701,6,5,What's the difference between RAM and SSD?,out_of_scope,out_of_scope,-0.296388648276036,destination_recommendation,-0.8271983818877271
+581,7,5,chnge my hotel in bali to cheap one,modify_itinerary,hotel_query,0.34157374689663556,modify_itinerary,-0.42366028834304187
+891,8,1,Budget Bali plan,plan_trip,plan_trip,0.6140827936434855,modify_itinerary,-0.44983869187489056
+1467,9,5,I would like to know the average temperature in Singapore throughout the year.,weather_query,weather_query,-0.01689050730860875,travel_information,-0.4578296818771701
+1422,10,4,Does it snow in Manali during January?,weather_query,weather_query,0.4507264092655422,travel_information,-0.609759068009452
+1417,11,1,"Need snow for skiing, is Switzerland good now?",weather_query,weather_query,0.2228584585216279,plan_trip,-0.7901971524953979
+125,12,3,I would appreciate suggestions for a spiritual destination in India.,destination_recommendation,destination_recommendation,1.068526688537253,explore_places,-0.5527885324126831
+692,13,4,I'm thinking about buying a new laptop.,out_of_scope,out_of_scope,-0.019647280394956,travel_information,-0.71601173230281
+1481,14,5,Does Jaipur cool down after sunset in summer?,weather_query,weather_query,-0.15460204309413483,explore_places,-0.5970770004696464
+38,15,5,Total trip cost,budget_query,budget_query,1.2661407406158616,plan_trip,-0.7998814035215915
+821,16,5,I wanna plan a cheap trip to Manali for three days.,plan_trip,plan_trip,0.8626926089682267,modify_itinerary,-0.47827785826507807
+698,17,5,I accidentally deleted an important file.,out_of_scope,travel_information,-0.2421146567509066,out_of_scope,-0.6985114760027037
+1148,18,3,Looking for airport transfer options in Dubai.,transport_query,transport_query,0.4940899555313848,restaurant_query,-0.7474544836461413
+22,19,2,What's the average daily budget for Tokyo?,budget_query,budget_query,0.8940686770030376,weather_query,-0.8854601896084215
+1232,20,5,"Mumbai se Pune bus ya train, kya better rahega?",transport_query,transport_query,0.4381123309642849,out_of_scope,-0.6771129878426634
+634,21,4,Dubai wale itinerary me luxury hotel ki jagah serviced apartment kar do.,modify_itinerary,modify_itinerary,0.552150746809803,hotel_query,0.31063467855594484
+98,22,4,Can I complete a Rishikesh trip within ₹10000?,budget_query,budget_query,0.034599163192265636,modify_itinerary,-0.7090676131799898
+7,23,4,Please tell me the approximate travel insurance cost for Europe.,budget_query,budget_query,0.966011113728595,modify_itinerary,-0.839562612509144
+1394,24,2,Paris ki culture kis cheez ke liye famous hai?,travel_information,travel_information,0.8233127318592093,destination_recommendation,-0.9251749266289581
+1280,25,3,About Goa,travel_information,travel_information,-0.2643615208832143,hotel_query,-0.5155007039852924
+1061,26,4,Jaipur me vegetarian restaurant suggest karo.,restaurant_query,restaurant_query,0.8971058589851068,explore_places,-0.6885785942780149
+1160,27,5,Flight to Dubai,transport_query,modify_itinerary,-0.24135627709048868,transport_query,-0.4070196693903783
+523,28,2,Dubai me luxury hotel suggest karo.,hotel_query,hotel_query,0.1832478180858057,modify_itinerary,-0.6564228401616644
+439,29,3,Find me a homestay in Kerala.,hotel_query,hotel_query,0.19766860827875743,travel_information,-0.5887598575552003
+962,30,2,Create a budget-friendly itinerary for a 3-day trip to Pondicherry.,plan_trip,plan_trip,0.7568690614536465,modify_itinerary,-0.23070695472986402
+1114,31,1,Kerala me seafood restaurant chahiye.,restaurant_query,restaurant_query,0.9506309423132777,hotel_query,-0.8348863063916493
+64,32,4,Can you give me an estimate for a luxury trip to Dubai?,budget_query,budget_query,0.311511033104657,plan_trip,-0.26266272131810653
+1374,33,1,Language in Paris,travel_information,travel_information,0.18994026066676883,explore_places,-0.6480247199327964
+726,34,2,best movi this year,out_of_scope,out_of_scope,-0.11199924951315571,weather_query,-0.6061018297264267
+637,35,1,Singapore trip me Universal Studios ke liye full day reserve kar do.,modify_itinerary,modify_itinerary,0.15912963584027484,budget_query,-0.45931666766262713
+277,36,5,Please recommend notable museums and galleries in Paris.,explore_places,explore_places,0.08702977004870815,destination_recommendation,-0.7422368280971523
+1297,37,5,japan visa needed?,travel_information,travel_information,0.25644308541348004,budget_query,-0.15333254821933817
+1453,38,5,Manali me snowfall kab hoti hai?,weather_query,weather_query,0.2516650991928786,travel_information,-0.35278667442474765
+1290,39,4,tell me abt jaipur,travel_information,weather_query,-0.2503343990838397,transport_query,-0.4047313735395871
+324,40,5,Rishikesh me peaceful jagah recommend karo.,explore_places,destination_recommendation,-0.19795556003918735,explore_places,-0.4124058040693046
+228,41,1,Luxury international vacation ke liye koi destination suggest karo.,destination_recommendation,destination_recommendation,1.5108378716572881,hotel_query,-0.9121730478894994
+865,42,5,"Family ke saath Udaipur jana hai, ek achha itinerary bana do.",plan_trip,plan_trip,0.49406131874893133,destination_recommendation,-0.8289880398607331
+159,43,5,Visa-free country,destination_recommendation,destination_recommendation,0.2224749545453547,budget_query,-0.7948815839453601
+1101,44,1,Which restaurant in Singapore serves good vegetarian food?,restaurant_query,restaurant_query,1.199555264946365,budget_query,-0.9429161565887154
+671,45,4,Skip shopping in Dubai,modify_itinerary,explore_places,-0.19998153602293456,travel_information,-0.5236290497058276
+1221,46,3,Is there a direct bus from Rishikesh to Dehradun airport?,transport_query,transport_query,1.1371908061487384,modify_itinerary,-0.877749923086993
+1088,47,2,Luxury dining,restaurant_query,restaurant_query,-0.03890744567253368,budget_query,-0.7823684779096147
+1414,48,5,Trying to figure out if I need a jacket for London.,weather_query,out_of_scope,-0.5232011011182642,weather_query,-0.5859882891513647
+33,49,2,Travel insurance,budget_query,budget_query,-0.004254926219376953,destination_recommendation,-0.584493902514487
+776,50,5,What's the easiest way to learn calculus?,out_of_scope,transport_query,0.10994729038732931,out_of_scope,-0.6573917417980593
+724,51,4,recpie for choco cake,out_of_scope,out_of_scope,-0.6050785340700724,travel_information,-0.7796941300639626
+909,52,2,manali frnds ke sath 3 din ka plan,plan_trip,plan_trip,1.1459317440042516,weather_query,-0.8444085621328049
+77,53,5,Backpacker budget,budget_query,budget_query,0.9444421116342052,modify_itinerary,-0.5784507095346494
+437,54,4,Need a family hotel in Dubai.,hotel_query,hotel_query,0.13698090941622376,modify_itinerary,-0.35972551566549454
+248,55,1,City break,destination_recommendation,travel_information,-0.2584605080635404,hotel_query,-0.45803423615362204
+872,56,4,Goa road trip ka complete plan bana do Delhi se.,plan_trip,plan_trip,1.180460468206079,transport_query,-0.181646787090884
+420,57,4,I am looking for a budget hotel in Jaipur under ₹2000 per night.,hotel_query,hotel_query,0.46127437222029566,modify_itinerary,-0.7260466023573079
+510,58,3,Is there a hotel in Jaipur with free parking?,hotel_query,hotel_query,0.6807754089513968,transport_query,-0.8222461309942747
+1188,59,3,Mumbai airport se city ke liye cab options chahiye.,transport_query,transport_query,0.7427897240339393,destination_recommendation,-0.6116863727263372
+390,60,4,Hill viewpoints in Ooty,explore_places,explore_places,-0.3121809050873314,destination_recommendation,-0.4846751753057319
+682,61,4,bali itenary me spa add kro,modify_itinerary,modify_itinerary,0.13219209248648411,travel_information,-0.7852670449723943
+1028,62,2,Looking for cheap eats in Bangkok.,restaurant_query,explore_places,-0.47111196266620603,transport_query,-0.5736004453630161
+645,63,5,Singapore plan me Sentosa ke liye ek extra din add kar do.,modify_itinerary,modify_itinerary,0.743567045520329,plan_trip,-0.43033047585275097
+55,64,2,Singapore jane ka overall budget estimate chahiye.,budget_query,budget_query,0.4574383706768764,plan_trip,-0.6499660678392614
+423,65,3,Kindly suggest a family-friendly hotel in Kerala with breakfast included.,hotel_query,hotel_query,-0.01227992627383001,modify_itinerary,-0.5574033376067
+370,66,1,Goa me less crowded beaches kaun si hain?,explore_places,explore_places,0.1318885192854281,travel_information,-0.5160655736828192
+246,67,4,Weekend with friends,destination_recommendation,plan_trip,-0.024501448751345745,destination_recommendation,-0.5503941663480447
+718,68,3,Cricket score,out_of_scope,out_of_scope,-0.014258809733110223,travel_information,-0.8456628347154208
+91,69,3,How much money should I budget for a backpacking trip to Vietnam?,budget_query,budget_query,0.07243541289563782,plan_trip,-0.11769885573727323
+828,70,3,I want a luxury Dubai vacation plan for five days.,plan_trip,plan_trip,1.0473243832017984,modify_itinerary,-0.8470823530877397
+448,71,5,Are there any serviced apartments in London?,hotel_query,hotel_query,-0.0905850205740516,weather_query,-0.6580887339298257
+655,72,2,Backpacking itinerary ko thoda aur budget-friendly bana do.,modify_itinerary,plan_trip,0.14676032683460705,modify_itinerary,-0.1564427355128426
+470,73,4,Goa me budget hotel suggest karo.,hotel_query,hotel_query,0.43570743932161227,modify_itinerary,-0.6892436235887565
+1004,74,3,agrra weekend plan btao,plan_trip,plan_trip,0.8458673586065021,modify_itinerary,-0.617817769330216
+968,75,3,Please prepare a 2-day trip plan for Agra with train travel.,plan_trip,plan_trip,0.8096277498938503,modify_itinerary,-0.5137933267549935
+1031,76,4,Where can I find authentic street food in Mumbai?,restaurant_query,restaurant_query,0.4232534455797655,transport_query,-0.7519062335354705
+584,77,4,swich flight to train pls,modify_itinerary,transport_query,0.02331683812830998,modify_itinerary,-0.21298861602703845
+496,78,1,Airbnb for family,hotel_query,hotel_query,0.27535170799681696,plan_trip,-0.43600659468924363
+1192,79,5,Is there an overnight train from Bangalore to Hyderabad?,transport_query,transport_query,0.18715410228765728,restaurant_query,-0.45327868904279367
+985,80,3,Nepal trekking trip organize karne me help karo.,plan_trip,plan_trip,0.0039418304369090995,out_of_scope,-0.552869157102993
+1494,81,1,Manali me trekking ke liye best weather kab milta hai?,weather_query,weather_query,0.40094046222966273,plan_trip,-0.7301869322041361
+1291,82,2,wht is goa famus for,travel_information,travel_information,0.3290707210141819,explore_places,-0.4057461428616816
+1048,83,3,Fine dining,restaurant_query,restaurant_query,0.10147682086633969,out_of_scope,-0.7270665407739195
+1309,84,4,Bali itna popular destination kyun hai?,travel_information,travel_information,0.27036902107253646,destination_recommendation,-0.15732727894738407
+897,85,2,Dubai luxury vacation,plan_trip,budget_query,-0.3219510245733569,destination_recommendation,-0.4945341362753656
+28,86,5,How much should I set aside for activities in Ladakh?,budget_query,budget_query,-0.5408312829869402,weather_query,-0.6918826843208514
+151,87,4,Mountain getaway,destination_recommendation,hotel_query,-0.44224355476350563,destination_recommendation,-0.4575593011218172
+837,88,5,Can you plan a pet-friendly holiday in Coorg?,plan_trip,plan_trip,0.5453754778733293,destination_recommendation,-0.5183910757524337
+1302,89,5,Kerala ki culture kis cheez ke liye jani jati hai?,travel_information,travel_information,0.3018070935365169,out_of_scope,-0.7748746453812738
+554,90,5,Can we change my Dubai hotel to something cheaper?,modify_itinerary,hotel_query,-0.008784327469932629,modify_itinerary,-0.04906416134127578
+1113,91,5,Delhi me budget cafe suggest karo.,restaurant_query,restaurant_query,0.6753741050360406,transport_query,-0.6599537978874719
+341,92,3,Which attractions should I not miss in Singapore?,explore_places,explore_places,0.48587368047819657,transport_query,-0.7936217705754958
+599,93,3,Switzerland plan me ek scenic village aur include kar do.,modify_itinerary,modify_itinerary,0.6854197214837594,plan_trip,-0.20128596930028075
+589,94,1,rmv one destination frm my europe trip,modify_itinerary,destination_recommendation,0.2513629810521155,modify_itinerary,-0.5521486196375347
+896,95,4,Tokyo in winter,plan_trip,weather_query,-0.044366714049748124,destination_recommendation,-0.7054482211439598
+1008,96,1,kolkata durga puja trip plss,plan_trip,plan_trip,0.5959058407809671,out_of_scope,-0.9036650962598543
+1490,97,1,dubai wether december,weather_query,weather_query,0.39275934219707687,travel_information,-0.8166019802867782
+881,98,1,"Mujhe Bali jana hai, itinerary banaoge?",plan_trip,plan_trip,-0.18956071040747025,modify_itinerary,-0.41331044708573855
+354,99,3,Adventure places in Ladakh,explore_places,explore_places,0.9106856840976841,plan_trip,-0.42435277483021355
+1080,100,3,Budget restaurant,restaurant_query,restaurant_query,1.4136472271741491,budget_query,0.06194556321188571
+1183,101,1,Delhi se Dubai ki direct flight chahiye.,transport_query,transport_query,0.2988897612204524,modify_itinerary,-0.6150294080765256
+833,102,4,Could you help me plan a family trip to Tokyo for 10 days?,plan_trip,plan_trip,1.4984957494749473,modify_itinerary,-0.7309046893340483
+169,103,2,winter trip sugestions,destination_recommendation,plan_trip,0.5127095588323555,destination_recommendation,-0.3392918290588829
+1406,104,5,Please advise what kind of clothing is suitable for Tokyo in autumn.,weather_query,travel_information,-0.3933942784574501,weather_query,-0.7044962511038428
+1288,105,1,Paris overview,travel_information,travel_information,-0.1021766917643171,explore_places,-0.6198453076843417
+268,106,4,Nature photography ke liye best destination recommend karo.,destination_recommendation,destination_recommendation,1.0927092859417882,explore_places,-0.5073642914167977
+31,107,4,Daily expenses,budget_query,budget_query,0.9484824106783462,out_of_scope,-0.8275403292618875
+483,108,4,Which Airbnb in Bali is good for couples?,hotel_query,hotel_query,0.0970984880024851,restaurant_query,-0.5461180663973403
+247,109,2,Couple vacation,destination_recommendation,budget_query,-0.0944905424372865,plan_trip,-0.16528389136474642
+491,110,3,Luxury honeymoon resort,hotel_query,hotel_query,0.07674706512630336,destination_recommendation,-0.11575865580816957
+1073,111,1,Which cafe in Paris is good for coffee?,restaurant_query,restaurant_query,0.9177226969523926,weather_query,-0.7957924927140515
+226,112,3,Monsoon me greenery enjoy karne ke liye best destination batao.,destination_recommendation,destination_recommendation,0.6279894896336176,weather_query,-0.698266479714786
+1320,113,4,Can you tell me what makes Kerala culturally unique?,travel_information,travel_information,0.5416897933291664,weather_query,-0.6080343204437215
+477,114,5,Tokyo me solo traveler ke liye hostel chahiye.,hotel_query,hotel_query,0.09550960091934468,destination_recommendation,-0.6089504577324398
+401,115,1,paris ke hidden spots dikhao,explore_places,explore_places,1.3023907890374211,weather_query,-0.9143029166319853
+0,116,5,I would like to know the estimated budget for a 5-day trip to Goa.,budget_query,plan_trip,-0.14860981255642147,budget_query,-0.3541106362847075
+5,117,1,Please estimate the cost of a luxury vacation in Switzerland.,budget_query,budget_query,1.1703464904355,plan_trip,-0.8764922667238338
+757,118,1,Investment tips,out_of_scope,out_of_scope,-0.30015484761044625,travel_information,-0.7994928137862286
+1451,119,4,london climate now,weather_query,weather_query,0.04407553020738186,explore_places,-0.7758728686626305
+1049,120,4,Local cuisine,restaurant_query,restaurant_query,-0.4777225409574813,travel_information,-0.6178162599578503
+812,121,2,Kindly help me plan a 7-day honeymoon in Kerala with luxury accommodation.,plan_trip,plan_trip,0.5989041815623614,modify_itinerary,-0.66268804847221
+1483,122,1,Goa in July,weather_query,travel_information,-0.39392333514111133,weather_query,-0.5440262643099443
+871,123,3,Bali backpacking trip low budget me organize karna hai.,plan_trip,plan_trip,0.03784069384755373,budget_query,-0.009057141931744561
+135,124,1,Recommend a destination with amazing nature.,destination_recommendation,destination_recommendation,1.2459229297914578,hotel_query,-0.652280731904614
+1334,125,1,Currency in Japan,travel_information,travel_information,1.1975626165814508,budget_query,-0.9467471130486501
+723,126,1,my hed hurts alot,out_of_scope,out_of_scope,-0.617986635519518,travel_information,-0.7787686635556196
+844,127,1,Tokyo trip next winter,plan_trip,budget_query,-0.12419255983721211,plan_trip,-0.21660805388426407
+722,128,4,best geming mouse,out_of_scope,destination_recommendation,-0.5305663306561508,explore_places,-0.5669718213839454
+612,129,2,Switch to a flight,modify_itinerary,modify_itinerary,0.21275963187576252,transport_query,-0.4510310694952525
+1269,130,5,What's New York best known for?,travel_information,travel_information,-0.3018423769370018,explore_places,-0.3279373860132102
+1093,131,4,Kindly suggest a family-friendly seafood restaurant in Kochi.,restaurant_query,restaurant_query,0.6595347754103348,hotel_query,-0.7288714329621454
+237,132,3,I'm searching for a destination that's great during festival season.,destination_recommendation,destination_recommendation,0.7141857254393205,weather_query,-0.619184983673506
+284,133,2,Need some awesome places to explore in Mysore.,explore_places,explore_places,1.1244503567121296,travel_information,-0.9309092373371352
+1433,134,4,Dubai temperature,weather_query,weather_query,0.05584030383204086,travel_information,-0.6332349428256733
+875,135,5,Switzerland honeymoon trip train travel ke saath plan karna hai.,plan_trip,plan_trip,0.638934980989486,modify_itinerary,-0.7369834921343517
+814,136,5,Please prepare a 3-day business trip schedule for Mumbai including convenient transport.,plan_trip,plan_trip,-0.1501963779294666,modify_itinerary,-0.34243328509300724
+89,137,5,Wondering how expensive Bali is for two people.,budget_query,travel_information,-0.2592660361530067,budget_query,-0.3451565213398643
+1054,138,4,late nite food mumbai,restaurant_query,restaurant_query,-0.002345740235302096,transport_query,-0.5364738945574952
+1179,139,5,roadtrip delhi rishikesh distnce,transport_query,plan_trip,-0.39303836561793987,transport_query,-0.49888789237851416
+805,140,2,Mujhe data structures samajhne hain.,out_of_scope,out_of_scope,-0.3124712088352836,explore_places,-0.40828639416127993
+308,141,2,Nature spots in Kerala,explore_places,explore_places,0.19998870570662897,destination_recommendation,-0.7337847255748497
+78,142,5,Family travel cost,budget_query,budget_query,1.1630854780830306,destination_recommendation,-0.6692021800152164
+1282,143,4,Tokyo facts,travel_information,travel_information,0.24106885839410253,restaurant_query,-0.7476311039919449
+292,144,2,Which temples are worth visiting in Madurai?,explore_places,explore_places,0.45299180170616493,out_of_scope,-0.850880000840077
+441,145,5,Are there any budget hotels in Udaipur under ₹1000 per night?,hotel_query,hotel_query,0.07292617489834807,budget_query,-0.6792705254514161
+796,146,1,which gpu gud for gaming,out_of_scope,out_of_scope,0.11138942301250188,hotel_query,-0.7384580068292581
+75,147,4,Luxury budget,budget_query,budget_query,0.14284279616916395,modify_itinerary,-0.5968256371069958
+130,148,3,Where should I go if I just want beaches and chill vibes?,destination_recommendation,explore_places,-0.3038901232871061,plan_trip,-0.6878792651611074
+1041,149,1,Cafe in Tokyo,restaurant_query,restaurant_query,1.3739573754468495,budget_query,-0.8189034153815128
+1105,150,5,Are there any late-night cafes in Delhi?,restaurant_query,restaurant_query,0.7193817470057454,transport_query,-0.572417677404617
+429,151,2,Kindly recommend a mountain lodge in Ladakh.,hotel_query,hotel_query,0.1581319964415806,explore_places,-0.6506818834062278
+925,152,1,Can you plan a monsoon escape to Meghalaya for a week?,plan_trip,plan_trip,0.7715074651109158,weather_query,-0.4879847006895862
+1212,153,1,I would like to know if there are direct flights from Chennai to Bangkok.,transport_query,transport_query,0.12185881238396745,weather_query,-0.47540135435441844
+1168,154,5,Train schedule,transport_query,transport_query,0.010066543171538211,modify_itinerary,-0.1453507593461122
+50,155,4,Goa trip ke liye kitna budget rakhna chahiye?,budget_query,budget_query,0.14172964998754056,destination_recommendation,-0.5086962821014103
+1240,156,1,cheep flite to singapore,transport_query,budget_query,-0.45713225307551447,travel_information,-0.588485697749208
+1213,157,3,Kindly suggest the best transport from Zurich to Interlaken.,transport_query,transport_query,-0.3977494392897958,explore_places,-0.48254623842700306
+656,158,4,Business trip me evening meetings hata do.,modify_itinerary,plan_trip,-0.21715004970039997,modify_itinerary,-0.507490780772795
+981,159,3,Thailand backpacking trip ka budget itinerary chahiye.,plan_trip,plan_trip,0.38503774068288144,budget_query,0.10465818716283914
+859,160,2,udaipur 2 day trip plan pls,plan_trip,plan_trip,1.0562104466212094,modify_itinerary,-0.41901567285552155
+1431,161,1,Manali snowfall,weather_query,weather_query,0.021942350495243956,travel_information,-0.7939070777270345
+488,162,2,Can you suggest a hotel near the city center in Dubai?,hotel_query,hotel_query,0.8570224577444996,modify_itinerary,-0.747929749999309
+506,163,4,I want a serviced apartment in New York for a short stay.,hotel_query,hotel_query,0.4271163368870019,explore_places,-0.5760710815409295
+81,164,5,Please provide a rough budget for a couple visiting Kyoto for one week.,budget_query,budget_query,-0.09683568734163495,plan_trip,-0.3543950779051489
+1244,165,1,goa scooty rent price,transport_query,transport_query,0.24509944804620387,travel_information,-0.46480706373220027
+1038,166,2,Which cafes in Manali are popular with travelers?,restaurant_query,restaurant_query,-0.145492069721879,travel_information,-0.506658719156863
+455,167,5,Heritage hotel,hotel_query,hotel_query,0.7860796245666419,modify_itinerary,-0.6733282684899017
+1030,168,1,Can you recommend a vegetarian restaurant in Delhi?,restaurant_query,restaurant_query,1.0834557946575183,transport_query,-0.5701247220348958
+1206,169,1,Flight duration,transport_query,modify_itinerary,-0.07087064203631732,transport_query,-0.5481189543735325
+262,170,1,"Beach se zyada mountains pasand hain, kya suggest karoge?",destination_recommendation,destination_recommendation,-0.2936725326337848,explore_places,-0.5608262321536623
+756,171,1,Recipe ideas,out_of_scope,destination_recommendation,0.0631300826542246,out_of_scope,-0.7536215531266168
+59,172,4,Dubai visa aur insurance ka cost kya hoga?,budget_query,budget_query,0.9882608546583443,explore_places,-0.6841047380594871
+1155,173,4,Which transport option is best for senior citizens between Agra and Jaipur?,transport_query,transport_query,0.1239009027437954,modify_itinerary,-0.47571661594003584
+639,174,4,Mere existing itinerary me wheelchair accessible transport arrange kar do.,modify_itinerary,modify_itinerary,-0.14456261372297097,plan_trip,-0.3910703865524788
+1064,175,1,Manali me cozy cafe recommend karo.,restaurant_query,restaurant_query,0.5123593137939109,explore_places,-0.6463452642561175
+795,176,2,exam stres help,out_of_scope,out_of_scope,0.22585232277921974,plan_trip,-0.2693510771175509
+153,177,1,Luxury honeymoon,destination_recommendation,plan_trip,-0.17698850855856896,hotel_query,-0.47236086678499956
+647,178,1,Rishikesh trip me rafting hata ke camping add kar do.,modify_itinerary,modify_itinerary,1.4425609759801765,explore_places,-0.727269709915776
+361,179,3,goa me aur kya dekh skta hu,explore_places,explore_places,-0.08110416199974801,travel_information,-0.6252498057426517
+1357,180,2,Tell me about the traditions people follow in Kerala.,travel_information,travel_information,1.0281781405894685,budget_query,-0.688765768172053
+1484,181,5,Tokyo weather today,weather_query,weather_query,0.7620919971222959,restaurant_query,-0.8238445453163351
+895,182,1,Rishikesh rafting trip,plan_trip,modify_itinerary,-0.34422079844431785,plan_trip,-0.419572612730397
+842,183,5,Family vacation to Kerala for 5 days,plan_trip,budget_query,-0.21677267531793265,plan_trip,-0.3237349734126663
+967,184,1,I want an itinerary for a monsoon getaway to Mahabaleshwar.,plan_trip,plan_trip,0.0459438195407208,destination_recommendation,-0.4029311072964945
+138,185,3,Suggest a place where I can actually relax.,destination_recommendation,destination_recommendation,0.5235746137717956,restaurant_query,-0.39921069433570067
+300,186,2,Hidden gems in Goa,explore_places,explore_places,0.527437233499547,travel_information,-0.783459468103156
+1478,187,1,Will I need sunscreen in Dubai during winter?,weather_query,weather_query,-0.30137946701336504,plan_trip,-0.5031244179306169
+877,188,3,Amritsar weekend trip family ke liye plan kar do.,plan_trip,plan_trip,0.39074216105026005,destination_recommendation,-0.5389797811259546
+999,189,5,Mussoorie couple weekend,plan_trip,plan_trip,0.04301444775652552,destination_recommendation,-0.4458313833535454
+266,190,3,Road trip ke liye sabse achha destination kaunsa hoga?,destination_recommendation,destination_recommendation,0.06723343476985588,plan_trip,-0.6297804582688569
+1377,191,2,Safety in Bali,travel_information,travel_information,0.11242417201518629,plan_trip,-0.7852087812957763
+856,192,5,can u plan singapor holiday cheap,plan_trip,plan_trip,0.7311659393767325,destination_recommendation,-0.6133114280008923
+1133,193,3,Kindly compare flights and trains for traveling from Delhi to Varanasi.,transport_query,transport_query,0.10431771981103244,travel_information,-0.7283409906196975
+1131,194,3,Please suggest the most economical transport option from Mumbai to Goa.,transport_query,transport_query,0.8591678855911936,restaurant_query,-0.8450975523420571
+613,195,2,Replace luxury hotel,modify_itinerary,modify_itinerary,0.5027766201054298,hotel_query,-0.30407273925956413
+1276,196,1,Do I need a visa to visit Japan?,travel_information,travel_information,-0.1399746111932456,budget_query,-0.3866402493958307
+869,197,3,Dubai ke liye 3 din ka luxury travel plan bana do.,plan_trip,plan_trip,0.8722228706288652,modify_itinerary,-0.5964053397495914
+650,198,4,Goa wale plan me nightlife thodi kam kar do.,modify_itinerary,modify_itinerary,-0.23843464466968245,plan_trip,-0.38437352680949927
+923,199,2,Let's plan a winter holiday in Auli with skiing included.,plan_trip,plan_trip,0.9385018781095947,weather_query,-0.6567116232133929
+658,200,2,Honeymoon plan me private dinner add kar do.,modify_itinerary,modify_itinerary,0.8479030497052229,plan_trip,-0.23197362994200088
+548,201,2,I would like to extend my Switzerland vacation by two days.,modify_itinerary,plan_trip,-0.27212912399403,budget_query,-0.32516789707177784
+771,202,2,AI aur machine learning me kya difference hai?,out_of_scope,out_of_scope,-0.2131532977341527,explore_places,-0.5711031384213536
+845,203,3,Road trip to Udaipur,plan_trip,plan_trip,0.07206213987451071,modify_itinerary,-0.5151231674852781
+1339,204,3,Hampi significance,travel_information,travel_information,-0.07769252465188581,plan_trip,-0.6515301115927148
+1050,205,5,best resturant in goa,restaurant_query,restaurant_query,-0.16291589833797104,travel_information,-0.711287398804218
+707,206,1,Should I invest in index funds?,out_of_scope,out_of_scope,0.0009640409403212091,modify_itinerary,-0.8354778177289811
+1376,207,2,Thailand currency,travel_information,travel_information,0.3936932978194123,plan_trip,-0.6751850161485349
+1267,208,3,I'm curious about Rishikesh.,travel_information,weather_query,-0.3188824607268528,explore_places,-0.6775067564683019
+128,209,1,Kindly suggest a visa-free international destination for Indian travelers.,destination_recommendation,destination_recommendation,0.8288942665554119,travel_information,-0.536573215538266
+590,210,2,Meri Goa trip me North Goa ki jagah South Goa rakh do.,modify_itinerary,modify_itinerary,-0.10919726927401008,travel_information,-0.3345823144635255
+1455,211,2,Jaipur me garmi kitni padti hai?,weather_query,weather_query,-0.27293141523621056,transport_query,-0.48298171729141715
+936,212,2,Can you prepare a family trip to Hong Kong during the holidays?,plan_trip,plan_trip,-0.07862154733037585,destination_recommendation,-0.6283024067583454
+585,213,5,pls add udaipur in my rajsthan plan,modify_itinerary,modify_itinerary,0.3802211356392474,plan_trip,0.05288981930094305
+178,214,4,Long weekend ke liye koi nearby destination recommend karo.,destination_recommendation,destination_recommendation,0.7168492641149753,plan_trip,-0.7676252084195903
+996,215,2,Kolkata Durga Puja trip,plan_trip,plan_trip,0.406026757943298,budget_query,-0.8584885037615815
+1157,216,2,What's the distance between Manali and Leh by road?,transport_query,plan_trip,-0.3626176128695048,transport_query,-0.502336775473138
+938,217,4,Can you create a honeymoon itinerary for Mauritius?,plan_trip,plan_trip,0.6156046513439006,modify_itinerary,-0.3954940109824089
+1169,218,1,Bus availability,transport_query,transport_query,0.41696985520567464,out_of_scope,-0.8570262702810569
+564,219,4,Could you remove one destination from my Europe itinerary?,modify_itinerary,modify_itinerary,0.549006556968316,destination_recommendation,-0.008598095797324956
+273,220,4,Kindly recommend family-friendly places to visit in Singapore.,explore_places,explore_places,-0.024962056075125583,hotel_query,-0.5518917966830915
+1277,221,2,Is Paris tourist-friendly?,travel_information,travel_information,0.15352274217926543,plan_trip,-0.6825605545416097
+90,222,1,Can you estimate the total cost of a honeymoon in Paris?,budget_query,budget_query,1.5153878468711222,explore_places,-0.88862860320943
+328,223,1,Singapore me family-friendly attractions kaunsi hain?,explore_places,explore_places,0.3247015661944075,travel_information,-0.7151234864862024
+1145,224,1,Should I fly or take the train to Kolkata?,transport_query,transport_query,0.20978489004831302,plan_trip,-0.557712014163056
+910,225,4,"I'd like to plan a 15-day Europe trip covering Paris, Switzerland, and Rome with a luxury budget.",plan_trip,plan_trip,0.7096703394909609,modify_itinerary,-0.09806805915889605
+241,226,4,Romantic getaway,destination_recommendation,plan_trip,-0.6293904279766076,destination_recommendation,-0.6514612170188054
+195,227,2,Can you recommend a destination that doesn't require a visa?,destination_recommendation,destination_recommendation,1.5923204377869404,budget_query,-0.6714337647520393
+165,228,5,under 25k where shud i go,destination_recommendation,destination_recommendation,-0.11133221507245894,out_of_scope,-0.7552523462910721
+1362,229,3,What kind of culture can I expect in Bali?,travel_information,travel_information,-0.01562909538354018,weather_query,-0.2525753921962438
+1387,230,3,bangkok safe fr tourist,travel_information,travel_information,0.36800608812385316,destination_recommendation,-0.6848867562611556
+129,231,3,I would like recommendations for a relaxing destination during the monsoon season.,destination_recommendation,destination_recommendation,0.5821626061958876,weather_query,-0.2802985555980364
+127,232,4,I need recommendations for a destination under a budget of ₹25000.,destination_recommendation,destination_recommendation,0.2033399521552337,modify_itinerary,-0.1414162150852526
+704,233,2,Can you explain recursion with an example?,out_of_scope,out_of_scope,0.2295524413161094,travel_information,-0.40196192979568546
+1234,234,4,Dubai metro airport tak jati hai kya?,transport_query,transport_query,0.28072157551492105,travel_information,-0.4940798410228779
+792,235,3,how los weight fast,out_of_scope,out_of_scope,-0.6029257097948459,travel_information,-0.7717088189593249
+1065,236,5,Kerala me local cuisine serve karne wala restaurant batao.,restaurant_query,restaurant_query,0.7738183584643091,plan_trip,-0.8072523396170244
+499,237,2,Resort with pool,hotel_query,hotel_query,1.2701168443701694,out_of_scope,-0.8469523308435059
+1364,238,4,What should visitors know about customs in Japan?,travel_information,travel_information,0.3624688028104972,weather_query,-0.7880988216876914
+836,239,4,What would a good road trip through Rajasthan look like?,plan_trip,plan_trip,-0.2652706853391884,modify_itinerary,-0.6092400999827381
+315,240,5,best beachs in bali,explore_places,weather_query,-0.41773644701739354,transport_query,-0.6593596409153246
+314,241,3,gud viewpoints in ladakh plz,explore_places,explore_places,0.13180566465398758,destination_recommendation,-0.6717267179700097
+279,242,2,Kindly suggest iconic landmarks worth seeing in London.,explore_places,explore_places,-0.33242993804973425,restaurant_query,-0.6067866976852643
+690,243,5,I've been trying to learn Python but keep getting stuck.,out_of_scope,out_of_scope,-0.0714330372571571,travel_information,-0.700549348162852
+532,244,5,gud homstay in manali,hotel_query,hotel_query,-0.5170642438871795,travel_information,-0.6174057869855163
+231,245,1,Recommend a destination where I can enjoy both mountains and lakes.,destination_recommendation,destination_recommendation,0.8470622822377648,explore_places,-0.6966049859490917
+1021,246,5,Looking for the best street food in Delhi.,restaurant_query,restaurant_query,0.7846989181544689,transport_query,-0.7324758594293573
+96,247,2,How expensive is a luxury vacation in the Maldives?,budget_query,budget_query,0.09755115643085788,plan_trip,-0.3615332770775722
+780,248,3,What's the latest news about artificial intelligence?,out_of_scope,out_of_scope,-0.061342212031583854,travel_information,-0.8462202796863743
+1204,249,5,Self-drive car,transport_query,transport_query,-0.011839133873696284,out_of_scope,-0.7524388725707927
+1278,250,4,What is Varanasi known for?,travel_information,travel_information,0.1277284166207966,explore_places,-0.43694813705312285
+1161,251,1,Delhi to Jaipur train,transport_query,transport_query,1.1852767261253347,restaurant_query,-0.6984025064082096
+35,252,4,Luxury trip cost,budget_query,budget_query,0.8733966285215488,plan_trip,-0.5629855498241795
+1358,253,3,I'm curious about the history of London.,travel_information,travel_information,0.033323897140081105,weather_query,-0.43385625481573664
+1239,254,3,Chennai se Pondicherry road trip kitne hours ka hai?,transport_query,plan_trip,-0.10093031375982087,transport_query,-0.1366222473969937
+183,255,2,"Relax karna hai bas, destination suggest karo.",destination_recommendation,destination_recommendation,0.6373483159788381,out_of_scope,-0.8871858796071825
+618,256,5,Pet-friendly hotel only,modify_itinerary,hotel_query,0.8008712363302062,modify_itinerary,-0.6401012394731516
+768,257,4,hedache since mornng,out_of_scope,out_of_scope,-0.6050785340700724,travel_information,-0.7796941300639626
+286,258,3,What should I explore first in New York?,explore_places,explore_places,0.05846671082940358,travel_information,-0.6086922158246677
+369,259,2,kyoto ke old tempels,explore_places,explore_places,0.22392591186942834,travel_information,-0.5740223393261981
+122,260,1,Kindly recommend a heritage destination suitable for first-time travelers.,destination_recommendation,destination_recommendation,0.031454376977323784,travel_information,-0.20617438277309263
+648,261,1,Tokyo itinerary me train ki jagah flight connections use karna hai.,modify_itinerary,modify_itinerary,0.37514929709304046,plan_trip,-0.5190522665428976
+553,262,5,I wanna make my Manali trip one day shorter.,modify_itinerary,modify_itinerary,0.34438050219457395,plan_trip,-0.5164661171085729
+142,263,5,What destination would you suggest for a family vacation?,destination_recommendation,destination_recommendation,1.0570991574442652,budget_query,-0.5819260714743164
+11,264,5,Trying to figure out how expensive Tokyo will be.,budget_query,budget_query,0.060369516738452145,out_of_scope,-0.7059115501575002
+700,265,1,Can you solve 27 multiplied by 48?,out_of_scope,out_of_scope,0.023524018032973437,travel_information,-0.8223614255870149
+157,266,3,Nature destination,destination_recommendation,destination_recommendation,2.191182830138959,travel_information,-0.9859024874532757
+627,267,3,goa trip me north hata do,modify_itinerary,modify_itinerary,-0.17353924717182168,budget_query,-0.39341691279407875
+972,268,2,Help me plan a luxury honeymoon in Santorini.,plan_trip,plan_trip,0.4060666521266495,destination_recommendation,-0.5592563407287385
+561,269,4,Could you replace the train with a flight in my current travel plan?,modify_itinerary,plan_trip,0.19951887597828333,modify_itinerary,-0.04608818826204475
+908,270,1,singapor trip cheap me plan krna h,plan_trip,plan_trip,1.1948727597252398,budget_query,-0.5436025789410517
+303,271,3,Temples around Varanasi,explore_places,explore_places,0.2273992130586765,travel_information,-0.32523552646924847
+332,272,4,Hampi me heritage sites kaunsi miss nahi karni chahiye?,explore_places,explore_places,-0.21151412070778575,hotel_query,-0.5205361642154751
+256,273,5,gud place for backpackrs,destination_recommendation,destination_recommendation,0.33401730211939473,restaurant_query,-0.6454776199914269
+1154,274,4,Are there direct flights from Delhi to Bali?,transport_query,transport_query,0.6084705213940149,restaurant_query,-0.8380575803349174
+886,275,1,Singapore trip wheelchair accessible kaise plan karun?,plan_trip,plan_trip,0.6058742547933432,hotel_query,-0.722381873358411
+565,276,2,Can we reduce the overall budget of my Bali trip to ₹25000?,modify_itinerary,budget_query,0.14841161004943426,modify_itinerary,-0.5737154991461881
+1289,277,1,Goa popularity,travel_information,travel_information,0.18585738290186593,hotel_query,-0.7083980631270058
+290,278,4,What are the most famous attractions in Jaipur?,explore_places,explore_places,0.5331845827116586,travel_information,-0.528146747402516
+216,279,2,adventur wali jagah chahiye,destination_recommendation,restaurant_query,-0.5248555856403485,explore_places,-0.5860050048066303
+1057,280,4,roof top resturant dubai,restaurant_query,restaurant_query,-0.10729265694401668,travel_information,-0.605327091091275
+778,281,4,Can you recommend a good mystery novel?,out_of_scope,destination_recommendation,-0.002115812327014077,restaurant_query,-0.41064169602805933
+1485,282,5,Winter in Paris,weather_query,plan_trip,-0.11338637949600394,weather_query,-0.40371152372004016
+1318,283,1,New York ki sabse unique baat kya hai?,travel_information,travel_information,0.3800848585721953,explore_places,-0.6780020546635293
+1368,284,2,What currency should I expect to use in Thailand?,travel_information,travel_information,0.2240046420199875,weather_query,-0.6464037571480865
+19,285,3,Need to estimate my travel costs before I decide.,budget_query,budget_query,0.7340597057150555,destination_recommendation,-0.6621148609836185
+880,286,3,Can we plan Goa trip under ₹15000?,plan_trip,plan_trip,0.8854479668934864,budget_query,-0.48717620162071823
+492,287,4,Hostel for solo traveler,hotel_query,hotel_query,0.7255041107852933,out_of_scope,-0.8052842577187597
+1464,288,4,What temperatures can I expect in Udaipur during January?,weather_query,travel_information,-0.23350776623020864,weather_query,-0.6348882618116289
+710,289,5,Homework help,out_of_scope,out_of_scope,0.25248221055199693,plan_trip,-0.40921045687193885
+1294,290,2,dubai currncy,travel_information,travel_information,-0.3789922931300032,weather_query,-0.47366055944957897
+1151,291,2,Can you compare flights and buses from Mumbai to Hyderabad?,transport_query,transport_query,0.3979549971762748,out_of_scope,-0.808319253113301
+1272,292,3,Is Ladakh considered safe for solo travelers?,travel_information,travel_information,0.41610149853925615,plan_trip,-0.8113446932350864
+1099,293,2,Need a seafood restaurant in Dubai for dinner.,restaurant_query,restaurant_query,1.139908011820515,weather_query,-0.8596768952289768
+387,294,4,What are some interesting places around Mysore Palace?,explore_places,explore_places,0.6935430866858001,travel_information,-0.394521835951548
+295,295,5,Can you recommend scenic places in Kashmir?,explore_places,explore_places,0.5963828236316953,restaurant_query,-0.8543754862483918
+188,296,5,"Kids ke saath travel karna hai, destination suggest karo.",destination_recommendation,destination_recommendation,0.5093008765684112,plan_trip,-0.4258873256301152
+386,297,1,Can you recommend famous places to explore in New York at night?,explore_places,explore_places,1.1445366956017755,hotel_query,-0.8612450161708649
+46,298,1,paris holiday cost estmate,budget_query,budget_query,0.6110341322411588,destination_recommendation,-0.8173633079972401
+1435,299,2,Kerala monsoon,weather_query,weather_query,-0.4384849920560206,plan_trip,-0.5718265591036045
+1200,300,4,Airport transfer,transport_query,transport_query,0.31228765834537753,out_of_scope,-0.7473091564091388
+793,301,1,my keybord not wrking,out_of_scope,out_of_scope,0.0047767870346444585,travel_information,-0.8639202678811762
+1252,302,1,I would like to know what Ladakh is famous for.,travel_information,weather_query,-0.20039415970173835,explore_places,-0.5485744163991215
+202,303,3,Beach holiday ideas,destination_recommendation,destination_recommendation,0.03709948059672319,out_of_scope,-0.5155216150049282
+116,304,3,switzerland luxry budget,budget_query,budget_query,-0.1891092438879055,hotel_query,-0.5349755211386364
+113,305,5,cheep bali vacation cost,budget_query,budget_query,0.7239768744357185,transport_query,-0.8385617314310603
+521,306,1,Jaipur me ₹2000 ke andar hotel batao.,hotel_query,hotel_query,-0.06328922277331961,explore_places,-0.6085021445783818
+957,307,3,maldives honeymoon plan under 1 lakh kro,plan_trip,plan_trip,0.5997857204601736,budget_query,-0.7633798237364986
+751,308,3,Fitness advice,out_of_scope,out_of_scope,0.4972542717455821,modify_itinerary,-0.9142346235904774
+579,309,5,Pet-friendly stay only,modify_itinerary,hotel_query,0.25638231530367506,plan_trip,-0.57794828605311
+1190,310,3,Can you compare train and flight from Delhi to Mumbai?,transport_query,transport_query,0.904323050587828,modify_itinerary,-0.515472031456381
+486,311,3,Are there pet-friendly resorts in Goa?,hotel_query,hotel_query,-0.042723337117318905,modify_itinerary,-0.6827979555467101
+573,312,1,Shorter Manali trip,modify_itinerary,modify_itinerary,-0.322397886966684,budget_query,-0.5340211692136617
+529,313,4,Udaipur me heritage stay chahiye.,hotel_query,hotel_query,0.1668210359449771,plan_trip,-0.7560088878481147
+1185,314,2,Singapore me MRT ka route batao.,transport_query,transport_query,-0.5702423890633301,plan_trip,-0.6988984330835126
+663,315,1,Would you update my Kerala itinerary for the monsoon season?,modify_itinerary,modify_itinerary,0.017181059013381628,weather_query,-0.2415470610745526
+846,316,3,Dubai for a long weekend,plan_trip,budget_query,-0.49979430447032624,destination_recommendation,-0.5626099128464769
+799,317,1,crypto go up agin?,out_of_scope,out_of_scope,-0.25295148479973384,modify_itinerary,-0.812241958326312
+571,318,1,Remove Jaipur fort visit,modify_itinerary,modify_itinerary,-0.02328975221071483,weather_query,-0.33951470815153284
+617,319,2,Budget below ₹25000,modify_itinerary,budget_query,0.4220479685809003,destination_recommendation,-0.7832552937010009
+1121,320,4,need veg resturant delhi,restaurant_query,restaurant_query,0.2851957833764739,transport_query,-0.3535454267507272
+944,321,1,Maldives honeymoon itinerary,plan_trip,plan_trip,0.21515066590160858,modify_itinerary,-0.16367606760131548
+24,322,1,Is ₹50000 enough for a trip to Singapore?,budget_query,plan_trip,-0.5049408297636251,budget_query,-0.5314095893571303
+965,323,2,Help me build a weekend itinerary for Mussoorie with my partner.,plan_trip,plan_trip,0.78238225081127,out_of_scope,-0.4146234381901415
+1023,324,5,Need a budget place to eat in Rishikesh.,restaurant_query,budget_query,-0.08142070576727822,destination_recommendation,-0.2271057845603459
+105,325,3,Tokyo ke liye per day kitne paise rakhne chahiye?,budget_query,budget_query,-0.46331543069729153,modify_itinerary,-0.5506715383048215
+245,326,4,Offbeat vacation,destination_recommendation,budget_query,-0.4260943069297626,plan_trip,-0.5934078490579604
+1139,327,3,I would like information about metro connectivity in Singapore.,transport_query,transport_query,0.027604970836641485,explore_places,-0.6474205117252743
+1470,328,2,Kindly explain the weather conditions in Udaipur during the summer season.,weather_query,weather_query,0.6447613543497346,travel_information,-0.7097337346695218
+240,329,1,Desert destination,destination_recommendation,destination_recommendation,3.0534223364391786,travel_information,-0.8376837770904393
+914,330,2,Can you plan a budget solo trip to Hampi for four days?,plan_trip,plan_trip,0.4970273347464135,budget_query,-0.33135120386372185
+1343,331,3,kerla safe for tourist,travel_information,travel_information,0.5147099274872391,explore_places,-0.7809359068284875
+463,332,3,best hotal in dubai for family,hotel_query,hotel_query,-0.43988294105321907,explore_places,-0.6504894824909335
+857,333,2,need roadtrip plan delhi to rishikesh asap,plan_trip,plan_trip,0.04790582067048088,transport_query,-0.10431553035155483
+591,334,1,Jaipur itinerary me shopping ka time kam karke monuments ke liye zyada time de do.,modify_itinerary,modify_itinerary,-0.18390525727525808,plan_trip,-0.6343807159102831
+1147,335,1,Need ferry timings in Goa.,transport_query,transport_query,-0.037090485689943775,travel_information,-0.6980251345176688
+285,336,3,I'm looking for peaceful places around Rishikesh.,explore_places,explore_places,0.5956685914176091,restaurant_query,-0.7187169815180229
+454,337,4,Airbnb near city center,hotel_query,hotel_query,0.863227652351229,out_of_scope,-0.8522174793109891
+1079,338,1,Which cafes in Udaipur are good for couples?,restaurant_query,restaurant_query,-0.20539322340670785,hotel_query,-0.42958507023114734
+197,339,5,Which destination is suitable for senior citizens?,destination_recommendation,destination_recommendation,0.5962139767343361,transport_query,-0.6984841010793138
+1447,340,4,kerla rainy season,weather_query,weather_query,0.1034565764458587,explore_places,-0.6422173746749946
+851,341,4,need itenary for manali 5 dys,plan_trip,modify_itinerary,-0.5635375566438849,travel_information,-0.6619622247870398
+63,342,2,What's the average daily cost for backpacking in Bali?,budget_query,budget_query,1.0662707234276145,plan_trip,-0.7037820632979324
+602,343,4,Can you update my itinerary to avoid traveling during the monsoon?,modify_itinerary,modify_itinerary,0.232875390732471,plan_trip,-0.4955443356571208
+275,344,1,Please tell me about famous spiritual sites in Varanasi.,explore_places,travel_information,-0.026604674074615642,explore_places,-0.22843934882328676
+1081,345,5,Seafood place,restaurant_query,destination_recommendation,0.12403200816726812,restaurant_query,-0.24674546447305568
+383,346,2,What are the best places to experience local culture in Bali?,explore_places,explore_places,0.8011148095743978,travel_information,-0.5006916338539836
+371,347,4,Jaipur ke royal palaces ke baare me aur batao.,explore_places,explore_places,0.03459237947130278,travel_information,-0.5931908961247665
+42,348,2,tokyo daily expnses,budget_query,budget_query,0.5819423875577691,travel_information,-0.858010474252235
+1498,349,4,Switzerland me snowfall dekhne ka best month kaunsa hai?,weather_query,weather_query,0.4547682748545464,plan_trip,-0.7577885995296639
+411,350,5,Jaipur me sunset dekhne ke liye best jagah kaunsi hai?,explore_places,explore_places,-0.3298437773213549,destination_recommendation,-0.5201766797242174
+1066,351,3,Paris me vegan cafe chahiye.,restaurant_query,restaurant_query,1.0182408025158043,hotel_query,-0.7421267097776405
+1016,352,5,Please suggest a seafood restaurant in Singapore.,restaurant_query,restaurant_query,1.088119938590098,destination_recommendation,-0.8067807903138084
+976,353,5,"I want to visit Sikkim with friends for a week, help me plan it.",plan_trip,plan_trip,1.328348727502539,weather_query,-0.7987332773470655
+426,354,5,I am searching for a pet-friendly homestay in Manali.,hotel_query,hotel_query,-0.11635060316468504,plan_trip,-0.6957625123663335
+534,355,5,pet frndly airbnb in bali,hotel_query,hotel_query,0.05547587476313587,destination_recommendation,-0.6916432236963463
+929,356,5,I'd like a child-friendly itinerary for Chennai and Mahabalipuram.,plan_trip,plan_trip,-0.2801260372157651,modify_itinerary,-0.39081283516653026
+1448,357,1,best month fr ladakh,weather_query,weather_query,-0.5732065783172493,plan_trip,-0.66610782041775
+824,358,5,"Planning a solo adventure in Ladakh for 10 days, can you map it out?",plan_trip,plan_trip,-0.5548702373559433,destination_recommendation,-0.6830610567888653
+1089,359,4,Breakfast cafe,restaurant_query,restaurant_query,1.416137559768782,out_of_scope,-0.5716502876212851
+769,360,3,movi name forgot,out_of_scope,out_of_scope,0.309610854142806,travel_information,-0.8535952543287596
+594,361,3,Ladakh itinerary me Pangong Lake ke liye extra stop add kar do.,modify_itinerary,modify_itinerary,0.7737002642116018,plan_trip,-0.6712256348599639
+166,362,5,good place fr family vacay,destination_recommendation,destination_recommendation,-0.0020599497952238366,plan_trip,-0.6693615170214489
+1159,363,2,Can you tell me the train timings from Delhi to Amritsar?,transport_query,transport_query,0.5684560013802558,travel_information,-0.7914751470164856
+1115,364,5,Paris me dessert cafe batao.,restaurant_query,restaurant_query,1.02280370253327,travel_information,-0.7891584607910357
+509,365,3,I'm looking for a budget hotel in Ooty with breakfast included.,hotel_query,hotel_query,0.4080228364832531,restaurant_query,-0.7771402721803651
+606,366,2,Can you add a few adventure activities without increasing the budget?,modify_itinerary,modify_itinerary,0.04753443262432999,budget_query,-0.04049084487729926
+1293,367,2,kerla culture info,travel_information,travel_information,0.44307627128438054,explore_places,-0.6662671848870096
+1097,368,5,I'm searching for an authentic sushi restaurant in Tokyo.,restaurant_query,restaurant_query,1.0765689618727552,travel_information,-0.8572236758955114
+1411,369,3,Wondering if Goa gets too rainy in July.,weather_query,weather_query,0.0746430143260105,budget_query,-0.643455143964263
+649,370,2,Udaipur trip ko weekend ke hisaab se adjust kar do.,modify_itinerary,modify_itinerary,-0.007603375982767058,plan_trip,-0.5322591807459671
+391,371,4,Hidden streets of Paris,explore_places,explore_places,0.5569705103813218,plan_trip,-0.8212700372984426
+665,372,2,Is it possible to lower my travel budget to ₹25000 without changing the duration?,modify_itinerary,budget_query,0.20767024808814882,transport_query,-0.6290988323787425
+350,373,1,Hidden spots in Kerala,explore_places,explore_places,1.0086657878378895,budget_query,-0.9369537732083246
+229,374,5,Wheelchair accessible destination recommend kar do.,destination_recommendation,destination_recommendation,0.4711541857455702,modify_itinerary,-0.2033309603079667
+633,375,1,Rishikesh itinerary me camping ko pehle din shift kar do.,modify_itinerary,modify_itinerary,0.9356853290109083,plan_trip,-0.7491173245070355
+609,376,5,Would you update my honeymoon itinerary with a candlelight dinner?,modify_itinerary,modify_itinerary,0.13866281894766885,plan_trip,-0.14107432281440735
+835,377,1,Can you make a 3-day Paris itinerary for a couple?,plan_trip,modify_itinerary,0.7502071215764826,plan_trip,-0.11805328418756467
+419,378,2,Mysore me heritage walks ke liye kaun se areas explore karne chahiye?,explore_places,explore_places,0.30657825935564853,hotel_query,-0.6323736591150577
+685,379,3,tokyo ka last day free krdo,modify_itinerary,plan_trip,-0.11522515050089144,modify_itinerary,-0.4820628566235216
+586,380,3,need less expnsive hotel in dubai,modify_itinerary,hotel_query,0.6152288300037997,weather_query,-0.7589409321916869
+949,381,2,Mussoorie road trip,plan_trip,plan_trip,0.36652650408814436,modify_itinerary,-0.7864394107641847
+149,382,3,What's a good destination for nature lovers?,destination_recommendation,destination_recommendation,0.6257750249592475,travel_information,-0.7550102470982072
+189,383,5,"Mujhe mountains aur greenery dono chahiye, kaha jaun?",destination_recommendation,destination_recommendation,0.19513932841125226,out_of_scope,-0.6878856953689816
+605,384,3,Would it be possible to reduce my itinerary to a weekend trip?,modify_itinerary,plan_trip,0.1586778179148579,modify_itinerary,0.06510377990449623
+807,385,3,Weight gain ke liye workout routine batao.,out_of_scope,destination_recommendation,-0.3155966936481939,explore_places,-0.491067421576304
+282,386,4,I wanna see the best beaches in Bali.,explore_places,travel_information,-0.45186995308333455,explore_places,-0.5026007165341266
+621,387,5,chnge my hotel to budget one,modify_itinerary,hotel_query,0.32158380669623465,modify_itinerary,-0.17726987958152407
+948,388,2,Sri Lanka under ₹30000,plan_trip,plan_trip,-0.461600681128787,out_of_scope,-0.7455975790743213
+921,389,1,Help me plan a budget trip to Sri Lanka under ₹30000.,plan_trip,plan_trip,1.4732776311395424,out_of_scope,-0.939497520732488
+848,390,4,Pilgrimage to Kedarnath,plan_trip,plan_trip,-0.004514749003733276,out_of_scope,-0.7280006435802843
+1143,391,3,Need a cab from Jaipur to Ajmer.,transport_query,transport_query,0.135774042572123,hotel_query,-0.6965586105607551
+894,392,3,Paris honeymoon next month,plan_trip,weather_query,-0.05993184024931242,plan_trip,-0.7432699001821835
+863,393,2,Manali solo trip ka 5 din ka plan bana do.,plan_trip,plan_trip,1.3296146640961903,modify_itinerary,-0.9090029547559552
+313,394,1,tokyo me mst places konsa,explore_places,explore_places,0.8829200689530838,restaurant_query,-0.8851109683025276
+263,395,4,Bachchon ke saath travel ke liye safe destination batao.,destination_recommendation,destination_recommendation,0.413033729993753,travel_information,-0.687928462506288
+626,396,2,tokyo plan me disney add kro,modify_itinerary,modify_itinerary,0.46291198263764266,plan_trip,0.09599675550551989
+1356,397,1,I'd like to know why Switzerland attracts so many visitors every year.,travel_information,weather_query,0.011268470227353666,budget_query,-0.6455759110247787
+1446,398,2,dubai too hot rn?,weather_query,weather_query,0.2631042481128323,travel_information,-0.7320647222848621
+745,399,2,What's the healthiest breakfast?,out_of_scope,restaurant_query,-0.16037932858060477,hotel_query,-0.18162821690112718
+654,400,4,Mere family trip me bachchon ke liye aur activities add kar do.,modify_itinerary,modify_itinerary,0.6044689069131497,budget_query,-0.5647102021327481
+898,401,3,Coorg road trip,plan_trip,plan_trip,0.229010072465062,modify_itinerary,-0.5404158277223443
+615,402,4,Skip the museum,modify_itinerary,modify_itinerary,-0.6194854586907838,out_of_scope,-0.6568692671346241
+684,403,3,kerla plan ko budget me lao,modify_itinerary,plan_trip,0.47110774853003023,modify_itinerary,-0.4453414467188048
+1217,404,2,What's the easiest way to get from Jaipur to Pushkar?,transport_query,out_of_scope,-0.16319242167870252,transport_query,-0.3605251362670242
+595,405,2,Paris trip ka pura schedule thoda relaxed bana do.,modify_itinerary,plan_trip,0.38363745179024644,budget_query,-0.7564841197045867
+276,406,1,I want to explore scenic viewpoints around Ladakh.,explore_places,explore_places,0.9667694544202337,plan_trip,-0.8432677091229945
+806,407,4,Bank account open karne ke liye kya documents chahiye?,out_of_scope,explore_places,-0.12106355183638384,destination_recommendation,-0.4850173582451974
+356,408,4,Old streets of Kyoto,explore_places,explore_places,-0.06166306286210299,travel_information,-0.6228948490012214
+1398,409,5,Switzerland ki official currency aur languages kya hain?,travel_information,travel_information,0.2656334511885001,explore_places,-0.34689357912162233
+572,410,1,Luxury hotel instead,modify_itinerary,modify_itinerary,0.3723751718807268,hotel_query,-0.6698065605744414
+1108,411,4,Where can I find affordable breakfast in Manali?,restaurant_query,hotel_query,-0.29701122045426054,restaurant_query,-0.5398040150894697
+133,412,4,Suggest somewhere fun for a solo trip.,destination_recommendation,destination_recommendation,-0.1355092866997457,plan_trip,-0.32886383473255654
+1323,413,2,Is Bali a good destination for first-time international travelers?,travel_information,destination_recommendation,0.6782361039144845,weather_query,-0.6383885991057212
+526,414,5,Ladakh me lodge with mountain view chahiye.,hotel_query,hotel_query,0.3954889304395135,explore_places,-0.6403139890027081
+777,415,4,How can I sleep better at night?,out_of_scope,out_of_scope,-0.5222497069644008,explore_places,-0.5516809480094271
+1474,416,3,Wondering whether Paris is pleasant during early spring.,weather_query,weather_query,-0.34493449780967456,plan_trip,-0.4585368265073601
+97,417,3,What would a family of four spend during a Kerala holiday?,budget_query,budget_query,-0.21706416028730746,destination_recommendation,-0.5558669231748499
+763,418,1,chiken recipie pls,out_of_scope,modify_itinerary,-0.5164231189488319,destination_recommendation,-0.6289024271050077
+1355,419,5,What makes Kashmir different from other tourist destinations?,travel_information,travel_information,0.8858647363644296,weather_query,-0.9050748734270139
+616,420,5,Include a food tour,modify_itinerary,modify_itinerary,0.03104876140327184,restaurant_query,-0.4922262654857919
+520,421,4,Goa me couple ke liye resort chahiye.,hotel_query,hotel_query,0.10916866535879166,plan_trip,-0.7483794444123061
+1287,422,4,Kyoto traditions,travel_information,travel_information,0.44020241997572174,plan_trip,-0.6979876013245436
+982,423,2,"Haridwar aur Rishikesh ek saath cover karna hai, plan bana do.",plan_trip,plan_trip,0.780814000903897,modify_itinerary,-0.8009672493618503
+1412,424,2,Need to know if it's cold in Rishikesh these days.,weather_query,weather_query,-0.2811108911777631,plan_trip,-0.7009488951080817
+440,425,5,Can you recommend a hotel in Manali with breakfast included?,hotel_query,hotel_query,0.5973488796313335,restaurant_query,-0.7574635304710818
+34,426,2,Weekend budget,budget_query,budget_query,0.31734453417766517,plan_trip,-0.19524406912276138
+1015,427,3,I need a vegan-friendly cafe in Paris.,restaurant_query,restaurant_query,0.9123029830186828,travel_information,-0.8869376910438206
+168,428,4,pet frndly destination pls,destination_recommendation,destination_recommendation,0.3054522097250054,hotel_query,-0.467211041245814
+775,429,3,Can you explain how binary search works?,out_of_scope,out_of_scope,0.16971460690838203,travel_information,-0.4996961356624699
+1055,430,5,sea fud place in goa,restaurant_query,destination_recommendation,0.03598968509219824,travel_information,-0.28812349233148765
+1000,431,4,plz thailand backpack trip plan kro,plan_trip,plan_trip,0.9047593908239642,travel_information,-0.7976353711810601
+773,432,3,Crypto me invest karna safe hai kya?,out_of_scope,out_of_scope,0.1113524997067522,travel_information,-0.4208893738970071
+943,433,1,Nepal road adventure,plan_trip,plan_trip,0.25598750285657246,transport_query,-0.729792095674842
+349,434,4,What are the top spiritual attractions in Rishikesh?,explore_places,explore_places,0.5597511778887254,destination_recommendation,-0.7161271639545017
+1366,435,2,What makes Rishikesh famous around the world?,travel_information,travel_information,0.3217034063004316,explore_places,-0.48080103489417464
+1003,436,4,hampi 3 day itenary chahiye,plan_trip,plan_trip,-0.15481254375750975,travel_information,-0.6876611441639457
+264,437,5,Koi underrated destination suggest karo jahan tourists kam hote hain.,destination_recommendation,destination_recommendation,0.5748250700148493,travel_information,-0.7026653341604243
+963,438,4,I'd like to plan a family holiday in Kashmir during winter.,plan_trip,plan_trip,0.4915853570049271,travel_information,-0.6260677426393505
+1428,439,3,What's the weather usually like in Tokyo during March?,weather_query,weather_query,0.08686853643533365,travel_information,-0.46259818616811027
+343,440,4,What are some unique places to explore in Bali?,explore_places,explore_places,0.9256829925810839,travel_information,-0.45759847383825164
+475,441,3,Dubai me serviced apartment dekhna hai.,hotel_query,hotel_query,0.011811996791415758,weather_query,-0.7176475772438372
+1215,442,4,Looking for the fastest way to travel from Kochi to Munnar.,transport_query,transport_query,-0.0679998014029708,out_of_scope,-0.7195710005647626
+162,443,5,whts best place for honeymoon,destination_recommendation,destination_recommendation,0.5726219215329901,hotel_query,-0.8058680143509146
+545,444,4,Please remove the rafting activity from my Rishikesh schedule and add a yoga session instead.,modify_itinerary,modify_itinerary,1.0448687692689278,transport_query,-0.799520558327615
+979,445,4,Can you create a summer vacation plan for Andaman Islands?,plan_trip,plan_trip,0.884667260581316,weather_query,-0.7091404521968381
+567,446,2,Can you rearrange my Tokyo itinerary to avoid long travel between attractions?,modify_itinerary,modify_itinerary,-0.07220059545374347,explore_places,-0.434242647687953
+213,447,4,solo trip kaha jau pls,destination_recommendation,destination_recommendation,-0.08338905911717898,budget_query,-0.38841449064598044
+1348,448,5,varanasi why holy,travel_information,explore_places,-0.04335134545196495,travel_information,-0.3805356641262585
+1429,449,1,Can I expect clear skies in Kashmir during summer?,weather_query,travel_information,0.08259686374854003,weather_query,-0.23534036933208824
+498,450,2,Homestay in mountains,hotel_query,hotel_query,-0.09136602171052288,destination_recommendation,-0.48521524981332265
+1423,451,2,How much rainfall does Goa receive in monsoon?,weather_query,weather_query,-0.12202258266422183,travel_information,-0.4345386249833428
+43,452,4,need cheep budget for manali,budget_query,budget_query,-0.32595981828300336,hotel_query,-0.4586391252632315
+715,453,2,Math question,out_of_scope,out_of_scope,0.05624734223260974,travel_information,-0.8578061432045533
+766,454,1,stok market basics,out_of_scope,out_of_scope,-0.23627302654110216,travel_information,-0.31939701565727624
+13,455,3,How much would a Manali trip usually cost?,budget_query,budget_query,0.3818590079378399,modify_itinerary,-0.5160970175890327
+596,456,5,Tokyo itinerary me anime shopping ke liye extra time add kar do.,modify_itinerary,modify_itinerary,1.2605860700256106,explore_places,-0.6461801558298779
+185,457,4,Luxury vacation ke liye best place recommend karo.,destination_recommendation,destination_recommendation,0.2868281406301878,explore_places,-0.5009642865627105
+342,458,2,Are there any hidden temples around Jaipur?,explore_places,explore_places,1.2819108832905892,transport_query,-0.851761134166248
+1068,459,2,Dubai me rooftop dining kaha milegi?,restaurant_query,restaurant_query,0.32518607930566235,transport_query,-0.8064800530613196
+210,460,5,plz recomend hill station,destination_recommendation,destination_recommendation,0.023538865840287082,explore_places,-0.7179486701301765
+1052,461,1,gud cafe in manali,restaurant_query,restaurant_query,0.39840228148297263,travel_information,-0.7882731304186552
+1492,462,5,Paris me abhi thand kitni hai?,weather_query,weather_query,-0.19007071107397466,travel_information,-0.4926414139085928
+1230,463,5,Delhi se Agra train kitni der leti hai?,transport_query,transport_query,0.21179302295197133,weather_query,-0.6618457574234988
+26,464,5,Can you estimate the visa expenses for Dubai?,budget_query,budget_query,1.06529945291354,travel_information,-0.5087277329105274
+629,465,3,add homestay insted of hotel,modify_itinerary,hotel_query,1.1991185981875878,modify_itinerary,0.8015274802596548
+997,466,3,Nepal trekking holiday,plan_trip,plan_trip,-0.1888959270913836,destination_recommendation,-0.6437069370481063
+345,467,2,Where can I enjoy mountain views in Himachal?,explore_places,destination_recommendation,-0.5205207058799373,plan_trip,-0.6068489523330283
+592,468,2,Manali trip me Solang Valley ko pehle din shift kar do.,modify_itinerary,modify_itinerary,0.5422372846362893,budget_query,-0.8933885261355169
+319,469,4,mysore palces worth visitng,explore_places,explore_places,-0.14669741190633145,travel_information,-0.5187279342789621
+176,470,2,₹50000 ke andar international destination suggest karo.,destination_recommendation,destination_recommendation,0.5611071922529328,explore_places,-0.7880815825678742
+1209,471,5,Train availability,transport_query,transport_query,0.4293541302255608,modify_itinerary,-0.6206811957501437
+17,472,5,Trying to keep my Kerala trip under budget.,budget_query,budget_query,0.3347046531828677,modify_itinerary,-0.7287329437328456
+485,473,4,Can you find a hotel in Tokyo with free breakfast?,hotel_query,hotel_query,0.25383751662346254,modify_itinerary,-0.29104236776026615
+593,474,4,Kerala wale plan me houseboat stay ek raat aur badha do.,modify_itinerary,plan_trip,0.030540480551942917,modify_itinerary,-0.39357399218198863
+267,475,2,Solo female traveler ke liye kaunsi destination suitable hogi?,destination_recommendation,destination_recommendation,0.6295134696535293,hotel_query,-0.6356672442438717
+1062,476,3,Delhi me famous street food kaha milega?,restaurant_query,restaurant_query,0.2987706783863675,travel_information,-0.7272770006726009
+1136,477,5,Please provide details about flights from Delhi to Dubai.,transport_query,transport_query,0.30280847427910396,travel_information,-0.6063076686312768
+158,478,3,Spiritual travel,destination_recommendation,explore_places,-0.38572914977790573,budget_query,-0.5257226262796715
+901,479,2,ladakh bike trip ka route btao plz,plan_trip,plan_trip,-0.12151009890409281,transport_query,-0.47296316810349714
+853,480,1,mak a paris trip for me n my wife,plan_trip,modify_itinerary,-0.09552302808289115,budget_query,-0.6458676752256902
+312,481,3,hidden gemz in jaipur,explore_places,explore_places,0.5537826722702356,transport_query,-0.7532079722070432
+660,482,1,Can you move my Goa sightseeing to the second day?,modify_itinerary,modify_itinerary,0.2455019354707323,plan_trip,-0.5065892674408747
+242,483,1,Visa-free holiday,destination_recommendation,destination_recommendation,0.45941448799468476,budget_query,-0.5437427056318422
+577,484,4,Skip beach day,modify_itinerary,modify_itinerary,0.015097603829829054,destination_recommendation,-0.45854049394631735
+1090,485,5,I am looking for a cafe in Kyoto with a quiet atmosphere.,restaurant_query,restaurant_query,0.40460009803693187,explore_places,-0.6406621065095766
+827,486,4,Make me a budget backpacking plan for Vietnam.,plan_trip,plan_trip,0.22966461844670572,budget_query,-0.23660851399013827
+750,487,3,Need coding help,out_of_scope,out_of_scope,0.13334857188860927,plan_trip,-0.6481264637386249
+984,488,3,Kashmir winter vacation family ke saath plan karna hai.,plan_trip,plan_trip,0.7673162768699807,destination_recommendation,-0.5584202921407411
+84,489,1,Please estimate the total travel budget for a family holiday in Dubai.,budget_query,budget_query,0.8119565141042215,plan_trip,-0.5932273535169343
+764,490,2,which gym suplment best,out_of_scope,out_of_scope,-0.09536283459172168,explore_places,-0.6252903164099803
+333,491,5,Mysore ke cultural attractions suggest karo.,explore_places,explore_places,0.8623390956214017,destination_recommendation,-0.6642741221873665
+194,492,2,Which destination is best if I only have a long weekend?,destination_recommendation,destination_recommendation,0.5612381636715028,plan_trip,-0.33432218649034173
+348,493,3,Can you show me famous places around Hampi?,explore_places,explore_places,0.7658877409425829,travel_information,-0.4014422068548312
+570,494,2,Add one more day in Goa,modify_itinerary,modify_itinerary,0.9974665395571258,travel_information,-0.8087116455544598
+1393,495,2,Singapore me English commonly use hoti hai kya?,travel_information,travel_information,-0.2297649382142466,weather_query,-0.4432690782895989
+676,496,5,Remove one activity,modify_itinerary,modify_itinerary,0.12392115356059541,out_of_scope,-0.7299780960845847
+1224,497,5,Are overnight buses available from Jaipur to Jaisalmer?,transport_query,transport_query,-0.20510879716275865,explore_places,-0.7461895217703067
+1471,498,5,Please advise whether February is a good time to experience snow in Kashmir.,weather_query,weather_query,0.084193177115233,travel_information,-0.797647743820455
+258,499,1,frist time abroad sugestion,destination_recommendation,out_of_scope,-0.21668521938797225,weather_query,-0.6304502685229253
+484,500,5,Do you know any affordable hotels in Singapore?,hotel_query,hotel_query,-0.40525128452206177,restaurant_query,-0.523382620195298
+25,501,3,How much would a honeymoon in Maldives cost?,budget_query,budget_query,0.37484698167879005,plan_trip,-0.40797779293127545
+289,502,3,Show me the must-see places in Switzerland.,explore_places,explore_places,1.0781813340201816,weather_query,-0.6648328478857214
+1040,503,3,Street food in Delhi,restaurant_query,restaurant_query,0.4576763202801153,transport_query,-0.7280772170729585
+703,504,1,Who won yesterday's cricket match?,out_of_scope,out_of_scope,0.00477644215188322,travel_information,-0.8639208621026375
+864,505,4,Rishikesh adventure trip bus se plan karna hai.,plan_trip,plan_trip,0.8177835651544854,transport_query,-0.5178851602372818
+728,506,5,how fix wifi probelm,out_of_scope,out_of_scope,-0.15754338390349265,travel_information,-0.8405870042240216
+1199,507,5,Which option is cheaper between cab and metro in Delhi?,transport_query,transport_query,1.8566018163156202,restaurant_query,-0.836459830048203
+325,508,5,Udaipur ke hidden gems ke baare me batana.,explore_places,explore_places,0.8636817647965738,travel_information,-0.7469989803954341
+500,509,5,I'm searching for a luxury hotel in Switzerland with spa facilities.,hotel_query,modify_itinerary,-0.17811456597688102,hotel_query,-0.20367634370328425
+298,510,5,Which places in Udaipur are less crowded?,explore_places,explore_places,1.1985921070567047,restaurant_query,-0.8316637966004933
+587,511,4,chnge beach day to shopping day,modify_itinerary,modify_itinerary,0.6103987119896814,destination_recommendation,-0.7857603773721356
+662,512,4,Can we remove one city from my Switzerland itinerary?,modify_itinerary,modify_itinerary,0.3142005889746098,plan_trip,-0.2355906074948576
+54,513,4,Tokyo trip ke liye kitne paise chahiye honge?,budget_query,budget_query,-0.15715869470149513,plan_trip,-0.5008064407081845
+1403,514,2,Kindly explain the weather during the monsoon in Goa.,weather_query,weather_query,0.19113031357074517,travel_information,-0.21147249904830545
+720,515,2,helo can u fix my code,out_of_scope,out_of_scope,-0.021799810637237016,travel_information,-0.8613388418481108
+1410,516,2,What's the weather like in Manali right now?,weather_query,weather_query,0.5570338308011042,plan_trip,-0.8668115546467537
+1459,517,3,Paris me autumn ke time weather kaisa hota hai?,weather_query,weather_query,0.6289031390152002,explore_places,-0.6826903511676706
+1430,518,4,Weather in Goa,weather_query,weather_query,1.1706900213042148,travel_information,-0.6584837144134122
+731,519,1,Kal ka cricket match kisne jeeta?,out_of_scope,out_of_scope,-0.12930821375160817,plan_trip,-0.5271263686263855
+611,520,3,Add another night in Bali,modify_itinerary,modify_itinerary,0.5661512550298622,explore_places,-0.5316133317716643
+1120,521,2,best cafe in paris pls,restaurant_query,restaurant_query,0.6605124994355126,explore_places,-0.733483179160044
+666,522,3,Could you change my hotel to something pet-friendly?,modify_itinerary,modify_itinerary,0.16156629242577136,hotel_query,-0.13781255461677366
+1440,523,3,Beach weather,weather_query,weather_query,0.4541296681101048,destination_recommendation,-0.6885137533846897
+205,524,3,Luxury destination,destination_recommendation,destination_recommendation,1.6578169473471447,budget_query,-0.9247314866912617
+177,525,5,Monsoon me ghoomne ke liye best destination kya hogi?,destination_recommendation,destination_recommendation,0.7029465299403935,weather_query,-0.6451626654707696
+1181,526,5,Mumbai se Goa train better rahegi ya bus?,transport_query,transport_query,0.5252364954023516,out_of_scope,-0.8579717040582191
+39,527,3,Under ₹25000,budget_query,modify_itinerary,-0.0034304942498328828,destination_recommendation,-0.7314473326809177
+1187,528,5,Chennai se Ooty bus timings batao.,transport_query,transport_query,0.7624587692117115,explore_places,-0.7611423310401714
+1344,529,5,dubai famus for wht,travel_information,travel_information,0.26625352636340294,explore_places,-0.743981547170472
+68,530,2,Can I manage a Tokyo trip within ₹1 lakh?,budget_query,plan_trip,0.13432363946551062,budget_query,-0.21947232077916423
+887,531,1,"Goa flight se jaun ya train, us hisaab se plan bana do.",plan_trip,plan_trip,-0.004418621223875485,transport_query,-0.1549135875650114
+1229,532,2,Can I pre-book an airport taxi in Singapore?,transport_query,transport_query,0.4581608338748213,travel_information,-0.7272137694353771
+1254,533,1,Please tell me why Kyoto is considered a special destination.,travel_information,travel_information,0.5018558741132685,destination_recommendation,0.31877185171897005
+1458,534,5,Singapore ka weather saal bhar same rehta hai?,weather_query,weather_query,0.6271651453707132,plan_trip,-0.8250208346308897
+12,535,2,Need a rough budget for Dubai.,budget_query,budget_query,0.19813416331691147,weather_query,-0.7957245325654474
+714,536,5,Relationship advice,out_of_scope,out_of_scope,0.26275316368523094,modify_itinerary,-0.8739298895245501
+394,537,3,Temples in Kyoto,explore_places,explore_places,0.2549182651615899,travel_information,-0.48487239606910815
+150,538,3,Beach destination,destination_recommendation,destination_recommendation,1.623891329468783,modify_itinerary,-0.6865777719943336
+741,539,2,How do I improve my public speaking skills?,out_of_scope,out_of_scope,-0.11860706705055507,explore_places,-0.6815108189607829
+422,540,2,I would like to find a heritage hotel in Udaipur.,hotel_query,hotel_query,0.1952676978525818,travel_information,-0.7103486453133955
+1475,541,5,I'd like to know if Tokyo has cherry blossom weather in late March.,weather_query,weather_query,0.32609371429410516,restaurant_query,-0.4297202851788311
+143,542,3,Which place is good for a winter getaway?,destination_recommendation,destination_recommendation,0.7356220234678796,plan_trip,-0.4244742389205579
+516,543,3,Can you recommend a resort in Kerala for senior citizens?,hotel_query,hotel_query,-0.018275589957828853,destination_recommendation,-0.6768458544544402
+550,544,5,Can you add another day to my Bali trip?,modify_itinerary,modify_itinerary,1.0474650714315246,plan_trip,-0.6787000555949259
+1335,545,4,Paris history,travel_information,travel_information,0.3483920635439848,explore_places,-0.7635437661685571
+110,546,4,need budjet for dubai trip,budget_query,plan_trip,-0.03535817179339529,budget_query,-0.41807520131718723
+918,547,4,I need a business trip plan for Bengaluru with free evenings for sightseeing.,plan_trip,plan_trip,0.7814886517240909,modify_itinerary,-0.6329220267470392
+956,548,4,meghalaya ka 7 din ka itenary bna do,plan_trip,plan_trip,0.07406353997518833,modify_itinerary,-0.6801637879859346
+270,549,3,I would like to know the most significant historical attractions in Jaipur.,explore_places,explore_places,-0.18155609661554206,travel_information,-0.2129621622345026
+1418,550,4,What's Bali like during the rainy season?,weather_query,weather_query,0.30445537100264153,travel_information,-0.7423683040708058
+754,551,5,Career guidance,out_of_scope,out_of_scope,-0.6020997675620813,travel_information,-0.7789849117686822
+983,552,2,Maldives honeymoon ke liye best itinerary bana do.,plan_trip,plan_trip,0.4200693331030213,destination_recommendation,-0.5779786917043235
+137,553,1,Need a destination that's perfect for backpacking.,destination_recommendation,destination_recommendation,0.8129608266480285,budget_query,-0.9389651808840399
+537,554,3,need family resrt in kerala,hotel_query,hotel_query,-0.4282640592758968,budget_query,-0.641691553818311
+418,555,3,Switzerland ke lesser-known mountain villages recommend karo.,explore_places,explore_places,-0.0428879642076454,travel_information,-0.5770533246343255
+1427,556,5,Is Dubai comfortable to visit in December?,weather_query,weather_query,0.42340728979971587,travel_information,-0.6986525840566764
+493,557,1,Beachfront accommodation,hotel_query,modify_itinerary,-0.573117183341235,out_of_scope,-0.6931157495049092
+794,558,1,need helth advice,out_of_scope,out_of_scope,0.12379541505740366,hotel_query,-0.7330536203600648
+1338,559,3,Kerala overview,travel_information,travel_information,0.18737872006014378,modify_itinerary,-0.6941404356528256
+868,560,5,Tokyo trip ko ₹1 lakh ke andar kaise plan karun?,plan_trip,plan_trip,0.2842077027225902,modify_itinerary,-0.5699640319561502
+1407,561,2,I need to know whether Dubai is too hot during summer.,weather_query,weather_query,0.4731125776787868,travel_information,-0.752518274021084
+1122,562,4,roof top cafe bangkok,restaurant_query,restaurant_query,1.2717155988037971,explore_places,-0.7458947095836186
+174,563,3,Honeymoon ke liye India me sabse achhi destination kaunsi hogi?,destination_recommendation,destination_recommendation,0.6196620829801804,travel_information,-0.8012447399095006
+934,564,1,Can you build a road trip itinerary from Mumbai to Goa?,plan_trip,plan_trip,0.4197876735391214,transport_query,-0.18757884623683818
+939,565,1,How do I plan a festival trip to Jaipur during Diwali?,plan_trip,plan_trip,0.7503173092309187,destination_recommendation,-0.836665812897629
+1457,566,4,Dubai December me pleasant rehta hai kya?,weather_query,weather_query,0.09434337236425872,travel_information,-0.6241106128072459
+955,567,2,pls andaman ka budget trip plan krdo,plan_trip,plan_trip,0.982905301397473,modify_itinerary,-0.6486528006164236
+1466,568,2,Does London get a lot of rain in spring?,weather_query,weather_query,0.3761968358091621,travel_information,-0.6100877767090239
+446,569,3,Can I find a heritage property in Rajasthan for my stay?,hotel_query,hotel_query,0.3537431628116815,modify_itinerary,-0.6120043705376005
+884,570,3,Paris me 5 din ka best travel plan kya hoga?,plan_trip,plan_trip,0.19941918546076132,budget_query,-0.5065392403102356
+540,571,3,Please add one extra day to my existing Jaipur itinerary.,modify_itinerary,modify_itinerary,1.2625106063392775,plan_trip,-0.6744794719138695
+239,572,3,Recommend a destination where I can completely disconnect from city life.,destination_recommendation,destination_recommendation,0.9928845303556226,travel_information,-0.8701839013311213
+738,573,2,Share market me invest karna worth hai kya?,out_of_scope,out_of_scope,0.17439007552427288,explore_places,-0.5812703491637479
+49,574,4,singapor budget for 5 days,budget_query,budget_query,-0.17098131051270826,modify_itinerary,-0.1922495048751549
+1415,575,3,Is Singapore humid all year?,weather_query,weather_query,-0.21748258700686685,out_of_scope,-0.6052868929349494
+259,576,5,under 10k trip ideas plz,destination_recommendation,plan_trip,-0.280363708660035,destination_recommendation,-0.5306107035103227
+903,577,3,pariis honeymoon plan chahiye,plan_trip,plan_trip,0.5031368554713992,hotel_query,-0.7375134103034398
+892,578,3,Kerala 6 din family,plan_trip,modify_itinerary,-0.3469858629182448,plan_trip,-0.5849912854101649
+476,579,3,Paris me boutique hotel suggest karo.,hotel_query,hotel_query,0.7785595944799185,destination_recommendation,-0.8017682562641515
+823,580,1,Need a road trip plan from Delhi to Jaipur for the weekend.,plan_trip,plan_trip,1.1203624201387963,transport_query,-0.34783757910111196
+825,581,3,Let's build a family vacation plan for Kerala this summer.,plan_trip,plan_trip,0.6439180752892423,weather_query,-0.7014246711121562
+1325,582,1,Do people commonly speak English in Dubai?,travel_information,travel_information,0.1993882820090519,budget_query,-0.8368981403481209
+547,583,2,Please replace the flight with train travel in my Delhi to Goa itinerary.,modify_itinerary,modify_itinerary,0.28069495382247966,transport_query,0.07016209259997519
+283,584,4,Tell me where the nightlife is happening in Bangkok.,explore_places,explore_places,-0.12820609568123809,travel_information,-0.5546029404741761
+434,585,2,Need a place to stay in Jaipur that's not too expensive.,hotel_query,budget_query,-0.18987207095304215,hotel_query,-0.4458498728782899
+69,586,1,What's the expected accommodation cost in Paris?,budget_query,budget_query,0.9094953527569876,weather_query,-0.7565725276637678
+403,587,3,kerla ke waterfalls list kro,explore_places,explore_places,0.22135399170616765,modify_itinerary,-0.701814631019436
+1012,588,4,I would like to find an authentic local cuisine restaurant in Kerala.,restaurant_query,restaurant_query,0.45984863564751566,travel_information,-0.5660164540146224
+695,589,1,Trying to get back into the gym.,out_of_scope,out_of_scope,-0.15675742749212673,budget_query,-0.4788943057356093
+1063,590,4,Mumbai me late night khane ki jagah chahiye.,restaurant_query,restaurant_query,-0.3124726721469524,destination_recommendation,-0.5890856901887475
+1208,591,5,Ferry booking,transport_query,transport_query,0.02392209367201481,out_of_scope,-0.7242239273570642
+173,592,2,Solo trip ke liye koi safe destination batao.,destination_recommendation,destination_recommendation,1.0725937740904308,travel_information,-0.670958801588259
+363,593,4,tokyo shopping strts konsa,explore_places,explore_places,0.12634402144760848,modify_itinerary,-0.7380196179895696
+1319,594,2,Udaipur ko City of Lakes kyun kehte hain?,travel_information,travel_information,-0.23433868313047013,explore_places,-0.3528733572584346
+620,595,2,pls add one more stop in kerala,modify_itinerary,modify_itinerary,0.8450105228848901,travel_information,-0.7462773862792791
+1265,596,2,What's unique about Udaipur?,travel_information,travel_information,-0.3119105775129187,explore_places,-0.4854868787424286
+93,597,4,What's the expected cost of sightseeing activities in Jaipur?,budget_query,budget_query,0.871540290092656,modify_itinerary,-0.4280413158644158
+1432,598,2,Best season for Bali,weather_query,weather_query,-0.0938999132041396,explore_places,-0.6826455477246429
+316,599,1,show me famus spots in kerla,explore_places,travel_information,-0.0027815451778375744,explore_places,-0.2060138813040635
+788,600,1,Laptop overheating,out_of_scope,out_of_scope,0.023831989101445572,destination_recommendation,-0.8618259711217963
+357,601,5,Night markets in Bangkok,explore_places,explore_places,-0.3895326482876942,restaurant_query,-0.5707254453500531
+1450,602,4,paris winter temprature,weather_query,weather_query,-0.06966243633924551,plan_trip,-0.49242031870085484
+1007,603,5,nepal trek ka pura plan chahiye yrr,plan_trip,plan_trip,0.9764959617764772,modify_itinerary,-0.8477551670738648
+533,604,1,paris me luxry hotel chahiye,hotel_query,hotel_query,0.06756671560726668,destination_recommendation,-0.7454434138788568
+582,605,4,rmve rafting frm rishikesh trip,modify_itinerary,modify_itinerary,-0.22130345336353008,plan_trip,-0.4655135665992328
+1449,606,4,bali monsoon weather,weather_query,weather_query,1.3648985898468293,plan_trip,-0.6037151084938197
+1128,607,5,sea fud resturant kochi,restaurant_query,restaurant_query,-0.1096859264761928,out_of_scope,-0.7371929128793859
+94,608,3,How much should I budget for a solo vacation in Singapore?,budget_query,budget_query,0.0013517478435804975,destination_recommendation,-0.5505410234103234
+100,609,2,Goa trip ka daily budget kitna hoga?,budget_query,budget_query,1.1147847258925436,plan_trip,-0.5172809561968851
+708,610,2,Can you summarize the latest AI news?,out_of_scope,out_of_scope,-0.030761830399270607,travel_information,-0.8560850966157375
+1237,611,4,Paris me metro pass lena sahi rahega?,transport_query,out_of_scope,-0.19640822181323925,transport_query,-0.32885726553272004
+1137,612,5,I am looking for transport options from Mumbai to Singapore.,transport_query,transport_query,0.6726885116277135,restaurant_query,-0.6568356963725952
+310,613,4,plz show best places in goa,explore_places,explore_places,0.747816521629906,travel_information,-0.8793829078394411
+1253,614,1,Kindly explain the cultural significance of Varanasi.,travel_information,travel_information,0.26010752337722354,explore_places,-0.7091415234450149
+272,615,1,I am interested in discovering cultural attractions in Kyoto.,explore_places,explore_places,0.6320288984598748,travel_information,-0.5809555120713636
+1372,616,4,Goa culture,travel_information,travel_information,0.37458101722501547,explore_places,-0.8518999424226177
+1098,617,1,Recommend a cozy bakery cafe in Paris.,restaurant_query,restaurant_query,0.7211521025093148,explore_places,-0.7232799606538294
+549,618,4,Please modify my Singapore itinerary so it is wheelchair accessible.,modify_itinerary,plan_trip,0.16017543916073484,hotel_query,-0.529132031809326
+1365,619,1,Does Paris have any unique traditions?,travel_information,travel_information,0.3221010784161903,weather_query,-0.2788459945240339
+88,620,1,I need a realistic daily spending estimate for New York.,budget_query,budget_query,0.4781802842973979,travel_information,-0.6313458221853775
+787,621,1,Python error,out_of_scope,out_of_scope,0.015456026441107995,travel_information,-0.8597551726117518
+619,622,1,Shorten the road trip,modify_itinerary,plan_trip,0.16378023461746605,modify_itinerary,-0.5185676194986226
+1238,623,2,Leh me bike rental ka option available hai?,transport_query,transport_query,1.0271900400727816,weather_query,-0.761656031942008
+1476,624,4,How humid does Bangkok feel during the rainy season?,weather_query,weather_query,0.8379420222255544,destination_recommendation,-0.869308820974051
+727,625,4,gpu not wrking,out_of_scope,out_of_scope,0.18089774044398155,travel_information,-0.8631121797132791
+1495,626,5,Dubai me June ka weather bahut zyada garam hota hai kya?,weather_query,weather_query,0.4036625545788677,out_of_scope,-0.667893687604497
+1292,627,1,tokyo safe or not,travel_information,travel_information,0.16867538140666094,restaurant_query,-0.7564035283258274
+958,628,1,phuket frnds ke sath trip plan krna h,plan_trip,plan_trip,0.7086698119102205,explore_places,-0.7934465933540386
+1347,629,5,kyoto traditons,travel_information,explore_places,-0.2778515417667734,travel_information,-0.3851045081260384
+699,630,1,Thinking of learning guitar this year.,out_of_scope,out_of_scope,-0.0613750566396678,weather_query,-0.5571492179605908
+101,631,4,Jaipur ghoomne ka total kharcha estimate karo.,budget_query,budget_query,0.1407622234135576,transport_query,-0.7996886971191768
+1227,632,4,Is renting a bike a good option for getting around Udaipur?,transport_query,transport_query,-0.23933642158499346,plan_trip,-0.712724801186742
+1409,633,2,I would like to know the ideal time of year to visit Bali.,weather_query,travel_information,0.021820842882847136,weather_query,-0.3125686487800936
+809,634,4,Discord server grow kaise karte hain?,out_of_scope,out_of_scope,-0.2358938322840916,transport_query,-0.4153131860638629
+331,635,4,Bangkok ke nightlife areas ke baare me batao.,explore_places,explore_places,0.19181446060303098,travel_information,-0.30408554226035395
+740,636,2,Can you explain object-oriented programming?,out_of_scope,out_of_scope,-0.042795410551232815,travel_information,-0.08391256018679061
+831,637,4,Can you create an itinerary for a budget trip to Goa under ₹25000?,plan_trip,plan_trip,0.27346301326918043,budget_query,-0.005324499716773512
+3,638,5,Kindly tell me the expected budget for a honeymoon in Bali.,budget_query,budget_query,0.05262460236094957,weather_query,-0.5737600624655581
+365,639,4,dubai me hidden atrctions,explore_places,explore_places,0.3034559250882187,travel_information,-0.7498438733708601
+16,640,3,What's a realistic budget for a Paris vacation?,budget_query,budget_query,0.19689782730079908,plan_trip,-0.7211625939506483
+1261,641,4,What's the vibe like in Tokyo?,travel_information,weather_query,-0.38439832161940624,travel_information,-0.6244126323419079
+1228,642,2,What's the travel time from Osaka to Kyoto by train?,transport_query,transport_query,-0.04356727329317667,modify_itinerary,-0.6022851175205733
+1454,643,1,Kerala visit karne ka best season kaunsa hai?,weather_query,weather_query,0.50404467783221,travel_information,-0.7907177086394508
+505,644,2,Can you help me find a hostel in Bangkok for backpackers?,hotel_query,hotel_query,-0.25506799370495226,out_of_scope,-0.5476592016190844
+1010,645,2,I am looking for a vegetarian restaurant in Jaipur.,restaurant_query,restaurant_query,0.9167841484670564,transport_query,-0.8083209296199728
+1396,646,3,Dubai visit karne se pehle kya basic cheezein pata honi chahiye?,travel_information,explore_places,-0.5198055844826557,weather_query,-0.5870972353170218
+555,647,1,Move all outdoor stuff in my Kerala itinerary to the first two days.,modify_itinerary,plan_trip,0.16477614147296726,modify_itinerary,0.12717581564577218
+1299,648,4,singapor facts pls,travel_information,travel_information,-0.25771038576860006,budget_query,-0.6345160151777705
+172,649,4,Family ke saath jane ke liye best destination suggest karo.,destination_recommendation,destination_recommendation,0.6607654042907771,plan_trip,-0.6585934255830564
+1333,650,2,Visa for Dubai,travel_information,budget_query,0.01522153271451332,travel_information,-0.4277632530136629
+1275,651,3,What currency is used in Singapore?,travel_information,travel_information,0.5171047417769603,transport_query,-0.7224936366890384
+1436,652,3,Tokyo spring climate,weather_query,weather_query,0.053137697201506295,plan_trip,-0.46704601674484203
+988,653,4,Mahabaleshwar monsoon getaway plan karna hai.,plan_trip,plan_trip,0.8392022430480197,weather_query,-0.6986684468453935
+307,654,1,Nightlife in Bangkok,explore_places,explore_places,-0.10690640000887619,weather_query,-0.7371071213078211
+217,655,3,visa free countri suggest kro,destination_recommendation,destination_recommendation,0.4674271503773262,restaurant_query,-0.7968755911026055
+261,656,5,Mujhe jungle experience ke liye koi destination recommend karo.,destination_recommendation,destination_recommendation,0.8421251784624187,out_of_scope,-0.7209163758972003
+1020,657,2,Need a cozy cafe in Manali.,restaurant_query,restaurant_query,0.7661159042670186,weather_query,-0.8425847127182338
+966,658,1,Plan a 6-day adventure holiday in Nepal with trekking included.,plan_trip,plan_trip,1.364033741204684,modify_itinerary,-0.8018951884039445
+557,659,1,Can you squeeze Agra into my Jaipur weekend plan?,modify_itinerary,plan_trip,0.6343630702686754,transport_query,-0.6592245624272827
+469,660,3,lodg in ladakh with view,hotel_query,hotel_query,-0.5744402781263738,weather_query,-0.6201680993649152
+1086,661,3,Coffee shop,restaurant_query,restaurant_query,-0.4959545622559885,out_of_scope,-0.6371490305726459
+200,662,3,Weekend destination,destination_recommendation,destination_recommendation,1.9320558906568803,budget_query,-0.8262621538655303
+531,663,1,need cheep hostel in tokyo,hotel_query,hotel_query,0.19496154066914706,budget_query,-0.5099742256960981
+10,664,1,How much cash should I keep for a Goa trip?,budget_query,budget_query,-0.23159374245043196,plan_trip,-0.35335300698533123
+932,665,1,What's a good itinerary for exploring Kyoto in one week?,plan_trip,plan_trip,-0.4080149092287615,modify_itinerary,-0.5702437609355873
+1268,666,2,Need some facts about Bangkok.,travel_information,travel_information,0.041382975652345944,weather_query,-0.6490045864056576
+375,667,2,Udaipur ke lakes aur viewpoints recommend karo.,explore_places,explore_places,0.8030595928431048,destination_recommendation,-0.6317379984002371
+758,668,5,Movie review,out_of_scope,out_of_scope,0.014548490731886132,travel_information,-0.8640539778324455
+451,669,5,Hostel in Tokyo,hotel_query,hotel_query,0.5346628001901113,modify_itinerary,-0.778811909839607
+193,670,2,Can you suggest somewhere that's good for both nature and adventure?,destination_recommendation,destination_recommendation,0.3251886254141164,explore_places,-0.6662475002527457
+318,671,2,varanasi tempels to see,explore_places,travel_information,-0.041881860065754895,explore_places,-0.45904631928444645
+1034,672,1,Can you suggest a Jain restaurant in Jaipur?,restaurant_query,restaurant_query,0.7731259066608835,destination_recommendation,-0.7133689952723922
+207,673,1,Nature escape,destination_recommendation,destination_recommendation,0.1900671446911476,plan_trip,-0.6784420315558869
+481,674,3,Is there a luxury resort in Kerala with a private pool?,hotel_query,hotel_query,0.7859804899327357,modify_itinerary,-0.7358306956088969
+1419,675,1,Curious about the climate in Udaipur during winter.,weather_query,weather_query,-0.06207810359981625,travel_information,-0.28082234281984453
+252,676,2,need a luxry destinaton,destination_recommendation,destination_recommendation,-0.2719796235387416,out_of_scope,-0.6789283517056754
+1014,677,2,Please recommend a rooftop restaurant in Dubai.,restaurant_query,restaurant_query,0.9617487220675863,destination_recommendation,-0.9197905737652972
+1326,678,5,What is Goa best known for besides beaches?,travel_information,travel_information,-0.4304847138078618,explore_places,-0.46570820818085484
+255,679,2,where shud frends go,destination_recommendation,destination_recommendation,-0.12185590226461351,out_of_scope,-0.7548373780703714
+1404,680,5,Please let me know the average temperature in Paris during spring.,weather_query,weather_query,0.07135904658662506,plan_trip,-0.5297304596731858
+397,681,1,Night views in New York,explore_places,explore_places,-0.293087815859571,travel_information,-0.4807615652429423
+235,682,2,Which destination is ideal for photography enthusiasts?,destination_recommendation,destination_recommendation,0.47896047666624175,travel_information,-0.8282874796238987
+1370,683,2,About Manali,travel_information,weather_query,-0.39049016155371363,explore_places,-0.570192673994919
+1363,684,4,Why is Mysore associated with royal heritage?,travel_information,hotel_query,-0.2890422759282789,explore_places,-0.4653386069100566
+1130,685,2,I would like to know the fastest way to travel from Delhi to Jaipur.,transport_query,transport_query,0.4662180974499872,travel_information,-0.6823986723786817
+987,686,5,Sikkim road trip ka route suggest karo.,plan_trip,plan_trip,0.2061605709029799,transport_query,-0.6898100759932344
+543,687,1,Please change my hotel in Udaipur to a luxury property while keeping the rest of the itinerary unchanged.,modify_itinerary,modify_itinerary,0.3026254205875799,hotel_query,-0.30919154674219484
+1092,688,1,I need a vegetarian restaurant in Rishikesh that serves Jain food.,restaurant_query,restaurant_query,1.2065857731543916,budget_query,-0.7139554099374548
+1313,689,5,London ki cultural identity kya hai?,travel_information,travel_information,0.015828504665016285,explore_places,-0.6509139741249418
+175,690,4,"Adventure pasand hai, us hisaab se koi destination recommend karo.",destination_recommendation,destination_recommendation,0.48015834212398056,restaurant_query,-0.8862128919899375
+1109,691,3,Is there a halal restaurant near central Tokyo?,restaurant_query,restaurant_query,0.629800440527692,explore_places,-0.7301208060005757
+583,692,5,make it 5 dys not 7,modify_itinerary,plan_trip,-0.4603355012147795,out_of_scope,-0.5180588570557579
+164,693,5,best destinaton for solo,destination_recommendation,destination_recommendation,0.29236905256453427,out_of_scope,-0.782224708576015
+1102,694,3,Is there a cafe in Bali that's popular with backpackers?,restaurant_query,restaurant_query,0.42691545420639754,travel_information,-0.6430829140778238
+144,695,1,Can you suggest a destination for senior citizens?,destination_recommendation,destination_recommendation,0.9217280181663597,transport_query,-0.6943601606911505
+44,696,2,switzerland trip prce,budget_query,budget_query,-0.0571537295294503,plan_trip,-0.1670420561750312
+301,697,5,Historic places in Jaipur,explore_places,explore_places,1.5376836985178868,restaurant_query,-0.7660334164425106
+104,698,1,Kerala trip me food aur stay ka average expense kya hoga?,budget_query,budget_query,-0.02873998135141831,plan_trip,-0.6306580131903088
+816,699,3,Could you create a 6-day family vacation plan for Goa with senior-friendly activities?,plan_trip,plan_trip,1.0278829253845876,budget_query,-0.8782861652398689
+546,700,4,Kindly revise my Paris itinerary to fit within a budget of ₹1 lakh.,modify_itinerary,plan_trip,-0.21580012135472182,budget_query,-0.34689999790080694
+735,701,3,Relationship me trust kaise build karte hain?,out_of_scope,out_of_scope,0.10657807502402139,transport_query,-0.6231775057895068
+950,702,4,Goa ka 5 din ka trip family ke liye plan kar do.,plan_trip,plan_trip,0.6989388172988569,modify_itinerary,-0.6426557746716645
+1100,703,4,Can you suggest a cafe in Goa that's good for remote work?,restaurant_query,restaurant_query,0.32196448526404364,hotel_query,-0.629798447141744
+767,704,5,algbra doubt,out_of_scope,out_of_scope,-0.6020997675620813,travel_information,-0.7789849117686822
+489,705,2,Is there a boutique hotel in Udaipur with a pool?,hotel_query,hotel_query,0.6228474927657996,modify_itinerary,-0.5996471768070414
+180,706,3,"Beach vibes chahiye, kaha jaun?",destination_recommendation,destination_recommendation,0.1586970655357176,hotel_query,-0.6948744642164651
+709,707,3,Why does my code keep throwing a null pointer exception?,out_of_scope,weather_query,-0.2510043010700136,out_of_scope,-0.4064726389895513
+719,708,3,Stock market,out_of_scope,out_of_scope,-0.05067078717392348,modify_itinerary,-0.49310614523681917
+604,709,5,Can you replace one sightseeing day with a leisure day?,modify_itinerary,modify_itinerary,1.0624936940142589,plan_trip,-0.37581406500175174
+1125,710,2,halal restro tokyo,restaurant_query,restaurant_query,-0.46071718156955493,travel_information,-0.582514341213006
+265,711,3,Mujhe heritage aur culture dono ke liye ek destination chahiye.,destination_recommendation,destination_recommendation,0.341850241440276,travel_information,-0.6799504293565677
+190,712,3,Can you suggest a destination for a peaceful solo vacation?,destination_recommendation,destination_recommendation,1.5795994050741977,budget_query,-0.9224535907056568
+1354,713,2,Please provide some general information about Bangkok.,travel_information,travel_information,0.10594335413671607,explore_places,-0.6569627228171813
+230,714,4,I'm looking for a destination that's perfect for a digital detox.,destination_recommendation,destination_recommendation,0.8216078505994273,restaurant_query,-0.7424425573517023
+214,715,2,cheap internashnal destination,destination_recommendation,destination_recommendation,1.175104887376464,modify_itinerary,-0.8569079136235517
+416,716,3,Varanasi ke ghats ke alawa aur kya dekhne layak hai?,explore_places,explore_places,0.30656251522608235,travel_information,-0.6147910467165875
+737,717,3,Mujhe ek achhi web series suggest karo.,out_of_scope,destination_recommendation,-0.19004213112651724,out_of_scope,-0.5938753895555793
+291,718,1,Can you suggest hidden places to explore in Goa?,explore_places,explore_places,1.5542586671608567,destination_recommendation,-0.8206503628720578
+631,719,4,Meri Bali itinerary me beach hopping kam karke cafes add kar do.,modify_itinerary,modify_itinerary,0.9600334878402836,restaurant_query,-0.6466573835294299
+885,720,2,Tokyo solo travel ka itinerary bana sakte ho?,plan_trip,plan_trip,0.27351783960286713,budget_query,-0.7806470083473105
+311,721,5,wht to see in paris,explore_places,travel_information,-0.10529361444020191,plan_trip,-0.7878472036237927
+1382,722,4,why bali so famus,travel_information,travel_information,0.10876147504490663,plan_trip,-0.7435177930397845
+1262,723,1,"I've heard a lot about Kashmir, what's so special about it?",travel_information,travel_information,-0.22352642344189133,out_of_scope,-0.6216254452154966
+457,724,4,Mountain lodge,hotel_query,hotel_query,0.18431513310525682,out_of_scope,-0.7287142940402807
+1216,725,1,Need transport from Delhi airport to Gurgaon.,transport_query,transport_query,1.3941979898268488,restaurant_query,-0.6876676313285814
+1207,726,3,Cab fare,transport_query,transport_query,0.1280750999486383,out_of_scope,-0.6933422480527784
+340,727,2,Can you suggest some quiet places in Goa besides the popular beaches?,explore_places,explore_places,0.22796077131759174,travel_information,-0.5689321312166307
+785,728,4,Need assignment help,out_of_scope,out_of_scope,0.04319262608573049,plan_trip,-0.37472044757479084
+1307,729,1,Singapore ki khas baat kya hai?,travel_information,travel_information,0.17119408170480022,transport_query,-0.6937661837149104
+107,730,2,Manali weekend trip ka budget estimate chahiye.,budget_query,budget_query,0.3774548113139716,plan_trip,-0.029621801043127616
+1225,731,4,Can senior citizens easily travel from Agra to Delhi by train?,transport_query,transport_query,0.04850530957072485,modify_itinerary,-0.5149720487798901
+293,732,5,Are there any offbeat places in Kerala?,explore_places,explore_places,0.5633505163999752,destination_recommendation,-0.7772259183766754
+1166,733,2,Road trip distance,transport_query,plan_trip,0.6656074453162198,modify_itinerary,-0.47059705603707963
+1094,734,2,Please help me find a budget-friendly cafe in Bangalore.,restaurant_query,restaurant_query,0.6526863797843007,budget_query,-0.5939089352555953
+933,735,2,Could you plan a budget trip to Ooty under ₹10000?,plan_trip,plan_trip,0.825708706968529,budget_query,-0.6146062125173561
+1367,736,3,Can tourists use English easily in Singapore?,travel_information,travel_information,0.02214279990872836,transport_query,-0.5967779899077499
+431,737,2,Looking for a cheap hostel in Rishikesh.,hotel_query,hotel_query,-0.06408658550646973,transport_query,-0.6919180984116386
+607,738,5,Could you switch my accommodation to a family-friendly resort?,modify_itinerary,hotel_query,0.5388608340112726,modify_itinerary,-0.6591228400386892
+352,739,4,Art galleries in Paris,explore_places,explore_places,0.23318234350724087,travel_information,-0.8284127918147801
+326,740,5,Paris me art aur culture experience karne ke liye kya dekhna chahiye?,explore_places,explore_places,-0.033906098675106855,destination_recommendation,-0.5976346241902171
+1186,741,1,Goa me bike rent kaha se milegi?,transport_query,transport_query,0.3709748343754131,destination_recommendation,-0.8060228924035143
+8,742,1,I would like to estimate the budget for a solo backpacking trip to Ladakh.,budget_query,budget_query,0.3283576842847957,plan_trip,-0.3072269854938463
+114,743,3,tokyo food expnses,budget_query,restaurant_query,-0.020017806361293133,budget_query,-0.39188289034180634
+145,744,1,Where should I travel if I love adventure sports?,destination_recommendation,destination_recommendation,-0.347099182765378,modify_itinerary,-0.5881467713660834
+971,745,5,Make an itinerary for a family vacation in Bali with kids.,plan_trip,plan_trip,0.43970468682914565,modify_itinerary,-0.4083091771832579
+1329,746,5,Why is Varanasi considered sacred?,travel_information,travel_information,0.1607247346721452,explore_places,-0.35749573802068707
+1390,747,2,Goa me log kaunsi language sabse zyada bolte hain?,travel_information,travel_information,0.43928237752719745,destination_recommendation,-0.7441896535042776
+402,748,3,tokyo me anime places konsa,explore_places,explore_places,0.727034094456004,travel_information,-0.9378876915334781
+566,749,1,Would you change my family itinerary to include more child-friendly attractions?,modify_itinerary,modify_itinerary,0.5506679730485452,plan_trip,-0.2309491211525566
+1019,750,3,I am searching for a gluten-free restaurant in Bangkok.,restaurant_query,restaurant_query,0.8436256541867602,hotel_query,-0.7912441705673818
+748,751,3,Should I buy a mechanical keyboard?,out_of_scope,out_of_scope,-0.6029257097948459,travel_information,-0.7717088189593249
+1360,752,5,Can you explain why Kyoto is culturally significant?,travel_information,travel_information,-0.3570594060974488,out_of_scope,-0.47343835604460405
+664,753,1,Can you fit a road trip into my existing Rajasthan plan?,modify_itinerary,plan_trip,0.9213059891715761,modify_itinerary,-0.5726909948370559
+1076,754,2,Which rooftop restaurant in Singapore is worth trying?,restaurant_query,restaurant_query,0.5814701105798604,explore_places,-0.7544713401901895
+1083,755,5,Halal restaurant,restaurant_query,restaurant_query,1.0500309429327097,out_of_scope,-0.8355926224874433
+1444,756,2,how cold is switzerland nw,weather_query,weather_query,-0.14683156984842527,travel_information,-0.6636499888388167
+447,757,1,Which hotels in Bali are suitable for honeymoon couples?,hotel_query,hotel_query,0.04244357543477428,plan_trip,-0.5933186450338546
+1111,758,2,Jaipur me authentic Rajasthani restaurant batao.,restaurant_query,restaurant_query,1.0037352119209748,transport_query,-0.8099598896095089
+304,759,3,Paris art museums,explore_places,explore_places,0.1385937696486793,travel_information,-0.7872318868790806
+643,760,2,Ladakh trip ko 10 din se 7 din ka kar do.,modify_itinerary,plan_trip,0.25280487749706115,modify_itinerary,-0.2392485563526069
+288,761,5,I want to find beautiful waterfalls near Hampi.,explore_places,explore_places,-0.11699111664976258,hotel_query,-0.5634029204750639
+772,762,4,Mujhe apni English improve karni hai.,out_of_scope,out_of_scope,-0.013444123553630893,travel_information,-0.31677498754842764
+542,763,1,I would like to reduce my Kerala trip from seven days to five days.,modify_itinerary,plan_trip,-0.1407080670740659,modify_itinerary,-0.3476304720995494
+937,764,2,What's the best way to plan a 10-day Australia vacation?,plan_trip,plan_trip,0.5648094877266653,out_of_scope,-0.6199450946484264
+269,765,4,Festival holidays me visit karne ke liye koi unique destination suggest karo.,destination_recommendation,destination_recommendation,0.7692139715185833,travel_information,-0.6055799534762565
+1196,766,1,What's the best transport from Paris airport to the city?,transport_query,transport_query,0.543610960827825,travel_information,-0.8237307998555106
+995,767,4,Sikkim with friends,plan_trip,plan_trip,-0.1397810360003351,out_of_scope,-0.798300311046866
+1301,768,3,Jaipur itna famous kyun hai?,travel_information,travel_information,0.695622659585734,explore_places,-0.7261834153842449
+588,769,1,add one mor day in paris,modify_itinerary,modify_itinerary,1.4793628127087937,weather_query,-0.7930090042510065
+673,770,5,Add Munnar stop,modify_itinerary,modify_itinerary,0.7412025309331455,transport_query,-0.7412287490287572
+347,771,1,Which landmarks in Dubai are less crowded?,explore_places,explore_places,0.1049834809457022,travel_information,-0.7399396535435011
+1127,772,4,authentic food jaipur pls,restaurant_query,restaurant_query,0.043734945524891766,budget_query,-0.5477671876161847
+404,773,2,dubai ke cool atrctions kya h,explore_places,explore_places,-0.12670317129974684,weather_query,-0.668280188798474
+736,774,4,Python seekhne ke liye kaha se shuru karun?,out_of_scope,destination_recommendation,-0.3609888372851618,transport_query,-0.518124481358283
+374,775,5,Rishikesh me riverside attractions explore karna chahta hu.,explore_places,explore_places,0.8793470317126966,plan_trip,-0.8637970581383374
+212,776,1,family ke liye best destinaton,destination_recommendation,destination_recommendation,0.1820920272823573,plan_trip,-0.5799010734183807
+461,777,2,need cheap hostel in manali,hotel_query,hotel_query,0.1315218173472037,plan_trip,-0.7075326254709466
+1075,778,3,Are there vegetarian restaurants in Tokyo?,restaurant_query,restaurant_query,-0.2703074569541595,travel_information,-0.583276633220174
+1279,779,1,Why is Hampi historically important?,travel_information,explore_places,-0.47355855773778127,out_of_scope,-0.4869666656519728
+1126,780,4,gluten free cafe london,restaurant_query,restaurant_query,1.1546662515696573,destination_recommendation,-0.8989161550937241
+504,781,3,Looking for a boutique hotel in Kyoto near the city center.,hotel_query,hotel_query,0.9211857988120261,restaurant_query,-0.864970451607607
+1270,782,2,Why is Jaipur called the Pink City?,travel_information,transport_query,-0.48368188367777154,hotel_query,-0.5189994663011631
+760,783,5,plz solve calc ques,out_of_scope,out_of_scope,-0.21459671967799349,explore_places,-0.685331768660151
+1235,784,3,Tokyo se Kyoto bullet train ka timing batao.,transport_query,transport_query,0.47837461268305004,plan_trip,-0.7358430712568971
+669,785,2,Can you make my Tokyo itinerary less hectic?,modify_itinerary,modify_itinerary,0.236168080878973,plan_trip,0.03074366100475512
+1222,786,5,Can I book ferry tickets from Bali to Nusa Penida?,transport_query,transport_query,0.38913002392637597,travel_information,-0.8488564137346588
+327,787,1,Tokyo ke shopping areas suggest karo.,explore_places,explore_places,-0.04758934927832126,destination_recommendation,-0.651910727905428
+453,788,5,Pet-friendly stay,hotel_query,hotel_query,0.25638231530367506,plan_trip,-0.57794828605311
+744,789,4,How do I reduce screen time?,out_of_scope,modify_itinerary,0.10727917587121194,weather_query,-0.6681397051552584
+742,790,3,What's the best way to memorize formulas?,out_of_scope,transport_query,-0.41571705172142126,out_of_scope,-0.4314052396906615
+1401,791,2,Please tell me the best season to visit Kerala.,weather_query,weather_query,0.2357774000282049,travel_information,-0.448862223211286
+1246,792,4,tokyo bullet train booking,transport_query,transport_query,0.3515723884468096,modify_itinerary,-0.756119435172512
+198,793,2,Can you suggest somewhere child-friendly for a holiday?,destination_recommendation,plan_trip,-0.3292235533623079,destination_recommendation,-0.4534449964338023
+624,794,3,mak it 3 days only,modify_itinerary,plan_trip,-0.06329263899711657,modify_itinerary,-0.5566793122222919
+1324,795,3,What traditions is Kyoto famous for?,travel_information,travel_information,0.8979335332701672,explore_places,-0.43823290491672284
+465,796,1,need airbnb in paris,hotel_query,hotel_query,0.12188951172830687,weather_query,-0.6117353998672472
+1006,797,3,pondi trip under 15k bnado,plan_trip,plan_trip,0.41260148524475093,budget_query,0.34071713588809804
+1389,798,4,udaipur history short,travel_information,travel_information,0.33839835021835274,explore_places,-0.7104944620787828
+535,799,2,dubai hotel wid pool pls,hotel_query,hotel_query,-0.10814297588405108,modify_itinerary,-0.26898494179588817
+70,800,2,Trip under ₹10000,budget_query,budget_query,-0.1623559117101968,modify_itinerary,-0.5158748397216435
+211,801,1,need gud beach place,destination_recommendation,destination_recommendation,0.2472418196520626,hotel_query,-0.43675780786353585
+990,802,5,Europe starting from Paris,plan_trip,modify_itinerary,-0.40349941553455937,travel_information,-0.5011177032455996
+330,803,3,Bali me beaches ke alawa aur kya explore kar sakte hain?,explore_places,explore_places,0.5040718592451306,modify_itinerary,-0.4887678977248092
+1285,804,4,Dubai safety,travel_information,travel_information,0.1781186402741891,transport_query,-0.7968290666537926
+155,805,5,Weekend escape,destination_recommendation,plan_trip,-0.20898405084069482,destination_recommendation,-0.38200334276645986
+112,806,5,paris cost under 1 lakh,budget_query,budget_query,0.6746356044700317,travel_information,-0.7933754578128069
+541,807,2,Kindly replace the Goa beach visit with a spice plantation tour in my travel plan.,modify_itinerary,plan_trip,0.19054527035415003,modify_itinerary,-0.23042486807620766
+56,808,5,Paris vacation ₹1 lakh me ho jayegi kya?,budget_query,budget_query,-0.4135318017637528,plan_trip,-0.6517965374381633
+832,809,1,What's the best way to plan a winter vacation in Manali with friends?,plan_trip,plan_trip,0.49058247298285773,destination_recommendation,-0.6078540064497819
+1405,810,3,I would like to understand the snowfall conditions in Switzerland.,weather_query,weather_query,-0.1952665323242596,travel_information,-0.3714209730409782
+702,811,4,How do I boil eggs perfectly?,out_of_scope,out_of_scope,-0.6050785340700724,travel_information,-0.7796941300639626
+72,812,3,Food budget,budget_query,restaurant_query,0.3434232853254877,budget_query,0.24228021155454416
+299,813,1,Can you suggest adventure spots near Manali?,explore_places,explore_places,0.23148063706575228,destination_recommendation,-0.5570948196386115
+524,814,2,Singapore me budget stay chahiye.,hotel_query,hotel_query,0.18837323837165854,budget_query,-0.10013147108742604
+600,815,1,Can you replace my hostel in Bali with a mid-range hotel?,modify_itinerary,hotel_query,0.14475942716857004,modify_itinerary,-0.11035448049276231
+906,816,5,dubai vacay plan kro jaldi,plan_trip,plan_trip,0.38149792695344975,modify_itinerary,-0.8040440205732096
+911,817,1,Please create a 7-day itinerary for a couple visiting Bali during the dry season.,plan_trip,plan_trip,0.22018383235819672,modify_itinerary,-0.49128582399765097
+693,818,3,Can't decide which phone to upgrade to.,out_of_scope,out_of_scope,-0.33233079306972846,explore_places,-0.803772813819581
+1129,819,3,budget brunch place bangalore,restaurant_query,restaurant_query,-0.052656142585894905,budget_query,-0.5717990883321362
+296,820,5,Where can I experience local art in Paris?,explore_places,explore_places,-0.04504856363070153,restaurant_query,-0.645669916603451
+410,821,5,Mujhe Goa ke Portuguese architecture wale areas dekhne hain.,explore_places,explore_places,0.1045822838910172,out_of_scope,-0.6021750828074564
+829,822,4,Can you sort out a quick weekend plan for Rishikesh?,plan_trip,plan_trip,0.9543940571688883,modify_itinerary,-0.5860622906955522
+1164,823,3,Metro route,transport_query,transport_query,0.3113013455728265,plan_trip,-0.6702535557394581
+694,824,5,Been watching way too many movies lately.,out_of_scope,transport_query,0.03480310963058153,out_of_scope,-0.4814407615851023
+876,825,3,Coorg monsoon vacation ke liye itinerary bana do.,plan_trip,plan_trip,0.48964979804249553,modify_itinerary,-0.524872141115035
+998,826,4,Ooty pet-friendly getaway,plan_trip,hotel_query,-0.46699133857128705,destination_recommendation,-0.49874463795386254
+1273,827,5,What language do people speak in Switzerland?,travel_information,travel_information,0.5013252679482145,budget_query,-0.766965726159999
+873,828,3,Shimla aur Manali cover karne wala 7 din ka itinerary chahiye.,plan_trip,plan_trip,0.15528547091575218,modify_itinerary,-0.581709642863676
+696,829,3,I need a good study routine for exams.,out_of_scope,restaurant_query,-0.4610546809561492,weather_query,-0.46324859284054054
+179,830,1,Nature lovers ke liye best destination batao.,destination_recommendation,destination_recommendation,0.7366531866174889,explore_places,-0.5460378651954031
+1032,831,4,Are there any vegan cafes in Singapore?,restaurant_query,restaurant_query,0.2790002798742771,transport_query,-0.8224799266810883
+384,832,1,Could you suggest scenic places around Interlaken?,explore_places,explore_places,0.4691351995286066,destination_recommendation,-0.6929779267634898
+1463,833,4,Is Rishikesh too hot in May?,weather_query,weather_query,0.021784846346694642,travel_information,-0.7263755918695144
+608,834,3,Can you rearrange the itinerary so I spend less time commuting?,modify_itinerary,modify_itinerary,-0.11420230748639637,plan_trip,-0.3873819496744669
+1184,835,1,Tokyo me metro kaise use karte hain?,transport_query,out_of_scope,-0.18966590443342612,transport_query,-0.4040193866129609
+58,836,2,Ladakh backpacking ka expected kharcha kitna hai?,budget_query,budget_query,0.01719351234280364,weather_query,-0.39322535195640324
+62,837,4,Is ₹25000 enough for a week in Kerala?,budget_query,budget_query,-0.11169689841388986,weather_query,-0.6069404352089395
+36,838,1,Family budget,budget_query,budget_query,0.3945579870198239,plan_trip,-0.28500786413656964
+1315,839,3,Rishikesh spiritual city kyun mana jata hai?,travel_information,travel_information,0.31790225887268186,weather_query,-0.8247618670179211
+1112,840,5,Mumbai me rooftop dining recommend karo.,restaurant_query,restaurant_query,0.56550951889051,transport_query,-0.6605633069561732
+201,841,1,Peaceful hill station,destination_recommendation,destination_recommendation,-0.21121423358858193,explore_places,-0.4654359698973923
+668,842,1,Would you switch my return journey from bus to train?,modify_itinerary,transport_query,0.16575537223802383,modify_itinerary,-0.0981703471804708
+445,843,5,What are the best boutique hotels in Singapore?,hotel_query,hotel_query,0.05946656956438101,transport_query,-0.6947461095889327
+1264,844,1,I wanna know why people love visiting Paris.,travel_information,explore_places,-0.3503504065231211,weather_query,-0.5254182166183315
+355,845,1,Temples in Madurai,explore_places,explore_places,0.381137900868324,out_of_scope,-0.806501731925362
+494,846,1,Pet-friendly resort,hotel_query,hotel_query,0.11905894982242737,modify_itinerary,-0.1419038862300469
+1311,847,1,Kashmir ko heaven on earth kyun bolte hain?,travel_information,travel_information,0.5764210388370533,modify_itinerary,-0.652598831555318
+1308,848,2,Dubai me currency kaunsi use hoti hai?,travel_information,travel_information,0.034750232384348045,weather_query,-0.4392661283804404
+1328,849,5,What should I know about local etiquette in Thailand?,travel_information,travel_information,0.07423933701021745,restaurant_query,-0.5673793343086624
+1375,850,4,Japan etiquette,travel_information,travel_information,0.1718296952592635,budget_query,-0.7153868729943218
+501,851,5,Recommend a budget homestay in Hampi for a solo traveler.,hotel_query,hotel_query,0.038616711276970195,budget_query,-0.6008817415852556
+399,852,3,Historical ruins in Hampi,explore_places,travel_information,0.13574933331289185,explore_places,-0.644571262030864
+140,853,4,Which destination is best for a honeymoon?,destination_recommendation,destination_recommendation,1.1862106312730893,out_of_scope,-1.0045355647520813
+1017,854,2,I would like to know good breakfast cafes in Tokyo.,restaurant_query,restaurant_query,-0.09607239563032055,travel_information,-0.4202708247776308
+1138,855,3,Kindly recommend the best mode of transport from Tokyo to Kyoto.,transport_query,explore_places,-0.3300959816589588,transport_query,-0.5228161012600415
+1331,856,4,Tokyo culture,travel_information,travel_information,-0.16158643056744226,restaurant_query,-0.7149801041710961
+1491,857,5,ladakh too cold at nite,weather_query,weather_query,-0.11575681394114312,restaurant_query,-0.7585768691463534
+1070,858,3,Can you suggest a budget restaurant in Goa?,restaurant_query,restaurant_query,0.6384361326559358,budget_query,-0.4074155556452591
+414,859,4,Tokyo me unique neighborhoods explore karna chahta hu.,explore_places,explore_places,0.031943023474143684,travel_information,-0.6230955790709323
+1381,860,5,kashmir safe or not,travel_information,travel_information,0.4840511310382529,out_of_scope,-0.7881965326791291
+507,861,4,Need a luxury resort in Maldives for honeymoon.,hotel_query,hotel_query,0.17488622778701202,plan_trip,-0.08089341801443672
+1248,862,4,bike rent in udaipur pls,transport_query,transport_query,0.19464710349462355,plan_trip,-0.7459830396397842
+480,863,1,Could you recommend a child-friendly hotel in Goa?,hotel_query,hotel_query,-0.05387700122781858,destination_recommendation,-0.5811744385918036
+321,864,2,Jaipur ke famous historical monuments dikhao.,explore_places,explore_places,0.3719218716561725,travel_information,-0.5497893912472249
+539,865,2,serviced apartmnt in singapore,hotel_query,hotel_query,0.20380362585565726,travel_information,-0.6622224777762675
+6,866,2,I need information about the visa fees for traveling to Japan.,budget_query,budget_query,-0.06411536190467648,travel_information,-0.3776689263908229
+1180,867,5,Delhi se Jaipur jane ke liye sabse sasta option kya hai?,transport_query,transport_query,-0.18636768038968943,travel_information,-0.633094209172899
+40,868,2,plz tell goa trip cost,budget_query,budget_query,0.4779878904400344,travel_information,-0.6594454272111263
+1452,869,1,Goa ka weather abhi kaisa hai?,weather_query,weather_query,0.5296871575139676,plan_trip,-0.751061337921965
+377,870,2,Tokyo me anime lovers ke liye kaun si jagah dekhni chahiye?,explore_places,explore_places,-0.04264406877066107,destination_recommendation,-0.7465547431131916
+1042,871,1,Seafood restaurant,restaurant_query,restaurant_query,1.3030776204023171,out_of_scope,-0.8460455831121185
+378,872,4,Singapore ke best nature parks kaun se hain?,explore_places,explore_places,0.3690385407020502,destination_recommendation,-0.6592897300199637
+512,873,5,Can you suggest a pet-friendly Airbnb in Bali?,hotel_query,hotel_query,0.34494498162038933,destination_recommendation,-0.7229115779251942
+219,874,2,under 50k kaha ghumu,destination_recommendation,destination_recommendation,-0.04726992137453534,out_of_scope,-0.6127281433966433
+260,875,3,Agar sirf relaxation chahiye ho to kaha jana chahiye?,destination_recommendation,destination_recommendation,0.07326510785617546,hotel_query,-0.5636358459251763
+221,876,5,Winter me snowfall dekhni ho to kis destination par jana chahiye?,destination_recommendation,destination_recommendation,0.49773538424718644,weather_query,-0.48937507403198216
+1214,877,2,Please provide information about train connectivity between Paris and Amsterdam.,transport_query,transport_query,-0.0503942690905268,travel_information,-0.5413820636440547
+57,878,2,Manali solo trip ka budget batao.,budget_query,budget_query,-0.3041152440236847,plan_trip,-0.38328185661331826
+1056,879,3,vegan cafe paris pls,restaurant_query,restaurant_query,0.9231554277334026,modify_itinerary,-0.8698201606217052
+1132,880,3,I need information about train services between Chennai and Ooty.,transport_query,transport_query,0.19316103852877864,plan_trip,-0.6192922185885602
+224,881,4,Visa-free international destination recommend karo jo beginners ke liye achha ho.,destination_recommendation,destination_recommendation,0.9246974529728178,restaurant_query,-0.7544498579338059
+233,882,4,Can you suggest a destination that's lively without being overcrowded?,destination_recommendation,destination_recommendation,1.6597537668591136,restaurant_query,-0.9533879801385646
+994,883,5,London accessible tour,plan_trip,modify_itinerary,-0.5498872769900314,weather_query,-0.6862102826317077
+184,884,2,First international trip ke liye koi easy destination batao.,destination_recommendation,destination_recommendation,1.0081202692405666,budget_query,-0.743785270628166
+1371,885,4,History of Kashmir,travel_information,travel_information,0.9473079997330374,out_of_scope,-0.9561854843852231
+866,886,2,Ladakh bike trip ke liye 10 din ka route plan karo.,plan_trip,plan_trip,0.7719762784584362,transport_query,-0.734690197858476
+1317,887,5,Hampi UNESCO site kyun hai?,travel_information,travel_information,0.6038350447922904,plan_trip,-0.7243609881525277
+280,888,2,What are the coolest places to check out in Goa?,explore_places,explore_places,1.3632478178498653,travel_information,-0.7043137490277008
+47,889,5,dubai travel insurence cost,budget_query,budget_query,0.9805588195492094,transport_query,-0.8164079355282025
+1067,890,3,Tokyo me breakfast ke liye achha cafe suggest karo.,restaurant_query,restaurant_query,0.2956070883196056,destination_recommendation,-0.5461456197476858
+376,891,5,Paris ke famous gardens aur public spaces dikhana.,explore_places,explore_places,0.038003696912822904,travel_information,-0.5992149304266609
+813,892,2,I need a detailed itinerary for a 10-day solo backpacking trip across Ladakh.,plan_trip,plan_trip,0.14591679437438787,modify_itinerary,-0.3586444796425101
+900,893,3,plz goa ka trip plan krdo,plan_trip,plan_trip,0.9495486615142329,weather_query,-0.9315254736412655
+841,894,5,Budget Ladakh itinerary,plan_trip,modify_itinerary,0.353319227502393,budget_query,-0.3224264514107664
+1351,895,3,Please explain why Singapore is considered a global travel destination.,travel_information,destination_recommendation,0.154004963173348,travel_information,-0.36243857607635455
+41,896,4,how mch money for bali,budget_query,budget_query,-0.48699191882173015,travel_information,-0.5066312384179015
+320,897,1,Goa me kaun kaun si hidden places explore kar sakta hu?,explore_places,explore_places,1.3807036230279688,modify_itinerary,-0.6843568338341195
+729,898,2,cant login acount,out_of_scope,out_of_scope,-0.601429578108404,travel_information,-0.7764091306166274
+683,899,5,chnge train to bus pls,modify_itinerary,transport_query,0.49912500245919533,modify_itinerary,-0.39241180105013207
+1258,900,3,Kindly explain the currency used in Switzerland.,travel_information,travel_information,0.3071568847441759,weather_query,-0.5245619027560542
+85,901,2,I'm trying to work out the cost of a long weekend in Udaipur.,budget_query,budget_query,-0.036208556816769155,plan_trip,-0.34694371058631235
+1035,902,3,What are the best breakfast places in Bangalore?,restaurant_query,explore_places,0.5209767005889986,restaurant_query,-0.4829781197416463
+797,903,5,cant understnd recursion,out_of_scope,out_of_scope,-0.1448430929532381,destination_recommendation,-0.8402034941489039
+1353,904,5,Kindly tell me about the history behind Udaipur.,travel_information,travel_information,0.25278536616694147,weather_query,-0.5049821201152678
+782,905,4,How do I make fluffy pancakes?,out_of_scope,modify_itinerary,0.16824440263872098,out_of_scope,-0.8141266608386304
+48,906,3,ladakh total expnse,budget_query,budget_query,-0.24420522365200026,weather_query,-0.5715871432578674
+912,907,3,Help me organize a 3-day weekend escape to Pondicherry by road.,plan_trip,plan_trip,-0.1284085181979553,destination_recommendation,-0.1740486205272117
+257,908,2,need place wid nature,destination_recommendation,destination_recommendation,0.16890949559584867,restaurant_query,-0.48071085177771117
+961,909,4,Please help me plan a luxury vacation to the Maldives for 5 days.,plan_trip,plan_trip,1.212845498551575,budget_query,-0.742353770391616
+473,910,5,Manali me pet-friendly homestay chahiye.,hotel_query,hotel_query,0.1020733145921453,plan_trip,-0.5958649784639111
+428,911,4,I would like to stay at a beach resort in Bali.,hotel_query,hotel_query,0.830625914516248,travel_information,-0.7914265425594543
+238,912,4,Suggest a destination that's suitable for traveling with a pet.,destination_recommendation,destination_recommendation,1.01055957897573,hotel_query,-0.8870204954908727
+879,913,4,Mysore aur Coorg dono cover karne wala trip plan bana do.,plan_trip,plan_trip,1.092565901387949,explore_places,-0.8109793762330609
+849,914,2,Singapore with kids,plan_trip,hotel_query,-0.5052795616257205,travel_information,-0.5454512848264956
+338,915,2,Switzerland ke beautiful villages recommend karo.,explore_places,explore_places,0.25096277843793424,destination_recommendation,-0.7533102400359003
+1473,916,3,Need to know if Ladakh gets chilly at night even in summer.,weather_query,weather_query,0.05108146898338484,travel_information,-0.6212134548184494
+610,917,3,Remove one sightseeing stop,modify_itinerary,modify_itinerary,0.5000108089953845,out_of_scope,-0.8539223461084896
+192,918,3,What would you recommend for a first backpacking trip?,destination_recommendation,plan_trip,-0.023989507252040077,destination_recommendation,-0.3809963752399105
+712,919,4,Movie recommendation,out_of_scope,out_of_scope,0.012716691741881059,travel_information,-0.8644902820290268
+681,920,1,rmve one day frm my goa trip,modify_itinerary,modify_itinerary,0.23377744948716217,budget_query,-0.6312239998064841
+468,921,4,boutiq hotel in singapore,hotel_query,hotel_query,0.6281751159803153,modify_itinerary,-0.0006614263215448668
+495,922,4,Hotel with breakfast,hotel_query,hotel_query,0.5390021348364622,modify_itinerary,-0.24606555541164588
+336,923,4,New York ke famous sightseeing spots kaun se hain?,explore_places,explore_places,0.845593214534109,travel_information,-0.4318450068577695
+393,924,5,Waterfalls near Manali,explore_places,explore_places,-0.3636732353017904,hotel_query,-0.6141330573885494
+930,925,2,How should I plan a 5-day trip to Andaman Islands?,plan_trip,plan_trip,0.8067836373576595,modify_itinerary,-0.5919571448859715
+117,926,5,visa fee singapor,budget_query,budget_query,0.18922082348587765,travel_information,-0.7080685813088838
+919,927,1,Plan a pet-friendly vacation to Mussoorie with a road trip itinerary.,plan_trip,plan_trip,1.5617414334695745,modify_itinerary,-0.43705677598240056
+991,928,1,Hampi backpacking itinerary,plan_trip,plan_trip,-0.13010218108875982,modify_itinerary,-0.1454578705378614
+95,929,5,Can you tell me the average daily expense in Goa for a backpacker?,budget_query,budget_query,0.36770498942715557,travel_information,-0.482741836628471
+456,930,3,Beach resort,hotel_query,hotel_query,0.4006700302521097,modify_itinerary,-0.7490723874085121
+1223,931,1,Which is the cheapest way to travel from London to Edinburgh?,transport_query,transport_query,-0.19798875504892466,out_of_scope,-0.6856691812921649
+497,932,2,Wheelchair accessible hotel,hotel_query,modify_itinerary,-0.07762650299603413,hotel_query,-0.18468123662182545
+490,933,2,Budget stay under ₹1000,hotel_query,hotel_query,0.18746795999467936,budget_query,-0.12833558058551975
+126,934,1,Please suggest a destination that is ideal for adventure enthusiasts.,destination_recommendation,destination_recommendation,1.0734085470000556,restaurant_query,-0.9310988318313068
+568,935,5,Could you update my Rishikesh itinerary for senior citizens?,modify_itinerary,modify_itinerary,-0.1639003067197945,plan_trip,-0.4339158164356246
+992,936,5,Maldives luxury escape,plan_trip,plan_trip,-0.3789228813086537,budget_query,-0.5248832564953129
+1077,937,1,Can I get gluten-free food in London?,restaurant_query,restaurant_query,0.47057331504699773,weather_query,-0.8830073679978758
+974,938,3,Plan a spiritual journey covering Haridwar and Rishikesh.,plan_trip,plan_trip,0.2999180703040517,explore_places,-0.5815512572578265
+1477,939,4,Can you tell me if Switzerland is good for skiing in December?,weather_query,weather_query,0.3697913571249859,travel_information,-0.8231767928221275
+977,940,5,Prepare a wheelchair-friendly travel plan for London.,plan_trip,plan_trip,0.38789244266207823,modify_itinerary,-0.7692282269389702
+1095,941,2,Looking for a nice brunch place in London.,restaurant_query,restaurant_query,0.060979697366747576,destination_recommendation,-0.531109637406721
+281,942,5,Show me some underrated spots around Manali.,explore_places,explore_places,0.15638566063583426,travel_information,-0.772413351875371
+1039,943,5,Where can I get dinner under ₹200 in Udaipur?,restaurant_query,restaurant_query,-0.46910242455849754,travel_information,-0.6123278962422929
+406,944,5,rishikesh me kya kya dekhna,explore_places,explore_places,-0.115374035270703,hotel_query,-0.6896714932111201
+636,945,3,Jaipur itinerary ko festival dates ke hisaab se update kar do.,modify_itinerary,modify_itinerary,0.7479520612482762,explore_places,-0.7934355775714101
+132,946,2,"I'm confused between mountains and beaches, what do you suggest?",destination_recommendation,destination_recommendation,0.0883908867911688,explore_places,-0.5271200577401363
+819,947,1,I need assistance creating a monsoon travel plan for Munnar lasting five days.,plan_trip,plan_trip,0.7113287670706222,modify_itinerary,-0.4881095378006957
+236,948,5,Can you recommend somewhere with a mix of culture and nature?,destination_recommendation,destination_recommendation,0.18142673996961445,travel_information,-0.2458291992044267
+1150,949,4,Is the train faster than the bus from Delhi to Chandigarh?,transport_query,transport_query,1.84030212136782,modify_itinerary,-0.622112219919762
+783,950,5,Which console is better for gaming right now?,out_of_scope,out_of_scope,0.13549237862587482,weather_query,-0.7214732435483586
+1332,951,4,Singapore language,travel_information,travel_information,0.4398856564409426,transport_query,-0.7182821741615208
+1118,952,4,Tokyo me ramen restaurant suggest karo.,restaurant_query,restaurant_query,0.850464500205249,explore_places,-0.7095137461120853
+443,953,2,Can you suggest a pet-friendly hotel in Jaipur?,hotel_query,hotel_query,0.24722983929240394,modify_itinerary,-0.3601753528996573
+1029,954,1,Need a cafe with good coffee in Tokyo.,restaurant_query,restaurant_query,0.9514062726487162,weather_query,-0.7896259995136427
+672,955,3,Budget hotel instead,modify_itinerary,modify_itinerary,0.08031124321572025,hotel_query,-0.21956876626161637
+820,956,5,Can you help me plan a weekend getaway to Goa with my friends?,plan_trip,plan_trip,1.1842695309883322,destination_recommendation,-0.6815134124607483
+1220,957,2,Can you tell me how long the road trip from Bangalore to Hampi takes?,transport_query,plan_trip,0.20434046099007241,travel_information,-0.5316108276275873
+1256,958,5,Please provide information about the local customs in Japan.,travel_information,travel_information,0.3418717478156621,transport_query,-0.6377116827233718
+1170,959,3,plz tell cheapest train delhi to jaipur,transport_query,transport_query,0.4044015232781596,travel_information,-0.8337444665888796
+249,960,2,Relaxing holiday,destination_recommendation,destination_recommendation,-0.3043245544126373,plan_trip,-0.6447080218718043
+732,961,2,Math ka ek question solve kar do.,out_of_scope,out_of_scope,0.1750966151168536,modify_itinerary,-0.06776259999228873
+989,962,4,Agra weekend trip train se plan karo.,plan_trip,plan_trip,0.39952359635498613,transport_query,-0.6217011024673311
+15,963,3,Need an idea of daily expenses in Singapore.,budget_query,budget_query,0.6852703493122208,hotel_query,-0.7237102070661579
+721,964,2,wat is 999 x 888,out_of_scope,out_of_scope,-0.601429578108404,travel_information,-0.7764091306166274
+574,965,1,Budget under ₹10000,modify_itinerary,budget_query,0.651664393426171,hotel_query,-0.8459911116295759
+388,966,5,Which attractions are perfect for families in Dubai?,explore_places,explore_places,0.04756834822928735,hotel_query,-0.6946042776764842
+770,967,1,Mere phone ki battery bahut jaldi khatam ho jati hai.,out_of_scope,out_of_scope,-0.42703764315946025,travel_information,-0.4792212377690831
+1002,968,1,sikkim trip frnds ke sath set krdo,plan_trip,plan_trip,-0.03356785978036092,budget_query,-0.6165571712809919
+525,969,1,Paris me Airbnb dekhna hai.,hotel_query,hotel_query,-0.029079353962130572,weather_query,-0.6181195657548669
+67,970,1,How much does travel insurance usually cost for Europe?,budget_query,budget_query,0.8992612834246678,weather_query,-0.6419056582531345
+759,971,3,Coding interview,out_of_scope,out_of_scope,0.07840221461560803,travel_information,-0.8223505629304386
+1399,972,2,New York ko itna iconic city kyun mana jata hai?,travel_information,travel_information,0.6987633077192159,modify_itinerary,-0.8258963457964984
+148,973,1,Can you recommend a pet-friendly travel destination?,destination_recommendation,destination_recommendation,0.44989200611830726,modify_itinerary,-0.7109944103596076
+641,974,3,Jaipur trip me hotel change karke heritage stay kar do.,modify_itinerary,modify_itinerary,0.39178691564445267,hotel_query,0.3896174664782056
+1378,975,4,Kerala traditions,travel_information,travel_information,0.35716310408601726,hotel_query,-0.763258636934152
+916,976,2,Please plan a luxury honeymoon to the Maldives for six nights.,plan_trip,plan_trip,0.3492213346422687,destination_recommendation,-0.5732201503042664
+1386,977,5,rishikesh tourist info,travel_information,travel_information,0.7508928654214484,weather_query,-0.8530535297074701
+882,978,2,Friends ke saath Ladakh kab aur kaise plan karein?,plan_trip,plan_trip,0.4994525243406932,explore_places,-0.6463485353884075
+854,979,5,plan kerla family tour in monsoon,plan_trip,plan_trip,0.6148373630414505,weather_query,-0.6724902229733029
+1022,980,4,Show me a nice restaurant in Mumbai for dinner.,restaurant_query,restaurant_query,0.6136438930534528,transport_query,-0.5881869564650116
+121,981,3,Please suggest an ideal beach destination for a couple planning a vacation.,destination_recommendation,destination_recommendation,1.1635928464700451,plan_trip,-0.8397345100410404
+1163,982,4,Cab to airport,transport_query,transport_query,1.1531068197165273,out_of_scope,-0.8961004064651389
+204,983,4,Family getaway,destination_recommendation,plan_trip,-0.16140264706035112,destination_recommendation,-0.580937633251295
+578,984,2,Include Tokyo Disney,modify_itinerary,modify_itinerary,0.3453224233948835,travel_information,-0.6311460154140089
+1171,985,1,need bus frm mumbai to goa,transport_query,transport_query,0.7024427273552689,restaurant_query,-0.8078238108787037
+1046,986,5,Rooftop dining,restaurant_query,restaurant_query,0.5400128866541997,out_of_scope,-0.8034957331971766
+1350,987,5,I would like to learn about the cultural heritage of Rajasthan.,travel_information,hotel_query,-0.423096612211552,travel_information,-0.6008983102997218
+334,988,1,Varanasi ke spiritual places explore karna hai.,explore_places,explore_places,1.089364671436282,plan_trip,-0.5823025181279871
+632,989,3,Manali trip ka return train se kar do flight ki jagah.,modify_itinerary,modify_itinerary,0.68964955825165,transport_query,-0.5434586000083224
+450,990,4,Budget hotel in Goa,hotel_query,hotel_query,0.7131012869153943,modify_itinerary,-0.41210476587607964
+563,991,3,Can you make my honeymoon itinerary more luxurious?,modify_itinerary,plan_trip,0.4353234456176408,modify_itinerary,-0.023898671147741912
+1173,992,2,cab frm airport to hotel,transport_query,transport_query,0.7086919776842535,modify_itinerary,0.0332873524243773
+907,993,1,udaipur family tour ka itenary chahiye,plan_trip,plan_trip,0.7005098664981863,hotel_query,-0.7702782912847366
+861,994,4,Jaipur weekend getaway plan bana do friends ke saath.,plan_trip,plan_trip,0.908255300385771,modify_itinerary,-0.8368798343333038
+1330,995,5,About Kashmir,travel_information,travel_information,-0.14182248480881265,weather_query,-0.585963569027336
+1437,996,4,Rain in Bangkok,weather_query,explore_places,-0.5487928227632923,weather_query,-0.5712760427035084
+1011,997,1,Please recommend a fine dining restaurant in Goa for a couple.,restaurant_query,restaurant_query,0.7471815579816254,hotel_query,-0.695476856716384
+1144,998,3,Looking for a night bus from Manali to Delhi.,transport_query,transport_query,0.5283867321716634,restaurant_query,-0.3786471107961571
+297,999,2,What are some good waterfront attractions in Singapore?,explore_places,explore_places,0.36867886187460175,weather_query,-0.5451784095668963
+65,1000,3,How expensive is Switzerland for a 5-day holiday?,budget_query,budget_query,-0.19842553958836184,modify_itinerary,-0.43985174454442527
+1349,1001,3,bali tourist facts,travel_information,travel_information,1.0858427890183138,weather_query,-0.9287525602767565
+743,1002,2,Can you help me write a resume?,out_of_scope,out_of_scope,0.22585232277921974,plan_trip,-0.2693510771175509
+670,1003,5,One more day in Kerala,modify_itinerary,modify_itinerary,-0.014955541412215223,plan_trip,-0.3510149311097088
+1456,1004,4,Ladakh jane ke liye best weather kab hota hai?,weather_query,weather_query,0.5940330252434588,explore_places,-0.8194708412219619
+530,1005,1,best hotel in goa under 2k,hotel_query,hotel_query,0.48936643203133146,travel_information,-0.8263713369198419
+1045,1006,5,Late night food,restaurant_query,restaurant_query,0.4727365554636994,out_of_scope,-0.7764447916479178
+818,1007,2,Please plan a 12-day sightseeing holiday across Switzerland within a budget of ₹1 lakh.,plan_trip,plan_trip,0.25952359646731427,modify_itinerary,0.14815545892147708
+622,1008,5,rmve shopping day frm itinerary,modify_itinerary,modify_itinerary,1.07002013193128,plan_trip,-0.5822150058730442
+1361,1009,2,Is Goa suitable for first-time travelers?,travel_information,destination_recommendation,-0.4511690917886418,weather_query,-0.6012472688112753
+1310,1010,3,Mysore kis cheez ke liye famous hai?,travel_information,travel_information,0.20168649791504611,explore_places,-0.571433948289741
+79,1011,1,Vacation expenses,budget_query,budget_query,0.28340327976930313,destination_recommendation,-0.29403103993592516
+1242,1012,1,cab fare jaipur to pushkar,transport_query,transport_query,0.776586611775488,explore_places,-0.8647174407075059
+1322,1013,4,What is the historical background of Mysore?,travel_information,explore_places,0.17345822026669722,travel_information,-0.45451264925549056
+227,1014,1,Pilgrimage ke liye kaunsi destination sabse achhi rahegi?,destination_recommendation,destination_recommendation,0.3492411604746354,plan_trip,-0.7074296238424628
+810,1015,4,I would like to plan a 5-day cultural trip to Jaipur with a mid-range budget.,plan_trip,plan_trip,0.3231572576642803,modify_itinerary,-0.2313006963491342
+1117,1016,2,Bangkok me local food restaurant recommend karo.,restaurant_query,restaurant_query,1.1806991800381001,explore_places,-0.5174460100031806
+111,1017,1,goa daily expence pls,budget_query,budget_query,-0.05483944663218476,travel_information,-0.5047719730202103
+186,1018,2,Backpacking ke liye koi underrated destination chahiye.,destination_recommendation,destination_recommendation,0.9054727528304326,plan_trip,-0.9005806262260592
+899,1019,5,Varanasi pilgrimage,plan_trip,plan_trip,-0.24217640463388168,explore_places,-0.5522303980772609
+1013,1020,3,Kindly suggest a family-friendly restaurant in Udaipur.,restaurant_query,restaurant_query,0.2934119124015213,explore_places,-0.718520853982709
+339,1021,1,Manali me adventure spots dikhana.,explore_places,explore_places,0.06351856691054625,travel_information,-0.7230579729456493
+118,1022,5,ladakh backpack cost estmate,budget_query,budget_query,0.4027366569444937,weather_query,-0.7822667435624808
+679,1023,5,Include local market,modify_itinerary,out_of_scope,-0.13442373796246343,modify_itinerary,-0.27213235997721463
+452,1024,1,Luxury resort in Bali,hotel_query,hotel_query,0.5139710193511023,modify_itinerary,-0.7202457531733224
+686,1025,1,paris me aur ek din add krna h,modify_itinerary,modify_itinerary,0.43222012868886683,explore_places,-0.6866857069662804
+1462,1026,1,Can you tell me if Bali is good during October?,weather_query,travel_information,-0.2718414880826857,weather_query,-0.4981595330182249
+691,1027,1,Need help solving a tricky math problem.,out_of_scope,out_of_scope,0.3387362278855772,plan_trip,-0.613080615053663
+678,1028,3,Shorten final day,modify_itinerary,modify_itinerary,0.489586054997194,out_of_scope,-0.8169394405932833
+1162,1029,2,Mumbai Goa bus,transport_query,transport_query,0.4699979371898091,travel_information,-0.7059822763254031
+80,1030,4,I would like to estimate the cost of a 15-day Europe vacation.,budget_query,budget_query,0.8837962483660834,modify_itinerary,-0.4487908615557353
+1060,1031,1,Goa me best seafood restaurant batao.,restaurant_query,restaurant_query,0.7906738601871441,travel_information,-0.6485804231199002
+1231,1032,4,Goa me scooter rent karna easy hai kya?,transport_query,transport_query,-0.21511531003097928,travel_information,-0.5963111169501615
+1499,1033,3,Bali ke liye beach weather kab sabse achha hota hai?,weather_query,weather_query,0.4555087289922839,modify_itinerary,-0.8468101493500607
+1395,1034,3,Tokyo ke local customs ke baare me batao.,travel_information,explore_places,0.1978154276110925,travel_information,-0.5836070739672035
+642,1035,5,Kerala itinerary se Munnar hata kar Alleppey add kar do.,modify_itinerary,modify_itinerary,1.9451252608486418,transport_query,-0.9198800534670827
+464,1036,4,homstay in kerla near nature,hotel_query,explore_places,-0.14557098030566573,hotel_query,-0.4722602894820783
+1177,1037,2,best bus to manali,transport_query,transport_query,0.0005605145070256556,explore_places,-0.6791625971199446
+811,1038,1,Please create a weekend itinerary for my family in Udaipur with child-friendly attractions.,plan_trip,plan_trip,0.6088336130208339,explore_places,-0.48779336906342746
+1009,1039,4,andaman family vacay ka itenary,plan_trip,plan_trip,-0.030247549134738927,destination_recommendation,-0.6629042257652735
+322,1040,3,Kerala me nature lovers ke liye best places batao.,explore_places,explore_places,0.32553212140081544,destination_recommendation,-0.33327175325447816
+945,1041,2,Kyoto in spring,plan_trip,weather_query,-0.2278352621629306,travel_information,-0.41313160370572105
+970,1042,1,Can you plan a backpacking trip across Thailand for two weeks?,plan_trip,plan_trip,1.2183415487831804,destination_recommendation,-0.6276690092985027
+360,1043,3,pls sugest hidden places in bali,explore_places,explore_places,0.7756663244636443,budget_query,-0.8873868926215885
+251,1044,2,best place fr monsoon trip,destination_recommendation,destination_recommendation,0.43330310119803894,plan_trip,-0.6802915270544897
+559,1045,3,Shift my Singapore sightseeing to the weekend.,modify_itinerary,plan_trip,-0.5191107977585504,modify_itinerary,-0.541339467321716
+45,1046,1,visa fee for japan pls,budget_query,budget_query,-0.09787274029958426,travel_information,-0.3388444314922685
+1469,1047,2,I need to know if Bali has pleasant beach weather in June.,weather_query,weather_query,0.6599671500900233,hotel_query,-0.7944682272379128
+1051,1048,3,need cheep food in delhi,restaurant_query,restaurant_query,-0.07858066766442084,transport_query,-0.469040195798902
+502,1049,4,I need a beachfront resort in Phuket for my vacation.,hotel_query,hotel_query,0.4443859749000971,budget_query,-0.6510015380676758
+1195,1050,4,Are there ferries between Hong Kong islands?,transport_query,plan_trip,-0.21089576619717942,out_of_scope,-0.718621500376112
+687,1051,2,rmv museum add food tour,modify_itinerary,modify_itinerary,0.7851810099947223,restaurant_query,-0.6997802956108493
+1305,1052,1,Tokyo me log mainly kaunsi language bolte hain?,travel_information,travel_information,0.2761587130582356,explore_places,-0.7375753268378432
+163,1053,5,recomend me mountain trip,destination_recommendation,plan_trip,-0.28285890448291817,budget_query,-0.44135557445075235
+973,1054,5,I want to create a 5-day itinerary for Hong Kong.,plan_trip,plan_trip,0.6533020049000064,modify_itinerary,-0.5674833213970969
+630,1055,3,Goa wale plan me ek din aur add kar do.,modify_itinerary,modify_itinerary,1.3311463908607764,plan_trip,-0.716384861079509
+1174,1056,1,bike rent in leh,transport_query,transport_query,1.0347338391851346,plan_trip,-0.9135352911786914
+392,1057,4,Goa forts to explore,explore_places,explore_places,0.22729662207833212,travel_information,-0.5436270892172348
+1249,1058,4,fery bali to nusa penida timing,transport_query,transport_query,-0.2347787329202654,travel_information,-0.7549104049549519
+1286,1059,4,Swiss currency,travel_information,travel_information,0.7799252882331336,destination_recommendation,-0.8831030170534558
+405,1060,5,ladakh me best photo spotz,explore_places,explore_places,-0.2614492342552739,weather_query,-0.5409725507590288
+798,1061,2,movi sugestion pls,out_of_scope,out_of_scope,-0.30294234745324633,destination_recommendation,-0.48031310281889594
+1158,1062,2,Is self-driving from Mumbai to Goa practical?,transport_query,transport_query,0.20784578536959142,restaurant_query,-0.6930721752027554
+786,1063,5,Fitness motivation,out_of_scope,out_of_scope,-0.06931610614392769,travel_information,-0.8589606485437491
+517,1064,4,Are there budget hotels in Paris near the city center?,hotel_query,hotel_query,0.7660466559027299,budget_query,-0.6353516072639911
+580,1065,4,plz add 1 more day in goa plan,modify_itinerary,modify_itinerary,0.5420033328570952,plan_trip,0.011082047728464772
+1298,1066,5,bali langauge,travel_information,travel_information,-0.2364467224603013,weather_query,-0.5421061625965492
+940,1067,4,Meghalaya backpacking plan,plan_trip,plan_trip,1.2728233316374944,out_of_scope,-0.9552183603840223
+430,1068,5,Need a nice hotel in Goa with a pool.,hotel_query,hotel_query,0.9733868269791741,restaurant_query,-0.8267099213241731
+1091,1069,3,Please recommend a fine dining restaurant in Mumbai for an anniversary dinner.,restaurant_query,restaurant_query,1.032026532657132,transport_query,-0.8300034433442086
+667,1070,3,Can you add a rest day in the middle of my Ladakh itinerary?,modify_itinerary,modify_itinerary,0.8261532570201855,plan_trip,0.03803017425361954
+1260,1071,4,Tell me what makes Goa so popular.,travel_information,travel_information,-0.22748995549969298,weather_query,-0.6311007068115373
+1107,1072,4,Can you recommend a vegan restaurant in Amsterdam?,restaurant_query,restaurant_query,0.6805870856693544,destination_recommendation,-0.6865547718811574
+444,1073,3,Is there a hostel near the city center in Tokyo?,hotel_query,hotel_query,0.8310730422453813,travel_information,-0.8604781559165607
+109,1074,4,Thailand trip ka visa aur insurance mila ke kitna kharcha hoga?,budget_query,budget_query,0.23382448237130526,plan_trip,-0.5469850242689718
+1271,1075,1,What is Kerala famous for?,travel_information,travel_information,-0.09557856831453593,explore_places,-0.4132156711135361
+367,1076,2,mysore me kya kya dekhu,explore_places,explore_places,-0.04979007435271665,travel_information,-0.25114606566781683
+808,1077,4,IPL ka points table kaise work karta hai?,out_of_scope,out_of_scope,-0.5788487525852474,weather_query,-0.6427701408508968
+1296,1078,2,pariis tourist info,travel_information,travel_information,0.417947140741181,out_of_scope,-0.7989869326332286
+61,1079,1,How much would I spend on a family vacation in Goa?,budget_query,plan_trip,-0.2326738170208541,budget_query,-0.43323464474306256
+1251,1080,1,Please provide general information about Kerala.,travel_information,travel_information,0.28724431986802046,transport_query,-0.7896848166968151
+959,1081,3,kyoto jane ka pura plan bnado pls,plan_trip,plan_trip,0.2359011598650299,modify_itinerary,-0.6749299551253366
+442,1082,1,Which resort in Goa has a private beach?,hotel_query,hotel_query,0.24709692077723033,modify_itinerary,-0.5036252905543432
+657,1083,4,Road trip ka route thoda chhota kar do.,modify_itinerary,modify_itinerary,0.052052033883757565,plan_trip,-0.02315938308198129
+1266,1084,3,Tell me something interesting about Mysore.,travel_information,explore_places,-0.20602571720921448,travel_information,-0.3166076579881032
+986,1085,2,Andaman 6 din ke liye travel plan chahiye.,plan_trip,plan_trip,0.7770920498549522,destination_recommendation,-0.6687180223838657
+1116,1086,2,Singapore me late night food kaha milega?,restaurant_query,restaurant_query,0.5730137220546733,weather_query,-0.866734164954108
+1250,1087,5,I would like to learn more about the history of Jaipur.,travel_information,travel_information,0.4139471180298968,transport_query,-0.7595118898520399
+141,1088,5,Can you recommend a destination under ₹10000?,destination_recommendation,destination_recommendation,1.1178359774162399,modify_itinerary,-0.7763201299501146
+73,1089,4,Visa fees,budget_query,budget_query,-0.04740725977891436,destination_recommendation,-0.6696298374020452
+978,1090,4,I'd like a festival trip itinerary for Kolkata during Durga Puja.,plan_trip,plan_trip,0.8019068956334612,modify_itinerary,-0.7216552244374543
+514,1091,1,Can I get a hotel in Manali with mountain-facing rooms?,hotel_query,hotel_query,0.389643846519136,modify_itinerary,-0.6175390904925613
+203,1092,1,Adventure destination,destination_recommendation,destination_recommendation,1.6180121633168536,travel_information,-0.8521041577624122
+478,1093,3,Singapore me city center ke paas hotel batao.,hotel_query,hotel_query,0.5674642817350152,explore_places,-0.7743525097910494
+774,1094,5,Mera Wi-Fi baar baar disconnect ho raha hai.,out_of_scope,out_of_scope,0.12617141889329053,destination_recommendation,-0.7952679881021745
+538,1095,5,boutique hotal in kyoto,hotel_query,hotel_query,-0.26587058012649023,travel_information,-0.656118405843062
+1426,1096,1,Will it be too humid in Singapore next month?,weather_query,weather_query,-0.0432111965744435,plan_trip,-0.56575064642521
+1096,1097,5,Need a romantic rooftop restaurant in Bangkok.,restaurant_query,restaurant_query,0.8215080515672738,destination_recommendation,-0.8835456787835154
+800,1098,5,Coding interview tips chahiye.,out_of_scope,out_of_scope,0.5663501307439863,hotel_query,-0.8495770329409479
+433,1099,2,Show me hotels in Switzerland with amazing views.,hotel_query,hotel_query,-0.25868671115293485,explore_places,-0.6069010007813385
+32,1100,2,Visa cost,budget_query,budget_query,1.647666502980587,destination_recommendation,-0.7401137522271963
+335,1101,2,London me first-time visitors ke liye must-see places batao.,explore_places,explore_places,0.0850652365514728,weather_query,-0.8189940928521466
+1486,1102,3,Rainy season in Bali,weather_query,weather_query,0.7434992326924619,modify_itinerary,-0.890325980261513
+1482,1103,1,Packing for Ladakh,weather_query,explore_places,-0.3751556253881006,budget_query,-0.5052542828941669
+1392,1104,4,Kya Ladakh solo travelers ke liye generally safe mana jata hai?,travel_information,travel_information,0.43255647780877937,explore_places,-0.6649765924341638
+867,1105,2,Paris vacation plan chahiye couple ke liye next spring.,plan_trip,plan_trip,0.333441324737484,budget_query,-0.5741570508415555
+187,1106,2,Festival season me kaha jana worth rahega?,destination_recommendation,destination_recommendation,-0.07386847484159653,explore_places,-0.7292022369399961
+460,1107,1,plz sugest budget hotel in goa,hotel_query,hotel_query,0.2872711887253926,modify_itinerary,-0.7461670059475325
+1487,1108,3,singapore humid or not,weather_query,weather_query,-0.28979551456496855,transport_query,-0.7163671694029761
+364,1109,1,kerla me best nature spotz,explore_places,explore_places,-0.2241249791744414,destination_recommendation,-0.5574187658838334
+1340,1110,1,goa info plz,travel_information,travel_information,0.06886175456295096,explore_places,-0.7971763705287481
+733,1111,2,Mera laptop bahut slow chal raha hai.,out_of_scope,out_of_scope,0.35814697503802206,weather_query,-0.6980801080783001
+1383,1112,5,dubai langauge,travel_information,travel_information,-0.25618387962774347,weather_query,-0.44997687565468564
+855,1113,3,trip for ladak by bike 7 days plss,plan_trip,plan_trip,0.0770244257167626,transport_query,-0.41778222787513325
+1182,1114,4,Manali se Leh ke liye cab mil jayegi?,transport_query,transport_query,0.27707199829559226,explore_places,-0.7486867204830328
+30,1115,1,Goa trip budget,budget_query,budget_query,0.4218301156252986,plan_trip,-0.629578625628394
+603,1116,2,Could you make my Europe itinerary work with only train travel?,modify_itinerary,modify_itinerary,0.05406454137091232,plan_trip,-0.17010841826574907
+1198,1117,3,Is self-drive available in New Zealand for tourists?,transport_query,transport_query,0.1840756305908856,travel_information,-0.5814312805164863
+337,1118,2,Kyoto me traditional places dekhne layak kaun se hain?,explore_places,explore_places,0.9310275036803446,transport_query,-0.8324017267803115
+53,1119,1,Bali honeymoon ka approximate budget kya hoga?,budget_query,budget_query,-0.12627326456551202,plan_trip,-0.2540806091444937
+1210,1120,5,I need the most comfortable transport option from Delhi to Shimla.,transport_query,transport_query,0.5274359934432058,weather_query,-0.8105073484641112
+1165,1121,3,Bike rental,transport_query,transport_query,0.45957080585569676,out_of_scope,-0.8018609416593463
+1146,1122,4,Can I rent a bike in Leh?,transport_query,transport_query,0.896431532993549,plan_trip,-0.8330783487803463
+9,1123,5,Kindly provide the expected expenses for a weekend trip to Rishikesh.,budget_query,budget_query,0.32022704770834554,plan_trip,-0.4170311082058301
+544,1124,3,I need my Ladakh itinerary updated to include Nubra Valley.,modify_itinerary,plan_trip,0.11613821881054787,modify_itinerary,-0.08983795041730158
+234,1125,5,What destination would you recommend for a relaxing holiday with parents?,destination_recommendation,destination_recommendation,1.3808530961379617,restaurant_query,-0.9654245536241931
+822,1126,5,Help me make a fun Bali itinerary for a week with my cousins.,plan_trip,plan_trip,-0.1075034531975596,modify_itinerary,-0.30739437678190706
+1420,1127,1,Can you tell me the temperature in Jaipur today?,weather_query,weather_query,0.06055585871500546,travel_information,-0.5219803919883673
+1243,1128,3,need metro map dubai,transport_query,transport_query,0.06213387150561933,plan_trip,-0.7359573826285679
+755,1129,4,Medical question,out_of_scope,out_of_scope,0.08969446136458303,travel_information,-0.8598112106551187
+1153,1130,5,How long does it take to drive from Chennai to Pondicherry?,transport_query,transport_query,0.019283731675279525,weather_query,-0.6944705452025617
+711,1131,4,Gaming PC build,out_of_scope,out_of_scope,0.1344611227809539,plan_trip,-0.5908720291625296
+302,1132,5,Best viewpoints in Ladakh,explore_places,explore_places,0.3994716635222193,weather_query,-0.6594819615356917
+1263,1133,3,Give me the basics about Singapore.,travel_information,out_of_scope,-0.5290533491288039,transport_query,-0.6696400592185724
+1106,1134,4,Which restaurant in Udaipur has a lake view?,restaurant_query,restaurant_query,0.4255546190105256,hotel_query,-0.7620284144708491
+952,1135,5,"Shimla aur Kufri dono cover karna hai, plan bana do.",plan_trip,plan_trip,0.6821988731552968,out_of_scope,-0.8244351041860021
+136,1136,2,Looking for a place with great nightlife.,destination_recommendation,destination_recommendation,-0.028202303571384535,explore_places,-0.40895461726623017
+1468,1137,1,Please tell me whether Rishikesh is suitable for trekking during the monsoon.,weather_query,weather_query,-0.21855442395566071,travel_information,-0.3914629046579522
+123,1138,1,I am looking for a family-friendly destination to visit during the winter holidays.,destination_recommendation,destination_recommendation,0.4416845089708069,weather_query,-0.6279311973129267
+27,1139,3,What's the expected food budget for a week in Bangkok?,budget_query,budget_query,0.574430436058535,restaurant_query,-0.36405323765343134
+1036,1140,1,Is there a rooftop restaurant in Dubai with city views?,restaurant_query,restaurant_query,0.6710656969208153,travel_information,-0.6902940078693316
+858,1141,3,plan bali honeymoon wid luxry stay,plan_trip,plan_trip,0.0944966878148511,hotel_query,-0.16492487432672354
+467,1142,1,hostel under 1000 in rishikesh,hotel_query,hotel_query,0.6720872526174649,explore_places,-0.7787490349270111
+1312,1143,3,Kyoto ki traditions ke baare me batao.,travel_information,travel_information,0.03733111262892841,explore_places,-0.13874977652727005
+1445,1144,2,tokyo wether next week,weather_query,budget_query,-0.41052108009508465,plan_trip,-0.5314817442059774
+946,1145,5,Auli skiing weekend,plan_trip,plan_trip,-0.339171223862316,weather_query,-0.7234805106291555
+850,1146,5,plz plan my goa trip under 20k,plan_trip,plan_trip,0.8264373537181287,budget_query,-0.6602555398468695
+1274,1147,1,Why do tourists visit Bali so often?,travel_information,weather_query,-0.17526324605477483,travel_information,-0.5692518537702816
+66,1148,3,What should I budget for activities in Rishikesh?,budget_query,budget_query,0.20272686606398227,modify_itinerary,-0.5434890242188051
+346,1149,4,What cultural attractions are worth exploring in Kyoto?,explore_places,explore_places,0.28444081283587064,plan_trip,-0.5539772453927192
+646,1150,5,Dubai itinerary ka budget ₹50000 ke andar adjust kar do.,modify_itinerary,modify_itinerary,0.0011750724173212879,budget_query,-0.46000113872535486
+847,1151,1,Backpacking through Himachal,plan_trip,explore_places,-0.4727832868410644,plan_trip,-0.6525870101645384
+1193,1152,2,How much time does a flight from Mumbai to Singapore take?,transport_query,transport_query,-0.054945080945353664,weather_query,-0.450513790290424
+274,1153,1,I would like information about hidden gems in Udaipur.,explore_places,explore_places,0.1146518824947741,transport_query,-0.6185825795754275
+1053,1154,2,veg restro in jaipur,restaurant_query,restaurant_query,-0.5052382706977558,explore_places,-0.6371752292313617
+1408,1155,3,Kindly tell me the expected weather in Kashmir during December.,weather_query,weather_query,0.3872858482074746,budget_query,-0.09172397078613947
+1489,1156,3,manali snow this mnth,weather_query,weather_query,0.0039017806157914947,travel_information,-0.5592769434212921
+1027,1157,1,Recommend a romantic restaurant in Paris.,restaurant_query,restaurant_query,0.6126083727141687,destination_recommendation,-0.5244851328556193
+951,1158,3,Bali honeymoon ka mast itinerary bana do.,plan_trip,plan_trip,0.4919389561451665,modify_itinerary,-0.5418881851424081
+801,1159,1,Mera C++ program compile hi nahi ho raha.,out_of_scope,out_of_scope,-0.08715495699331244,explore_places,-0.7325162150378146
+396,1160,1,Lakes around Udaipur,explore_places,travel_information,-0.3029876155015104,explore_places,-0.6547387869538581
+1379,1161,3,New York facts,travel_information,travel_information,0.40210224846345155,explore_places,-0.5995039680095168
+18,1162,3,How expensive is Switzerland for a couple?,budget_query,budget_query,-0.1265084468751042,hotel_query,-0.5014302200875438
+830,1163,3,How should I plan a 7-day honeymoon in Bali?,plan_trip,plan_trip,0.7817061304635214,modify_itinerary,-0.7350492686616833
+840,1164,4,Weekend in Goa with friends,plan_trip,plan_trip,-0.2965008538870725,travel_information,-0.6421011187382935
+1149,1165,1,Need metro details for Tokyo.,transport_query,transport_query,0.2821594856517833,budget_query,-0.7762073641012949
+83,1166,2,Kindly tell me the expected food expenses during a trip to Bangkok.,budget_query,budget_query,0.46289304157452793,restaurant_query,-0.6882072225245687
+208,1167,4,International vacation,destination_recommendation,budget_query,-0.5133720287643013,destination_recommendation,-0.513760690384021
+1413,1168,5,How hot does Bangkok get in April?,weather_query,weather_query,0.23582009318379726,explore_places,-0.7871277735464015
+1194,1169,2,Can I rent a scooter in Bali?,transport_query,transport_query,0.19322009026620957,travel_information,-0.7985771655091629
+1037,1170,2,Can I find gluten-free food in Paris?,restaurant_query,restaurant_query,0.5149166854512758,budget_query,-0.8406571114480867
+458,1171,3,Serviced apartment,hotel_query,hotel_query,-0.07385313507278368,modify_itinerary,-0.6877296097528078
+746,1172,5,Can you explain compound interest?,out_of_scope,out_of_scope,0.1051185365228493,travel_information,-0.3460577299458525
+1245,1173,2,bus frm manali to leh,transport_query,transport_query,0.24220653876778964,modify_itinerary,-0.39293262961113484
+917,1174,4,Create a pilgrimage itinerary covering Haridwar and Rishikesh over three days.,plan_trip,plan_trip,0.7209664647000185,modify_itinerary,-0.5595086909557437
+511,1175,1,Which resorts in Goa are good for families with kids?,hotel_query,hotel_query,-0.3699172378244292,plan_trip,-0.64710953896899
+372,1176,3,Kerala me wildlife dekhne ke liye best places suggest karo.,explore_places,explore_places,0.6638226486903035,destination_recommendation,-0.3930801899111771
+225,1177,5,Friends ke group ke liye adventurous destination chahiye.,destination_recommendation,destination_recommendation,0.6782090335832852,plan_trip,-0.5045213529873486
+407,1178,4,singapore ke parks dikhao pls,explore_places,explore_places,0.06779604623919366,budget_query,-0.809898909367514
+421,1179,2,Please recommend a luxury resort in Goa for a couple.,hotel_query,hotel_query,0.6981853397186224,restaurant_query,-0.865208577993955
+1421,1180,3,Is October a good time to visit Kerala?,weather_query,weather_query,0.06045529033005048,modify_itinerary,-0.7395632801724327
+4,1181,3,I would like to know the daily travel budget required for Paris.,budget_query,budget_query,0.5581414237308082,travel_information,-0.6208292674162214
+784,1182,3,How can I improve my chess rating?,out_of_scope,out_of_scope,0.07133153816965854,modify_itinerary,-0.8705174778192171
+503,1183,1,Please suggest a family-friendly hotel in Mysore with a swimming pool.,hotel_query,hotel_query,0.029043110236665837,modify_itinerary,-0.6048116356116052
+508,1184,5,Please recommend a heritage property in Jodhpur.,hotel_query,hotel_query,-0.2746449289058124,destination_recommendation,-0.39059018480229424
+1202,1185,4,Goa bike rental,transport_query,transport_query,0.39222770038111876,travel_information,-0.6734025445097345
+1178,1186,4,fery timing in goa,transport_query,travel_information,-0.35967183834941513,transport_query,-0.5996288690631246
+366,1187,3,ladakh ke view points dikhao,explore_places,explore_places,-0.12401981720970412,hotel_query,-0.7514943876267223
+462,1188,1,gud resort in bali with pool,hotel_query,hotel_query,0.6593074622311702,explore_places,-0.7942656935297826
+309,1189,2,Dubai landmarks,explore_places,explore_places,-0.3190824337130274,travel_information,-0.665986914446747
+926,1190,5,Need a luxury Singapore itinerary with Marina Bay and Sentosa.,plan_trip,modify_itinerary,-0.11898416404029122,plan_trip,-0.5734850313343876
+928,1191,5,Help me create a weekend itinerary for Agra and Fatehpur Sikri.,plan_trip,plan_trip,0.7494582953214859,out_of_scope,-0.6832558562811402
+305,1192,3,Tokyo shopping streets,explore_places,explore_places,0.15394806141494433,modify_itinerary,-0.5780331065707883
+380,1193,2,What are some beautiful sunrise spots in Manali?,explore_places,explore_places,0.43933219524043454,weather_query,-0.8216506742415037
+661,1194,4,Could you replace the resort in Bali with a private villa?,modify_itinerary,hotel_query,0.21843129860312027,modify_itinerary,-0.2890709698977262
+1156,1195,1,Can I book a ferry from Athens to Santorini?,transport_query,transport_query,-0.009068831056372906,out_of_scope,-0.8041223654252897
+76,1196,1,Daily spending,budget_query,budget_query,0.6085973794382518,out_of_scope,-0.8121368338386062
+1025,1197,1,Looking for a cafe to chill in Bali.,restaurant_query,restaurant_query,0.4466916425128207,transport_query,-0.8272503662426687
+1255,1198,1,I would like to understand the historical importance of Hampi.,travel_information,explore_places,-0.35578512132465734,weather_query,-0.4505967425302664
+1479,1199,3,Is Kerala comfortable to visit before the monsoon starts?,weather_query,weather_query,0.19020294235066149,modify_itinerary,-0.6965191551973815

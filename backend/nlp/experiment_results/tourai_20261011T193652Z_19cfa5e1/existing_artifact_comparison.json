@@ -1,0 +1,23 @@
+{
+  "available": true,
+  "compatible_pipeline": true,
+  "path": "D:\\comeback\\new projs\\pblproj\\backend\\models\\intent_model.joblib",
+  "stored_step_names": [
+    "tfidf",
+    "clf"
+  ],
+  "tfidf_parameters_match": true,
+  "vocabulary_matches": true,
+  "classes_match": true,
+  "coefficients_match_exactly": true,
+  "predictions_match_exactly": true,
+  "accuracy": 0.83,
+  "correct_predictions": 249,
+  "test_rows": 300,
+  "warnings": [
+    "Trying to unpickle estimator TfidfTransformer from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+    "Trying to unpickle estimator TfidfVectorizer from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+    "Trying to unpickle estimator LogisticRegression from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+    "Trying to unpickle estimator Pipeline from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations"
+  ]
+}

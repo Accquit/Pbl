@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="758" height="698" viewBox="0 0 758 698">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="379.0" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700">Linear SVM — confusion matrix</text>
+<text x="469.0" y="686" text-anchor="middle" font-family="Arial,sans-serif" font-size="13">Predicted intent</text>
+<text transform="translate(18 379.0) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="13">Actual intent</text>
+<text transform="translate(229.0 107) rotate(-55)" text-anchor="start" font-family="Arial,sans-serif" font-size="10">budget_query</text>
+<text transform="translate(277.0 107) rotate(-55)" text-anchor="start" font-family="Arial,sans-serif" font-size="10">destination_recommendation</text>
+<text transform="translate(325.0 107) rotate(-55)" text-anchor="start" font-family="Arial,sans-serif" font-size="10">explore_places</text>
+<text transform="translate(373.0 107) rotate(-55)" text-anchor="start" font-family="Arial,sans-serif" font-size="10">hotel_query</text>
+<text transform="translate(421.0 107) rotate(-55)" text-anchor="start" font-family="Arial,sans-serif" font-size="10">modify_itinerary</text>
+<text transform="translate(469.0 107) rotate(-55)" text-anchor="start" font-family="Arial,sans-serif" font-size="10">out_of_scope</text>
+<text transform="translate(517.0 107) rotate(-55)" text-anchor="start" font-family="Arial,sans-serif" font-size="10">plan_trip</text>
+<text transform="translate(565.0 107) rotate(-55)" text-anchor="start" font-family="Arial,sans-serif" font-size="10">restaurant_query</text>
+<text transform="translate(613.0 107) rotate(-55)" text-anchor="start" font-family="Arial,sans-serif" font-size="10">transport_query</text>
+<text transform="translate(661.0 107) rotate(-55)" text-anchor="start" font-family="Arial,sans-serif" font-size="10">travel_information</text>
+<text transform="translate(709.0 107) rotate(-55)" text-anchor="start" font-family="Arial,sans-serif" font-size="10">weather_query</text>
+<text x="197" y="143.0" text-anchor="end" font-family="Arial,sans-serif" font-size="10">budget_query</text>
+<rect x="205" y="115" width="48" height="48" fill="#e1af90" stroke="#d1d5db"/>
+<text x="229.0" y="143.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">21</text>
+<rect x="253" y="115" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="277.0" y="143.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="301" y="115" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="325.0" y="143.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="349" y="115" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="373.0" y="143.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="397" y="115" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="421.0" y="143.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="445" y="115" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="469.0" y="143.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="493" y="115" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="517.0" y="143.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="541" y="115" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="565.0" y="143.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="589" y="115" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="613.0" y="143.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="637" y="115" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="661.0" y="143.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="685" y="115" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="709.0" y="143.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<text x="197" y="191.0" text-anchor="end" font-family="Arial,sans-serif" font-size="10">destination_recommendation</text>
+<rect x="205" y="163" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="229.0" y="191.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="253" y="163" width="48" height="48" fill="#da9c75" stroke="#d1d5db"/>
+<text x="277.0" y="191.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">26</text>
+<rect x="301" y="163" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="325.0" y="191.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="349" y="163" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="373.0" y="191.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="397" y="163" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="421.0" y="191.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="445" y="163" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="469.0" y="191.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="493" y="163" width="48" height="48" fill="#fcf7f4" stroke="#d1d5db"/>
+<text x="517.0" y="191.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">2</text>
+<rect x="541" y="163" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="565.0" y="191.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="589" y="163" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="613.0" y="191.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="637" y="163" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="661.0" y="191.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="685" y="163" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="709.0" y="191.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<text x="197" y="239.0" text-anchor="end" font-family="Arial,sans-serif" font-size="10">explore_places</text>
+<rect x="205" y="211" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="229.0" y="239.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="253" y="211" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="277.0" y="239.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="301" y="211" width="48" height="48" fill="#da9c75" stroke="#d1d5db"/>
+<text x="325.0" y="239.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">26</text>
+<rect x="349" y="211" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="373.0" y="239.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="397" y="211" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="421.0" y="239.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="445" y="211" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="469.0" y="239.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="493" y="211" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="517.0" y="239.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="541" y="211" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="565.0" y="239.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="589" y="211" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="613.0" y="239.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="637" y="211" width="48" height="48" fill="#fcf7f4" stroke="#d1d5db"/>
+<text x="661.0" y="239.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">2</text>
+<rect x="685" y="211" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="709.0" y="239.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<text x="197" y="287.0" text-anchor="end" font-family="Arial,sans-serif" font-size="10">hotel_query</text>
+<rect x="205" y="259" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="229.0" y="287.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="253" y="259" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="277.0" y="287.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="301" y="259" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="325.0" y="287.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="349" y="259" width="48" height="48" fill="#e1af90" stroke="#d1d5db"/>
+<text x="373.0" y="287.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">21</text>
+<rect x="397" y="259" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="421.0" y="287.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="445" y="259" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="469.0" y="287.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="493" y="259" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="517.0" y="287.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="541" y="259" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="565.0" y="287.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="589" y="259" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="613.0" y="287.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="637" y="259" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="661.0" y="287.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="685" y="259" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="709.0" y="287.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<text x="197" y="335.0" text-anchor="end" font-family="Arial,sans-serif" font-size="10">modify_itinerary</text>
+<rect x="205" y="307" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="229.0" y="335.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="253" y="307" width="48" height="48" fill="#fcf7f4" stroke="#d1d5db"/>
+<text x="277.0" y="335.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">2</text>
+<rect x="301" y="307" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="325.0" y="335.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="349" y="307" width="48" height="48" fill="#fbf4ef" stroke="#d1d5db"/>
+<text x="373.0" y="335.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">3</text>
+<rect x="397" y="307" width="48" height="48" fill="#e6baa0" stroke="#d1d5db"/>
+<text x="421.0" y="335.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">18</text>
+<rect x="445" y="307" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="469.0" y="335.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="493" y="307" width="48" height="48" fill="#fcf7f4" stroke="#d1d5db"/>
+<text x="517.0" y="335.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">2</text>
+<rect x="541" y="307" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="565.0" y="335.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="589" y="307" width="48" height="48" fill="#fbf4ef" stroke="#d1d5db"/>
+<text x="613.0" y="335.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">3</text>
+<rect x="637" y="307" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="661.0" y="335.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="685" y="307" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="709.0" y="335.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<text x="197" y="383.0" text-anchor="end" font-family="Arial,sans-serif" font-size="10">out_of_scope</text>
+<rect x="205" y="355" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="229.0" y="383.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="253" y="355" width="48" height="48" fill="#fcf7f4" stroke="#d1d5db"/>
+<text x="277.0" y="383.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">2</text>
+<rect x="301" y="355" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="325.0" y="383.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="349" y="355" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="373.0" y="383.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="397" y="355" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="421.0" y="383.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="445" y="355" width="48" height="48" fill="#e4b69a" stroke="#d1d5db"/>
+<text x="469.0" y="383.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">19</text>
+<rect x="493" y="355" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="517.0" y="383.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="541" y="355" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="565.0" y="383.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="589" y="355" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="613.0" y="383.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="637" y="355" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="661.0" y="383.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="685" y="355" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="709.0" y="383.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<text x="197" y="431.0" text-anchor="end" font-family="Arial,sans-serif" font-size="10">plan_trip</text>
+<rect x="205" y="403" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="229.0" y="431.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="253" y="403" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="277.0" y="431.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="301" y="403" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="325.0" y="431.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="349" y="403" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="373.0" y="431.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="397" y="403" width="48" height="48" fill="#fcf7f4" stroke="#d1d5db"/>
+<text x="421.0" y="431.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">2</text>
+<rect x="445" y="403" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="469.0" y="431.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="493" y="403" width="48" height="48" fill="#cf7d4b" stroke="#d1d5db"/>
+<text x="517.0" y="431.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">34</text>
+<rect x="541" y="403" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="565.0" y="431.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="589" y="403" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="613.0" y="431.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="637" y="403" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="661.0" y="431.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="685" y="403" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="709.0" y="431.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<text x="197" y="479.0" text-anchor="end" font-family="Arial,sans-serif" font-size="10">restaurant_query</text>
+<rect x="205" y="451" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="229.0" y="479.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="253" y="451" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="277.0" y="479.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="301" y="451" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="325.0" y="479.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="349" y="451" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="373.0" y="479.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="397" y="451" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="421.0" y="479.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="445" y="451" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="469.0" y="479.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="493" y="451" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="517.0" y="479.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="541" y="451" width="48" height="48" fill="#dda380" stroke="#d1d5db"/>
+<text x="565.0" y="479.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">24</text>
+<rect x="589" y="451" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="613.0" y="479.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="637" y="451" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="661.0" y="479.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="685" y="451" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="709.0" y="479.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<text x="197" y="527.0" text-anchor="end" font-family="Arial,sans-serif" font-size="10">transport_query</text>
+<rect x="205" y="499" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="229.0" y="527.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="253" y="499" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="277.0" y="527.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="301" y="499" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="325.0" y="527.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="349" y="499" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="373.0" y="527.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="397" y="499" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="421.0" y="527.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="445" y="499" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="469.0" y="527.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="493" y="499" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="517.0" y="527.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="541" y="499" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="565.0" y="527.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="589" y="499" width="48" height="48" fill="#dda380" stroke="#d1d5db"/>
+<text x="613.0" y="527.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">24</text>
+<rect x="637" y="499" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="661.0" y="527.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="685" y="499" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="709.0" y="527.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<text x="197" y="575.0" text-anchor="end" font-family="Arial,sans-serif" font-size="10">travel_information</text>
+<rect x="205" y="547" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="229.0" y="575.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="253" y="547" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="277.0" y="575.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="301" y="547" width="48" height="48" fill="#fcf7f4" stroke="#d1d5db"/>
+<text x="325.0" y="575.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">2</text>
+<rect x="349" y="547" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="373.0" y="575.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="397" y="547" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="421.0" y="575.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="445" y="547" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="469.0" y="575.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="493" y="547" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="517.0" y="575.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="541" y="547" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="565.0" y="575.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="589" y="547" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="613.0" y="575.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="637" y="547" width="48" height="48" fill="#d7946b" stroke="#d1d5db"/>
+<text x="661.0" y="575.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">28</text>
+<rect x="685" y="547" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="709.0" y="575.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<text x="197" y="623.0" text-anchor="end" font-family="Arial,sans-serif" font-size="10">weather_query</text>
+<rect x="205" y="595" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="229.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="253" y="595" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="277.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="301" y="595" width="48" height="48" fill="#fcf7f4" stroke="#d1d5db"/>
+<text x="325.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">2</text>
+<rect x="349" y="595" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="373.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="397" y="595" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="421.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="445" y="595" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="469.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="493" y="595" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="517.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="541" y="595" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="565.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="589" y="595" width="48" height="48" fill="#ffffff" stroke="#d1d5db"/>
+<text x="613.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">0</text>
+<rect x="637" y="595" width="48" height="48" fill="#fefbfa" stroke="#d1d5db"/>
+<text x="661.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">1</text>
+<rect x="685" y="595" width="48" height="48" fill="#e8c2aa" stroke="#d1d5db"/>
+<text x="709.0" y="623.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12">16</text>
+</svg>

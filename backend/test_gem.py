@@ -1,5 +1,6 @@
 import os, google.generativeai as genai
-genai.configure(api_key="AIzaSyBBXqQPWkPbV09FD0LM-MtSibEL71LlwTE")
+from ai.gemini_config import configure_gemini
+configure_gemini()
 m=genai.GenerativeModel('gemini-1.5-flash')
 try:
     print(m.generate_content('hi').text[:20])

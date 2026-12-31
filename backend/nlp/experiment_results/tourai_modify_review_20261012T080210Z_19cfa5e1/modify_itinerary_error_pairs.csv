@@ -1,0 +1,13 @@
+﻿current_label,oof_predicted_label,count
+modify_itinerary,plan_trip,23
+modify_itinerary,hotel_query,10
+plan_trip,modify_itinerary,9
+modify_itinerary,budget_query,4
+hotel_query,modify_itinerary,3
+modify_itinerary,transport_query,3
+out_of_scope,modify_itinerary,3
+transport_query,modify_itinerary,2
+budget_query,modify_itinerary,1
+modify_itinerary,destination_recommendation,1
+modify_itinerary,explore_places,1
+modify_itinerary,out_of_scope,1

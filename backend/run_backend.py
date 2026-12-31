@@ -1,10 +1,8 @@
 import os
 import sys
 import subprocess
+from glob import glob
 
-# THE KEY - UPDATED WITH NEW VALID KEY
-OS_API_KEY = "AIzaSyBBXqQPWkPbV09FD0LM-MtSibEL71LlwTE"
-os.environ["GEMINI_API_KEY"] = OS_API_KEY
 
 base_dir = os.path.dirname(os.path.abspath(__file__))
 lib_dir = os.path.join(base_dir, "lib")
@@ -24,14 +22,15 @@ sys.path.insert(0, lib_dir)
 os.environ["PYTHONPATH"] = lib_dir
 
 # Redirect stdout/stderr to log file on D:
-print(f"Server starting with NEW API KEY. Logs directed to {log_file}")
-sys.stdout = open(log_file, "w", buffering=1)
+print(f"Server starting. Logs directed to {log_file}")
+sys.stdout = open(log_file, "a", buffering=1)
 sys.stderr = sys.stdout
 
 # Train model if missing
 models_dir = os.path.join(base_dir, "models")
 model_path = os.path.join(models_dir, "intent_model.joblib")
-if not os.path.exists(model_path):
+reproducible_models = glob(os.path.join(models_dir, "intent_model_reproducible_*.joblib"))
+if not os.path.exists(model_path) and not reproducible_models:
     print("Intent model missing. Training now...")
     from nlp.train_model import train
     train()

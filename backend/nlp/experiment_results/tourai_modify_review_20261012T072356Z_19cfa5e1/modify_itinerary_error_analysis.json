@@ -1,0 +1,94 @@
+{
+  "analysis_id": "tourai_modify_review_20261012T072356Z_19cfa5e1",
+  "dataset_sha256": "19cfa5e1baee6d6683fa427916db5615ef0511b4b228b63bc92bb2bccd9ad42e",
+  "data_scope": "Fixed outer training partition only; each row predicted by a fold model that did not fit on it.",
+  "selected_model": "Linear SVM",
+  "selection_method": "Highest mean 5-fold validation macro-F1; tie broken by mean accuracy.",
+  "target_intent": "modify_itinerary",
+  "training_rows": 1200,
+  "target_support": 120,
+  "oof_true_positives": 77,
+  "oof_false_negative_candidates": 43,
+  "oof_false_positive_candidates": 18,
+  "review_queue_rows": 69,
+  "review_queue_reason_counts": {
+    "false_negative_candidate": 43,
+    "false_positive_candidate": 18,
+    "positive_control": 8
+  },
+  "error_pairs": [
+    {
+      "current_label": "modify_itinerary",
+      "oof_predicted_label": "plan_trip",
+      "count": 23
+    },
+    {
+      "current_label": "modify_itinerary",
+      "oof_predicted_label": "hotel_query",
+      "count": 10
+    },
+    {
+      "current_label": "plan_trip",
+      "oof_predicted_label": "modify_itinerary",
+      "count": 9
+    },
+    {
+      "current_label": "modify_itinerary",
+      "oof_predicted_label": "budget_query",
+      "count": 4
+    },
+    {
+      "current_label": "hotel_query",
+      "oof_predicted_label": "modify_itinerary",
+      "count": 3
+    },
+    {
+      "current_label": "modify_itinerary",
+      "oof_predicted_label": "transport_query",
+      "count": 3
+    },
+    {
+      "current_label": "out_of_scope",
+      "oof_predicted_label": "modify_itinerary",
+      "count": 3
+    },
+    {
+      "current_label": "transport_query",
+      "oof_predicted_label": "modify_itinerary",
+      "count": 2
+    },
+    {
+      "current_label": "budget_query",
+      "oof_predicted_label": "modify_itinerary",
+      "count": 1
+    },
+    {
+      "current_label": "modify_itinerary",
+      "oof_predicted_label": "destination_recommendation",
+      "count": 1
+    },
+    {
+      "current_label": "modify_itinerary",
+      "oof_predicted_label": "explore_places",
+      "count": 1
+    },
+    {
+      "current_label": "modify_itinerary",
+      "oof_predicted_label": "out_of_scope",
+      "count": 1
+    }
+  ],
+  "label_changes_made": 0,
+  "holdout_used": false,
+  "review_guidance": [
+    "Keep modify_itinerary for a request to change, replace, reorder, extend, shorten, or otherwise revise a detail in an existing or proposed itinerary.",
+    "Use plan_trip for creating a trip when no existing plan is being changed.",
+    "Use information or recommendation intents for questions that do not request a change to an existing plan.",
+    "When prior-plan context is genuinely ambiguous, retain the current label pending adjudication and consider an explicit clarification example; do not infer a relabel from the model prediction."
+  ],
+  "artifacts": [
+    "oof_predictions.csv",
+    "modify_itinerary_review_queue.csv",
+    "modify_itinerary_error_pairs.csv"
+  ]
+}

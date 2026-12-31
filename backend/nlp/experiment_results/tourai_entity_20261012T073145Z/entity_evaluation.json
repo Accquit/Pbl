@@ -1,0 +1,768 @@
+{
+  "experiment_id": "tourai_entity_20261012T073145Z",
+  "fixture_count": 25,
+  "ground_truth_note": "Twenty-five manually authored fixtures with explicit values and explicit absences; each text/value pair was checked against the literal patterns under test. These are a tiny synthetic regression suite, not a representative or external annotated corpus, and their metrics do not estimate general accuracy.",
+  "entity_extractor_scope": "Rule-assisted output; destination NER uses the installed spaCy model when available, followed by deterministic travel-construction fallbacks.",
+  "field_metrics": {
+    "destination": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positive": 23,
+      "false_positive": 0,
+      "false_negative": 0,
+      "fixture_support": 23,
+      "gold_positive_support": 23,
+      "predicted_positive_count": 23,
+      "fixture_count": 25
+    },
+    "duration": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positive": 20,
+      "false_positive": 0,
+      "false_negative": 0,
+      "fixture_support": 20,
+      "gold_positive_support": 20,
+      "predicted_positive_count": 20,
+      "fixture_count": 25
+    },
+    "budget": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positive": 7,
+      "false_positive": 0,
+      "false_negative": 0,
+      "fixture_support": 7,
+      "gold_positive_support": 7,
+      "predicted_positive_count": 7,
+      "fixture_count": 25
+    },
+    "travel_style": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positive": 16,
+      "false_positive": 0,
+      "false_negative": 0,
+      "fixture_support": 16,
+      "gold_positive_support": 16,
+      "predicted_positive_count": 16,
+      "fixture_count": 25
+    },
+    "transport_mode": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positive": 9,
+      "false_positive": 0,
+      "false_negative": 0,
+      "fixture_support": 9,
+      "gold_positive_support": 9,
+      "predicted_positive_count": 9,
+      "fixture_count": 25
+    },
+    "accommodation_type": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positive": 9,
+      "false_positive": 0,
+      "false_negative": 0,
+      "fixture_support": 9,
+      "gold_positive_support": 9,
+      "predicted_positive_count": 9,
+      "fixture_count": 25
+    },
+    "group_size": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positive": 7,
+      "false_positive": 0,
+      "false_negative": 0,
+      "fixture_support": 7,
+      "gold_positive_support": 7,
+      "predicted_positive_count": 7,
+      "fixture_count": 25
+    },
+    "season": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positive": 9,
+      "false_positive": 0,
+      "false_negative": 0,
+      "fixture_support": 9,
+      "gold_positive_support": 9,
+      "predicted_positive_count": 9,
+      "fixture_count": 25
+    }
+  },
+  "cases": [
+    {
+      "text": "Plan a luxury honeymoon trip to Bali for six days under ₹80,000.",
+      "case_id": "luxury_honeymoon",
+      "expected": {
+        "destination": "Bali",
+        "duration": {
+          "value": 6,
+          "unit": "days"
+        },
+        "budget": {
+          "amount": 80000,
+          "currency": "INR"
+        },
+        "travel_style": "luxury"
+      },
+      "predicted": {
+        "destination": "Bali",
+        "duration": {
+          "value": 6,
+          "unit": "days"
+        },
+        "budget": {
+          "amount": 80000,
+          "currency": "INR"
+        },
+        "travel_style": "luxury",
+        "transport_mode": null,
+        "accommodation_type": null,
+        "group_size": null,
+        "season": null
+      }
+    },
+    {
+      "text": "Jaipur jaana hai 3 din ke liye, budget 10k hai.",
+      "case_id": "hinglish_budget",
+      "expected": {
+        "destination": "Jaipur",
+        "duration": {
+          "value": 3,
+          "unit": "days"
+        },
+        "budget": {
+          "amount": 10000,
+          "currency": null
+        }
+      },
+      "predicted": {
+        "destination": "Jaipur",
+        "duration": {
+          "value": 3,
+          "unit": "days"
+        },
+        "budget": {
+          "amount": 10000,
+          "currency": null
+        },
+        "travel_style": null,
+        "transport_mode": null,
+        "accommodation_type": null,
+        "group_size": null,
+        "season": null
+      }
+    },
+    {
+      "text": "Switch the bus to a train and reduce the hotel budget.",
+      "case_id": "replacement_train",
+      "expected": {
+        "transport_mode": "train",
+        "accommodation_type": "hotel"
+      },
+      "predicted": {
+        "destination": null,
+        "duration": null,
+        "budget": null,
+        "travel_style": null,
+        "transport_mode": "train",
+        "accommodation_type": "hotel",
+        "group_size": null,
+        "season": null
+      }
+    },
+    {
+      "text": "Which hotels should I book for a trip to Dubai with an airport shuttle?",
+      "case_id": "dubai_hotel",
+      "expected": {
+        "destination": "Dubai",
+        "accommodation_type": "hotel"
+      },
+      "predicted": {
+        "destination": "Dubai",
+        "duration": null,
+        "budget": null,
+        "travel_style": null,
+        "transport_mode": null,
+        "accommodation_type": "hotel",
+        "group_size": null,
+        "season": null
+      }
+    },
+    {
+      "text": "Plan a budget trip to Tokyo for 3 days.",
+      "case_id": "budget_trip",
+      "expected": {
+        "destination": "Tokyo",
+        "duration": {
+          "value": 3,
+          "unit": "days"
+        },
+        "travel_style": "budget"
+      },
+      "predicted": {
+        "destination": "Tokyo",
+        "duration": {
+          "value": 3,
+          "unit": "days"
+        },
+        "budget": null,
+        "travel_style": "budget",
+        "transport_mode": null,
+        "accommodation_type": null,
+        "group_size": null,
+        "season": null
+      }
+    },
+    {
+      "text": "A four-night adventure trip to Goa for 4 people by flight, staying in a hostel during monsoon.",
+      "case_id": "goa_group",
+      "expected": {
+        "destination": "Goa",
+        "duration": {
+          "value": 4,
+          "unit": "nights"
+        },
+        "travel_style": "adventure",
+        "group_size": 4,
+        "transport_mode": "flight",
+        "accommodation_type": "hostel",
+        "season": "monsoon"
+      },
+      "predicted": {
+        "destination": "Goa",
+        "duration": {
+          "value": 4,
+          "unit": "nights"
+        },
+        "budget": null,
+        "travel_style": "adventure",
+        "transport_mode": "flight",
+        "accommodation_type": "hostel",
+        "group_size": 4,
+        "season": "monsoon"
+      }
+    },
+    {
+      "text": "Plan a cultural trip to Varanasi for 7 days in autumn, for 2 adults.",
+      "case_id": "varanasi_cultural",
+      "expected": {
+        "destination": "Varanasi",
+        "duration": {
+          "value": 7,
+          "unit": "days"
+        },
+        "travel_style": "cultural",
+        "group_size": 2,
+        "season": "autumn"
+      },
+      "predicted": {
+        "destination": "Varanasi",
+        "duration": {
+          "value": 7,
+          "unit": "days"
+        },
+        "budget": null,
+        "travel_style": "cultural",
+        "transport_mode": null,
+        "accommodation_type": null,
+        "group_size": 2,
+        "season": "autumn"
+      }
+    },
+    {
+      "text": "A romantic 3-night trip to Prague by train, staying at a resort this winter.",
+      "case_id": "prague_winter",
+      "expected": {
+        "destination": "Prague",
+        "duration": {
+          "value": 3,
+          "unit": "nights"
+        },
+        "travel_style": "romantic",
+        "transport_mode": "train",
+        "accommodation_type": "resort",
+        "season": "winter"
+      },
+      "predicted": {
+        "destination": "Prague",
+        "duration": {
+          "value": 3,
+          "unit": "nights"
+        },
+        "budget": null,
+        "travel_style": "romantic",
+        "transport_mode": "train",
+        "accommodation_type": "resort",
+        "group_size": null,
+        "season": "winter"
+      }
+    },
+    {
+      "text": "Plan a backpacking trip to Nepal for 10 days, travelling by bus, with 3 travelers.",
+      "case_id": "nepal_backpacking",
+      "expected": {
+        "destination": "Nepal",
+        "duration": {
+          "value": 10,
+          "unit": "days"
+        },
+        "travel_style": "backpacking",
+        "group_size": 3,
+        "transport_mode": "bus"
+      },
+      "predicted": {
+        "destination": "Nepal",
+        "duration": {
+          "value": 10,
+          "unit": "days"
+        },
+        "budget": null,
+        "travel_style": "backpacking",
+        "transport_mode": "bus",
+        "accommodation_type": null,
+        "group_size": 3,
+        "season": null
+      }
+    },
+    {
+      "text": "Take a family trip to Singapore for 2 weeks next summer, for 4 people.",
+      "case_id": "singapore_family",
+      "expected": {
+        "destination": "Singapore",
+        "duration": {
+          "value": 2,
+          "unit": "weeks"
+        },
+        "travel_style": "family",
+        "group_size": 4,
+        "season": "summer"
+      },
+      "predicted": {
+        "destination": "Singapore",
+        "duration": {
+          "value": 2,
+          "unit": "weeks"
+        },
+        "budget": null,
+        "travel_style": "family",
+        "transport_mode": null,
+        "accommodation_type": null,
+        "group_size": 4,
+        "season": "summer"
+      }
+    },
+    {
+      "text": "Plan a wellness retreat in Iceland for six nights, with a budget of USD 2,000.",
+      "case_id": "iceland_wellness",
+      "expected": {
+        "destination": "Iceland",
+        "duration": {
+          "value": 6,
+          "unit": "nights"
+        },
+        "budget": {
+          "amount": 2000,
+          "currency": "USD"
+        },
+        "travel_style": "wellness"
+      },
+      "predicted": {
+        "destination": "Iceland",
+        "duration": {
+          "value": 6,
+          "unit": "nights"
+        },
+        "budget": {
+          "amount": 2000,
+          "currency": "USD"
+        },
+        "travel_style": "wellness",
+        "transport_mode": null,
+        "accommodation_type": null,
+        "group_size": null,
+        "season": null
+      }
+    },
+    {
+      "text": "Plan a 5-day luxury trip to the Maldives, under Rs. 90,000, by plane.",
+      "case_id": "maldives_luxury",
+      "expected": {
+        "destination": "Maldives",
+        "duration": {
+          "value": 5,
+          "unit": "days"
+        },
+        "budget": {
+          "amount": 90000,
+          "currency": "INR"
+        },
+        "travel_style": "luxury",
+        "transport_mode": "flight"
+      },
+      "predicted": {
+        "destination": "Maldives",
+        "duration": {
+          "value": 5,
+          "unit": "days"
+        },
+        "budget": {
+          "amount": 90000,
+          "currency": "INR"
+        },
+        "travel_style": "luxury",
+        "transport_mode": "flight",
+        "accommodation_type": null,
+        "group_size": null,
+        "season": null
+      }
+    },
+    {
+      "text": "Plan a three-day monsoon trip to Jaipur and find a guesthouse.",
+      "case_id": "jaipur_guesthouse",
+      "expected": {
+        "destination": "Jaipur",
+        "duration": {
+          "value": 3,
+          "unit": "days"
+        },
+        "accommodation_type": "guesthouse",
+        "season": "monsoon"
+      },
+      "predicted": {
+        "destination": "Jaipur",
+        "duration": {
+          "value": 3,
+          "unit": "days"
+        },
+        "budget": null,
+        "travel_style": null,
+        "transport_mode": null,
+        "accommodation_type": "guesthouse",
+        "group_size": null,
+        "season": "monsoon"
+      }
+    },
+    {
+      "text": "Switch the flight to a ferry and the hostel to a hotel for our 3-day trip to Bali in spring.",
+      "case_id": "ferry_replacement",
+      "expected": {
+        "destination": "Bali",
+        "duration": {
+          "value": 3,
+          "unit": "days"
+        },
+        "transport_mode": "ferry",
+        "accommodation_type": "hotel",
+        "season": "spring"
+      },
+      "predicted": {
+        "destination": "Bali",
+        "duration": {
+          "value": 3,
+          "unit": "days"
+        },
+        "budget": null,
+        "travel_style": null,
+        "transport_mode": "ferry",
+        "accommodation_type": "hotel",
+        "group_size": null,
+        "season": "spring"
+      }
+    },
+    {
+      "text": "I will spend ₹25k on a 4-night adventure trip to Sri Lanka by bus.",
+      "case_id": "sri_lanka_bus",
+      "expected": {
+        "destination": "Sri Lanka",
+        "duration": {
+          "value": 4,
+          "unit": "nights"
+        },
+        "budget": {
+          "amount": 25000,
+          "currency": "INR"
+        },
+        "travel_style": "adventure",
+        "transport_mode": "bus"
+      },
+      "predicted": {
+        "destination": "Sri Lanka",
+        "duration": {
+          "value": 4,
+          "unit": "nights"
+        },
+        "budget": {
+          "amount": 25000,
+          "currency": "INR"
+        },
+        "travel_style": "adventure",
+        "transport_mode": "bus",
+        "accommodation_type": null,
+        "group_size": null,
+        "season": null
+      }
+    },
+    {
+      "text": "Plan an 8-day trip to Paris; I am not sure what to spend.",
+      "case_id": "paris_no_budget",
+      "expected": {
+        "destination": "Paris",
+        "duration": {
+          "value": 8,
+          "unit": "days"
+        }
+      },
+      "predicted": {
+        "destination": "Paris",
+        "duration": {
+          "value": 8,
+          "unit": "days"
+        },
+        "budget": null,
+        "travel_style": null,
+        "transport_mode": null,
+        "accommodation_type": null,
+        "group_size": null,
+        "season": null
+      }
+    },
+    {
+      "text": "Plan a winter trip to London, and tell me the weather.",
+      "case_id": "london_weather",
+      "expected": {
+        "destination": "London",
+        "season": "winter"
+      },
+      "predicted": {
+        "destination": "London",
+        "duration": null,
+        "budget": null,
+        "travel_style": null,
+        "transport_mode": null,
+        "accommodation_type": null,
+        "group_size": null,
+        "season": "winter"
+      }
+    },
+    {
+      "text": "Plan a 1-week cultural trip through Rome with 2 people in spring.",
+      "case_id": "rome_cultural",
+      "expected": {
+        "destination": "Rome",
+        "duration": {
+          "value": 1,
+          "unit": "weeks"
+        },
+        "travel_style": "cultural",
+        "group_size": 2,
+        "season": "spring"
+      },
+      "predicted": {
+        "destination": "Rome",
+        "duration": {
+          "value": 1,
+          "unit": "weeks"
+        },
+        "budget": null,
+        "travel_style": "cultural",
+        "transport_mode": null,
+        "accommodation_type": null,
+        "group_size": 2,
+        "season": "spring"
+      }
+    },
+    {
+      "text": "Suggest a backpacking trip to Peru for five days.",
+      "case_id": "peru_backpacking",
+      "expected": {
+        "destination": "Peru",
+        "duration": {
+          "value": 5,
+          "unit": "days"
+        },
+        "travel_style": "backpacking"
+      },
+      "predicted": {
+        "destination": "Peru",
+        "duration": {
+          "value": 5,
+          "unit": "days"
+        },
+        "budget": null,
+        "travel_style": "backpacking",
+        "transport_mode": null,
+        "accommodation_type": null,
+        "group_size": null,
+        "season": null
+      }
+    },
+    {
+      "text": "We want a relaxation trip in Kyoto for 2 nights and a group of 6 people.",
+      "case_id": "kyoto_relaxation",
+      "expected": {
+        "destination": "Kyoto",
+        "duration": {
+          "value": 2,
+          "unit": "nights"
+        },
+        "travel_style": "relaxation",
+        "group_size": 6
+      },
+      "predicted": {
+        "destination": "Kyoto",
+        "duration": {
+          "value": 2,
+          "unit": "nights"
+        },
+        "budget": null,
+        "travel_style": "relaxation",
+        "transport_mode": null,
+        "accommodation_type": null,
+        "group_size": 6,
+        "season": null
+      }
+    },
+    {
+      "text": "The budget is 12k; what does the train ticket cost?",
+      "case_id": "context_free_budget",
+      "expected": {
+        "budget": {
+          "amount": 12000,
+          "currency": null
+        },
+        "transport_mode": "train"
+      },
+      "predicted": {
+        "destination": null,
+        "duration": null,
+        "budget": {
+          "amount": 12000,
+          "currency": null
+        },
+        "travel_style": null,
+        "transport_mode": "train",
+        "accommodation_type": null,
+        "group_size": null,
+        "season": null
+      }
+    },
+    {
+      "text": "Plan a trip to Kerala; change the hotel to a resort and take the train.",
+      "case_id": "kerala_replacements",
+      "expected": {
+        "destination": "Kerala",
+        "transport_mode": "train",
+        "accommodation_type": "resort"
+      },
+      "predicted": {
+        "destination": "Kerala",
+        "duration": null,
+        "budget": null,
+        "travel_style": null,
+        "transport_mode": "train",
+        "accommodation_type": "resort",
+        "group_size": null,
+        "season": null
+      }
+    },
+    {
+      "text": "Plan a 4-day family trip to Sydney for 5 travelers, staying in a homestay.",
+      "case_id": "sydney_family",
+      "expected": {
+        "destination": "Sydney",
+        "duration": {
+          "value": 4,
+          "unit": "days"
+        },
+        "travel_style": "family",
+        "group_size": 5,
+        "accommodation_type": "homestay"
+      },
+      "predicted": {
+        "destination": "Sydney",
+        "duration": {
+          "value": 4,
+          "unit": "days"
+        },
+        "budget": null,
+        "travel_style": "family",
+        "transport_mode": null,
+        "accommodation_type": "homestay",
+        "group_size": 5,
+        "season": null
+      }
+    },
+    {
+      "text": "I want a romantic honeymoon in Bali for 7 nights under $3,000.",
+      "case_id": "bali_honeymoon",
+      "expected": {
+        "destination": "Bali",
+        "duration": {
+          "value": 7,
+          "unit": "nights"
+        },
+        "budget": {
+          "amount": 3000,
+          "currency": "USD"
+        },
+        "travel_style": "romantic"
+      },
+      "predicted": {
+        "destination": "Bali",
+        "duration": {
+          "value": 7,
+          "unit": "nights"
+        },
+        "budget": {
+          "amount": 3000,
+          "currency": "USD"
+        },
+        "travel_style": "romantic",
+        "transport_mode": null,
+        "accommodation_type": null,
+        "group_size": null,
+        "season": null
+      }
+    },
+    {
+      "text": "Book an adventure tour in Costa Rica for 2 weeks, staying at hostels, in summer.",
+      "case_id": "costa_rica_hostel",
+      "expected": {
+        "destination": "Costa Rica",
+        "duration": {
+          "value": 2,
+          "unit": "weeks"
+        },
+        "travel_style": "adventure",
+        "accommodation_type": "hostel",
+        "season": "summer"
+      },
+      "predicted": {
+        "destination": "Costa Rica",
+        "duration": {
+          "value": 2,
+          "unit": "weeks"
+        },
+        "budget": null,
+        "travel_style": "adventure",
+        "transport_mode": null,
+        "accommodation_type": "hostel",
+        "group_size": null,
+        "season": "summer"
+      }
+    }
+  ]
+}

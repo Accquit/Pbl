@@ -1,11 +1,24 @@
 import os
+from glob import glob
 import joblib
 
 class IntentClassifier:
     def __init__(self):
         base_dir = os.path.dirname(os.path.abspath(__file__))
-        model_path = os.path.join(os.path.dirname(base_dir), 'models', 'intent_model.joblib')
-        
+        backend_dir = os.path.dirname(base_dir)
+        models_dir = os.path.join(backend_dir, 'models')
+        configured_path = os.getenv('TOURAI_INTENT_MODEL_PATH')
+
+        if configured_path:
+            model_path = configured_path
+            if not os.path.isabs(model_path):
+                model_path = os.path.join(backend_dir, model_path)
+        else:
+            # Prefer a reproducibly trained, versioned model while retaining the
+            # original artifact as a fallback until users remove it themselves.
+            candidates = glob(os.path.join(models_dir, 'intent_model_reproducible_*.joblib'))
+            model_path = max(candidates, key=os.path.getmtime) if candidates else os.path.join(models_dir, 'intent_model.joblib')
+
         self.model = None
         if os.path.exists(model_path):
             self.model = joblib.load(model_path)
@@ -14,8 +27,10 @@ class IntentClassifier:
         """
         Takes user query text and returns (intent_label, confidence_score)
         """
-        if not self.model:
-            return ("general_greeting", 1.0) # Fallback if model not trained
+        if not isinstance(text, str) or not text.strip():
+            return ("unknown", 0.0)
+        if self.model is None:
+            return ("unknown", 0.0)
             
         # Predict class
         intent = self.model.predict([text])[0]
